@@ -1,0 +1,14 @@
+ #   Column                     Non-Null Count  Dtype  
+---  ------                     --------------  -----  
+ 0   Item_Identifier            To be dropped
+ 1   Item_Weight                Alright (Just need scaling)
+ 2   Item_Fat_Content           Need OHE   
+ 3   Item_Visibility            Right Skewed (Need Standardization)
+ 4   Item_Type                  A lot of categories need OHE   
+ 5   Item_MRP                   Alright
+ 6   Outlet_Identifier          Need OHE 
+ 7   Outlet_Establishment_Year  Almost Alright
+ 8   Outlet_Size                Need Ordinal encoder 
+ 9   Outlet_Location_Type       Just need Encoding  
+ 10  Outlet_Type                Need encoding   
+ 11  Item_Outlet_Sales          Right skewed (Needed Standardization)
