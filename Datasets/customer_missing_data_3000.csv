@@ -1,0 +1,3001 @@
+CustomerID,Name,Age,AnnualIncome_USD,PurchaseHistory_Count,NewsletterSubscriber,Country
+1001,Carter Nguyen,66.0,33433.0,13.0,Yes,United Kingdom
+1002,Ava Thomas,38.0,34111.0,27.0,Yes,Australia
+1003,Elizabeth Pink,26.0,128986.0,15.0,No,USA
+1004,Lucas Campbell,23.0,88753.0,16.0,Yes,Germany
+1005,Nora Clark,68.0,105583.0,16.0,No,Germany
+1006,Mason Miller,62.0,98620.0,2.0,No,USA
+1007,Robert Hall,52.0,46751.0,,No,Canada
+1008,Camila Nelson,,41453.0,11.0,No,Canada
+1009,Leo Hall,39.0,110844.0,8.0,Yes,United Kingdom
+1010,Alex Lee,58.0,63968.0,20.0,No,USA
+1011,Camila Jones,22.0,55077.0,3.0,No,USA
+1012,Amelia Evans,59.0,59775.0,29.0,Yes,Australia
+1013,Liam Ramirez,40.0,83144.0,12.0,Yes,Canada
+1014,Jane Reed,34.0,73570.0,20.0,Yes,Canada
+1015,Lucas Flores,29.0,71097.0,16.0,No,USA
+1016,Emma Peterson,40.0,49503.0,14.0,Yes,United Kingdom
+1017,Charlotte Evans,33.0,27779.0,16.0,,USA
+1018,Oliver Edwards,20.0,111840.0,27.0,No,United Kingdom
+1019,Evelyn Cooper,47.0,25755.0,21.0,Yes,Canada
+1020,Emily Wright,39.0,64263.0,17.0,Yes,Australia
+1021,Mila Jackson,26.0,80087.0,11.0,Yes,Germany
+1022,Daniel Parker,46.0,67281.0,17.0,Yes,Canada
+1023,Grace Evans,64.0,76482.0,19.0,Yes,United Kingdom
+1024,Riley Nguyen,54.0,79857.0,22.0,Yes,USA
+1025,Lillian Brown,40.0,,1.0,,
+1026,Owen Morris,30.0,65115.0,27.0,No,Australia
+1027,David Lewis,49.0,39249.0,12.0,Yes,United Kingdom
+1028,James Campbell,63.0,71825.0,15.0,No,USA
+1029,Isabella Green,69.0,49600.0,18.0,No,Germany
+1030,Oliver Reed,64.0,,28.0,No,United Kingdom
+1031,Olivia Stewart,65.0,44222.0,23.0,,USA
+1032,Nora Gold,40.0,124041.0,14.0,No,Germany
+1033,Harper Murphy,62.0,129504.0,,No,USA
+1034,Jane Rodriguez,34.0,66139.0,13.0,Yes,Germany
+1035,Elijah Parker,57.0,,15.0,Yes,Germany
+1036,Mila Blue,,119684.0,7.0,Yes,Germany
+1037,Avery Pink,19.0,,15.0,No,USA
+1038,Madison Adams,,93159.0,20.0,Yes,Germany
+1039,Olivia Harris,23.0,33646.0,10.0,Yes,United Kingdom
+1040,Jackson Stewart,,38543.0,14.0,,Australia
+1041,Leo Green,35.0,119496.0,6.0,No,Australia
+1042,Jane Black,47.0,47785.0,14.0,Yes,Germany
+1043,Penelope Carter,39.0,103353.0,,No,Australia
+1044,Emily Rivera,,56406.0,25.0,Yes,Australia
+1045,Ava Martin,47.0,113992.0,22.0,Yes,Germany
+1046,Harper Evans,34.0,76428.0,12.0,Yes,Germany
+1047,Henry Davis,60.0,,11.0,No,United Kingdom
+1048,Jackson Taylor,49.0,,,No,
+1049,Noah Collins,59.0,78026.0,25.0,No,USA
+1050,Daniel Pink,68.0,,20.0,No,Germany
+1051,Olivia Walker,31.0,54553.0,22.0,,Germany
+1052,Mila Morgan,,,24.0,Yes,Australia
+1053,Leo Lewis,64.0,88221.0,25.0,Yes,United Kingdom
+1054,Sophia Turner,68.0,62265.0,19.0,No,Australia
+1055,Isabella Parker,53.0,,2.0,No,Germany
+1056,Camila Hall,51.0,76287.0,22.0,Yes,Germany
+1057,Harper Allen,26.0,31727.0,20.0,No,Australia
+1058,Mila Reed,59.0,75717.0,1.0,Yes,Germany
+1059,Mila Turner,45.0,57427.0,8.0,No,Canada
+1060,Abigail Scott,28.0,41692.0,25.0,Yes,USA
+1061,Daniel Turner,31.0,,14.0,No,USA
+1062,John Allen,56.0,,9.0,No,USA
+1063,David Gold,64.0,,2.0,Yes,Canada
+1064,Amelia Smith,36.0,77409.0,25.0,Yes,Germany
+1065,Avery Pink,32.0,40577.0,23.0,No,
+1066,Amelia Miller,45.0,,,No,United Kingdom
+1067,Grace Harris,41.0,124246.0,23.0,Yes,Germany
+1068,Anna Adams,25.0,127924.0,29.0,No,Canada
+1069,Alexander Flores,60.0,106731.0,25.0,Yes,Canada
+1070,Zoe White,26.0,52689.0,8.0,Yes,USA
+1071,Emily Campbell,64.0,36154.0,16.0,,Germany
+1072,Nora Roberts,50.0,129657.0,22.0,Yes,USA
+1073,Elijah Blue,50.0,119948.0,16.0,Yes,United Kingdom
+1074,James Pink,36.0,46341.0,13.0,No,USA
+1075,Emma Green,20.0,122554.0,20.0,,United Kingdom
+1076,Lucas Collins,27.0,99681.0,29.0,Yes,Canada
+1077,Riley Walker,57.0,71330.0,15.0,Yes,USA
+1078,Amelia Baker,64.0,112759.0,1.0,,USA
+1079,Alexander Evans,59.0,93416.0,22.0,No,Australia
+1080,Leo Lee,18.0,111807.0,3.0,Yes,Canada
+1081,Evelyn Adams,46.0,58313.0,,No,Australia
+1082,John Adams,67.0,71900.0,22.0,Yes,United Kingdom
+1083,Owen Parker,51.0,103840.0,14.0,No,United Kingdom
+1084,Olivia Brown,,59695.0,4.0,,Canada
+1085,John White,,55225.0,18.0,No,United Kingdom
+1086,Harper Cook,18.0,111072.0,15.0,Yes,Canada
+1087,Olivia Campbell,51.0,121367.0,9.0,,United Kingdom
+1088,Evelyn Gold,,74156.0,18.0,Yes,Germany
+1089,Daniel Thomas,65.0,102209.0,3.0,Yes,USA
+1090,Harper Carter,64.0,112453.0,10.0,No,Germany
+1091,Mila Moore,30.0,,17.0,No,Canada
+1092,Grace Hill,65.0,105908.0,7.0,Yes,Canada
+1093,Carter Edwards,,50938.0,15.0,No,Germany
+1094,Chloe Hill,46.0,84164.0,1.0,Yes,USA
+1095,Emily Torres,56.0,79530.0,27.0,Yes,USA
+1096,Owen Walker,41.0,93199.0,25.0,No,Australia
+1097,Carter Turner,43.0,85282.0,27.0,No,
+1098,Daniel Phillips,34.0,72801.0,11.0,No,Australia
+1099,Ava Nelson,24.0,34465.0,17.0,Yes,USA
+1100,William Hill,30.0,28326.0,,Yes,Germany
+1101,David Cooper,22.0,28659.0,,No,United Kingdom
+1102,Grace Lee,43.0,85289.0,19.0,Yes,Germany
+1103,Elijah Jones,,52594.0,25.0,No,Australia
+1104,Emily Turner,20.0,29763.0,24.0,No,Canada
+1105,Lillian Murphy,24.0,113657.0,,No,Germany
+1106,Sarah Wright,,35828.0,15.0,No,Australia
+1107,Elijah Evans,56.0,72588.0,3.0,No,Australia
+1108,Avery Rodriguez,18.0,36221.0,15.0,No,Australia
+1109,Liam Miller,66.0,36211.0,5.0,Yes,Canada
+1110,Nora Cook,,,23.0,Yes,Canada
+1111,Elijah Allen,,121894.0,12.0,No,Canada
+1112,Carter Flores,,62860.0,20.0,No,United Kingdom
+1113,John Morgan,20.0,96558.0,5.0,No,Canada
+1114,Evelyn Morgan,32.0,70337.0,3.0,Yes,Canada
+1115,Chloe Moore,46.0,,9.0,No,Canada
+1116,Abigail Brown,60.0,38515.0,,No,Germany
+1117,Carter Black,49.0,96695.0,9.0,No,Canada
+1118,Anna King,43.0,112227.0,7.0,Yes,United Kingdom
+1119,James Baker,33.0,49904.0,26.0,,Australia
+1120,Lucas Morris,42.0,84935.0,2.0,Yes,Germany
+1121,Emily Evans,45.0,68790.0,23.0,Yes,USA
+1122,Amelia Thomas,26.0,93580.0,,No,Canada
+1123,Zoe Rivera,18.0,100148.0,,Yes,Australia
+1124,Benjamin Hill,46.0,30636.0,21.0,Yes,Australia
+1125,Amelia Roberts,39.0,102129.0,16.0,Yes,Germany
+1126,Chloe Edwards,33.0,,9.0,No,USA
+1127,Victoria Peterson,58.0,46672.0,13.0,Yes,United Kingdom
+1128,Chloe Wilson,68.0,30812.0,28.0,No,Australia
+1129,Carter Jones,61.0,121621.0,27.0,No,Australia
+1130,Alex Edwards,68.0,25654.0,19.0,No,Australia
+1131,Owen Edwards,58.0,79633.0,20.0,Yes,Australia
+1132,Layla Harris,24.0,42143.0,17.0,No,Germany
+1133,Zoe Edwards,31.0,80934.0,6.0,Yes,USA
+1134,Jane Jones,46.0,92334.0,4.0,Yes,Australia
+1135,Elijah Rivera,36.0,128463.0,1.0,Yes,United Kingdom
+1136,Mason Baker,36.0,54087.0,18.0,,United Kingdom
+1137,Benjamin Flores,19.0,36618.0,19.0,No,Canada
+1138,John Clark,58.0,33446.0,9.0,No,Australia
+1139,Jane Murphy,62.0,,13.0,Yes,Australia
+1140,Avery Young,32.0,127127.0,8.0,No,Australia
+1141,Benjamin Black,20.0,73867.0,23.0,No,Australia
+1142,Benjamin Cook,28.0,76028.0,13.0,No,Australia
+1143,Emily Cook,63.0,85101.0,15.0,Yes,United Kingdom
+1144,Robert Rogers,47.0,52200.0,11.0,No,USA
+1145,Zoe Harris,57.0,120107.0,12.0,Yes,USA
+1146,Gabriel Hall,35.0,113074.0,,No,Canada
+1147,Michael Nguyen,68.0,86465.0,4.0,,United Kingdom
+1148,Henry Black,65.0,111436.0,1.0,Yes,Australia
+1149,Charlotte Miller,19.0,112892.0,24.0,Yes,USA
+1150,Scarlett Jackson,49.0,113559.0,,No,Germany
+1151,Lucas Gold,25.0,64148.0,,Yes,Germany
+1152,Mila Cooper,39.0,107928.0,9.0,No,Germany
+1153,Sarah Jackson,23.0,45698.0,10.0,Yes,Australia
+1154,Ava Brown,29.0,67470.0,4.0,No,Australia
+1155,Mia Reed,64.0,117071.0,20.0,Yes,Canada
+1156,Zoe Nelson,57.0,,,No,Canada
+1157,Ethan Young,53.0,78910.0,13.0,Yes,Canada
+1158,Alex Clark,32.0,,12.0,,Germany
+1159,Mia Hill,45.0,81463.0,11.0,Yes,Australia
+1160,David Nguyen,69.0,58757.0,12.0,No,Germany
+1161,Abigail Flores,66.0,,18.0,,Canada
+1162,Leo Campbell,,95247.0,12.0,Yes,Australia
+1163,Isabella Mitchell,35.0,97015.0,16.0,,United Kingdom
+1164,John Miller,19.0,56390.0,5.0,Yes,USA
+1165,Elijah Morgan,30.0,,20.0,No,USA
+1166,Oliver Stewart,62.0,38161.0,25.0,Yes,Canada
+1167,Mason Nguyen,,,12.0,Yes,Germany
+1168,Liam Carter,37.0,105171.0,,No,United Kingdom
+1169,Alexander Blue,46.0,120833.0,25.0,No,Australia
+1170,Mila Jackson,59.0,45836.0,11.0,No,Germany
+1171,Harper Collins,46.0,,,,Canada
+1172,Lillian Nguyen,20.0,91543.0,18.0,No,Germany
+1173,Mila Edwards,,80648.0,25.0,No,Canada
+1174,Jane Smith,20.0,51331.0,3.0,No,USA
+1175,Scarlett Wilson,31.0,,20.0,Yes,USA
+1176,Michael Baker,,94444.0,17.0,Yes,
+1177,Benjamin Cooper,21.0,118109.0,14.0,Yes,United Kingdom
+1178,Riley Gold,,44187.0,1.0,No,
+1179,Abigail Adams,28.0,36957.0,17.0,,Canada
+1180,Ethan Collins,48.0,29379.0,25.0,No,Australia
+1181,Sophia Brown,60.0,52959.0,27.0,No,USA
+1182,Mia Hall,,107018.0,8.0,No,United Kingdom
+1183,Penelope Rogers,,52105.0,5.0,Yes,United Kingdom
+1184,Lucas Hall,47.0,25877.0,5.0,No,Australia
+1185,Chloe Miller,60.0,73353.0,9.0,No,USA
+1186,Victoria Pink,19.0,108788.0,3.0,Yes,Australia
+1187,Jackson Ramirez,66.0,121870.0,19.0,No,Germany
+1188,Leo Rodriguez,26.0,,23.0,No,United Kingdom
+1189,Alexander Collins,45.0,108308.0,,No,United Kingdom
+1190,Oliver Adams,48.0,76567.0,22.0,Yes,Germany
+1191,Oliver Scott,51.0,82913.0,18.0,No,
+1192,Isabella Torres,32.0,27637.0,16.0,Yes,United Kingdom
+1193,Isabella Jones,65.0,97778.0,1.0,,Canada
+1194,Penelope Adams,42.0,67025.0,2.0,No,Canada
+1195,Sophia Roberts,53.0,126187.0,14.0,No,
+1196,Jackson Flores,25.0,,,No,Germany
+1197,Emily Flores,26.0,107464.0,1.0,No,Australia
+1198,Olivia Lewis,,53742.0,26.0,Yes,USA
+1199,Scarlett Rodriguez,,36831.0,26.0,Yes,Australia
+1200,Layla Pink,,110092.0,25.0,,USA
+1201,David Brown,56.0,115879.0,16.0,Yes,Canada
+1202,Matthew Flores,49.0,113370.0,15.0,No,Germany
+1203,Scarlett Wilson,69.0,71762.0,26.0,No,Canada
+1204,Zoe Morris,34.0,129824.0,15.0,No,Germany
+1205,Charlotte Cook,52.0,,12.0,,Australia
+1206,Charlotte Torres,,113741.0,16.0,Yes,USA
+1207,Liam Ramirez,36.0,43830.0,14.0,Yes,United Kingdom
+1208,Gabriel Turner,,80044.0,29.0,No,United Kingdom
+1209,Grace Rivera,46.0,,24.0,No,Germany
+1210,Anna King,24.0,94202.0,,Yes,Germany
+1211,Evelyn Green,45.0,62045.0,23.0,Yes,Canada
+1212,Lucas Torres,26.0,111322.0,15.0,Yes,United Kingdom
+1213,Lucas Wright,45.0,96051.0,19.0,No,Canada
+1214,Madison Flores,23.0,51627.0,8.0,Yes,Australia
+1215,Michael Reed,46.0,40198.0,2.0,No,United Kingdom
+1216,Scarlett Clark,34.0,94521.0,2.0,No,Australia
+1217,Emily Adams,33.0,54475.0,27.0,Yes,USA
+1218,Victoria Harris,40.0,44403.0,10.0,No,Canada
+1219,Avery Wright,48.0,28681.0,3.0,Yes,Germany
+1220,Liam Scott,20.0,116555.0,23.0,No,United Kingdom
+1221,Ella Murphy,38.0,118122.0,,No,Canada
+1222,Sarah Adams,43.0,67292.0,8.0,,Germany
+1223,Mila Roberts,53.0,128057.0,28.0,No,USA
+1224,Owen Hall,59.0,127306.0,23.0,No,United Kingdom
+1225,Ava Edwards,54.0,30629.0,4.0,No,Australia
+1226,Ella Murphy,39.0,118246.0,14.0,Yes,USA
+1227,Noah Adams,59.0,120864.0,,Yes,Germany
+1228,Mila Flores,29.0,102814.0,10.0,No,United Kingdom
+1229,Chloe Lewis,59.0,,29.0,Yes,United Kingdom
+1230,Benjamin Walker,30.0,59765.0,1.0,No,USA
+1231,Lucas Brown,28.0,,4.0,Yes,United Kingdom
+1232,Isabella Allen,33.0,81574.0,1.0,Yes,Germany
+1233,Emily Nguyen,25.0,127828.0,17.0,No,USA
+1234,Penelope Peterson,57.0,115545.0,26.0,,Australia
+1235,Alex Mitchell,57.0,,17.0,No,USA
+1236,Ella Hall,62.0,126711.0,7.0,Yes,USA
+1237,Aria Hill,19.0,97267.0,23.0,No,Australia
+1238,Madison Lee,47.0,65563.0,20.0,Yes,Germany
+1239,Mason Jones,47.0,36332.0,15.0,No,Canada
+1240,Evelyn Carter,29.0,,13.0,Yes,Canada
+1241,Jane Young,27.0,114254.0,28.0,No,Australia
+1242,Matthew Mitchell,,93447.0,,Yes,Germany
+1243,Lucas Gold,,82104.0,28.0,No,United Kingdom
+1244,Elizabeth Rivera,32.0,109335.0,19.0,Yes,
+1245,Scarlett Campbell,33.0,105730.0,24.0,No,Canada
+1246,Ava Carter,34.0,29951.0,13.0,Yes,Germany
+1247,Riley Young,43.0,53333.0,24.0,No,USA
+1248,Alexander Stewart,19.0,46673.0,11.0,No,Germany
+1249,Oliver Hall,67.0,65870.0,27.0,No,Germany
+1250,William Reed,29.0,96101.0,22.0,,Canada
+1251,Nora Blue,68.0,47821.0,15.0,Yes,Canada
+1252,Lillian Nelson,43.0,50494.0,10.0,Yes,United Kingdom
+1253,Sofia Rodriguez,40.0,124477.0,9.0,Yes,United Kingdom
+1254,John Pink,35.0,99160.0,27.0,No,Australia
+1255,Ella Jackson,49.0,25835.0,28.0,,USA
+1256,Olivia Wilson,66.0,43646.0,9.0,No,United Kingdom
+1257,Grace Walker,55.0,102360.0,20.0,No,Canada
+1258,Daniel Wright,64.0,62335.0,28.0,No,Germany
+1259,Henry Jones,20.0,94351.0,1.0,Yes,Australia
+1260,Benjamin Walker,55.0,27429.0,17.0,Yes,United Kingdom
+1261,Charlotte Morris,20.0,66950.0,,Yes,Germany
+1262,Oliver Peterson,47.0,85654.0,10.0,No,Germany
+1263,Charlotte Peterson,18.0,93143.0,5.0,No,United Kingdom
+1264,Nora Lee,47.0,,29.0,No,USA
+1265,Victoria Nguyen,62.0,129234.0,18.0,No,USA
+1266,Emily Black,49.0,122889.0,15.0,No,Australia
+1267,Daniel Rivera,45.0,127326.0,6.0,,USA
+1268,Elizabeth Reed,38.0,102527.0,7.0,No,Australia
+1269,Owen Flores,63.0,111704.0,,Yes,Canada
+1270,Anna Murphy,30.0,56099.0,6.0,Yes,United Kingdom
+1271,Mila Evans,44.0,64385.0,8.0,No,Germany
+1272,Avery White,53.0,60919.0,12.0,No,Australia
+1273,Carter Green,24.0,121952.0,21.0,No,USA
+1274,Sarah Turner,39.0,85782.0,14.0,Yes,Australia
+1275,Benjamin Nguyen,27.0,96116.0,12.0,Yes,Australia
+1276,Liam Parker,56.0,97590.0,23.0,No,USA
+1277,Alexander Cook,32.0,114626.0,10.0,Yes,USA
+1278,Leo Nguyen,32.0,65387.0,22.0,,United Kingdom
+1279,Sophia Moore,21.0,40823.0,20.0,,Germany
+1280,Aria Reed,49.0,71015.0,15.0,No,United Kingdom
+1281,Emily Torres,40.0,127877.0,7.0,Yes,United Kingdom
+1282,Ethan Harris,23.0,40339.0,26.0,Yes,USA
+1283,Layla Clark,41.0,,9.0,No,
+1284,Elijah Peterson,37.0,25706.0,10.0,No,Germany
+1285,Riley Young,54.0,122493.0,10.0,Yes,
+1286,Owen Young,37.0,40728.0,16.0,No,United Kingdom
+1287,Camila Walker,29.0,31997.0,29.0,Yes,Germany
+1288,James Wilson,50.0,128537.0,,Yes,United Kingdom
+1289,Camila Smith,45.0,85408.0,28.0,No,Australia
+1290,Nora Peterson,25.0,83097.0,5.0,No,United Kingdom
+1291,John Parker,,63523.0,23.0,,Canada
+1292,Henry Hill,54.0,50163.0,3.0,No,Germany
+1293,Penelope Collins,39.0,42718.0,18.0,No,USA
+1294,Oliver Mitchell,23.0,112508.0,11.0,Yes,United Kingdom
+1295,Sofia Murphy,38.0,108767.0,15.0,,Germany
+1296,John Jackson,49.0,64619.0,21.0,Yes,Germany
+1297,Carter White,52.0,37126.0,,Yes,United Kingdom
+1298,Charlotte Scott,32.0,114131.0,5.0,Yes,USA
+1299,Riley Brown,22.0,,24.0,Yes,USA
+1300,Emma Young,63.0,65633.0,12.0,No,United Kingdom
+1301,Sophia Morris,67.0,102654.0,,No,Germany
+1302,Owen Lee,65.0,28317.0,15.0,Yes,USA
+1303,Lillian Scott,23.0,69980.0,9.0,No,United Kingdom
+1304,Olivia Wright,42.0,69115.0,,No,United Kingdom
+1305,Michael Parker,63.0,,10.0,,United Kingdom
+1306,Victoria Torres,57.0,,29.0,No,Germany
+1307,Ella Nguyen,46.0,80963.0,28.0,No,USA
+1308,Michael Wilson,24.0,72631.0,,Yes,Germany
+1309,Sophia Young,57.0,74316.0,13.0,No,Canada
+1310,Harper Collins,30.0,84342.0,29.0,,USA
+1311,Lucas Campbell,55.0,40504.0,8.0,Yes,Germany
+1312,Jackson Flores,35.0,93593.0,12.0,No,USA
+1313,Liam Baker,19.0,51660.0,22.0,No,Canada
+1314,Mason Peterson,25.0,,24.0,No,Australia
+1315,Laura Rivera,28.0,,,Yes,
+1316,Michael Nelson,50.0,33605.0,26.0,Yes,Germany
+1317,Henry Nguyen,55.0,82388.0,26.0,No,Canada
+1318,Noah Davis,65.0,106297.0,1.0,No,Canada
+1319,Nora Clark,44.0,80501.0,16.0,,USA
+1320,Nora Hill,37.0,78309.0,,Yes,
+1321,John Rogers,29.0,52043.0,17.0,No,United Kingdom
+1322,Michael Turner,60.0,58635.0,25.0,Yes,USA
+1323,Emily Jackson,48.0,,18.0,No,Germany
+1324,Amelia Jackson,44.0,105691.0,11.0,No,Germany
+1325,Riley Jones,49.0,58132.0,18.0,Yes,Germany
+1326,Victoria Wright,27.0,114387.0,7.0,Yes,Australia
+1327,Benjamin King,20.0,,,No,Germany
+1328,Mia Hall,62.0,,26.0,No,USA
+1329,Emma Stewart,44.0,97107.0,8.0,Yes,USA
+1330,Alexander Reed,,87580.0,6.0,No,Germany
+1331,Lucas Flores,48.0,82889.0,7.0,Yes,Canada
+1332,Grace Phillips,32.0,104553.0,23.0,Yes,Canada
+1333,Owen Wilson,33.0,64236.0,22.0,Yes,
+1334,Alex Smith,30.0,29150.0,10.0,Yes,United Kingdom
+1335,Lucas Mitchell,66.0,44423.0,11.0,Yes,Australia
+1336,Laura Phillips,52.0,29137.0,25.0,No,Germany
+1337,Avery Scott,69.0,54992.0,13.0,Yes,United Kingdom
+1338,William Wilson,28.0,119438.0,9.0,Yes,Canada
+1339,Noah Torres,38.0,69921.0,7.0,Yes,Germany
+1340,Jane Morris,68.0,104369.0,9.0,Yes,United Kingdom
+1341,Aria Adams,28.0,91917.0,13.0,,USA
+1342,Mason Harris,47.0,98690.0,26.0,Yes,Canada
+1343,Harper Pink,65.0,59235.0,3.0,Yes,
+1344,Ava Young,,103975.0,3.0,,USA
+1345,Laura Young,39.0,44122.0,1.0,No,Canada
+1346,Henry Morris,,48956.0,21.0,No,Australia
+1347,Abigail Blue,48.0,,20.0,No,Canada
+1348,Emily Peterson,31.0,83560.0,2.0,Yes,Australia
+1349,Camila Stewart,,107800.0,25.0,No,Australia
+1350,Sofia Miller,67.0,93685.0,,,Australia
+1351,Ava Rogers,66.0,49660.0,15.0,No,Germany
+1352,Jackson Allen,49.0,111064.0,24.0,No,Germany
+1353,Lucas Morgan,53.0,26168.0,6.0,Yes,Australia
+1354,Jackson Davis,49.0,70124.0,13.0,Yes,USA
+1355,Owen Gold,32.0,60897.0,21.0,No,Australia
+1356,Amelia Adams,60.0,,1.0,No,United Kingdom
+1357,Victoria Adams,52.0,77797.0,20.0,No,Australia
+1358,Scarlett Nelson,20.0,60294.0,19.0,,Germany
+1359,Isabella Edwards,33.0,,1.0,Yes,Germany
+1360,Carter Hill,22.0,28516.0,28.0,No,
+1361,Amelia Walker,38.0,44751.0,21.0,No,United Kingdom
+1362,Benjamin Baker,27.0,55373.0,22.0,No,Canada
+1363,Emma Edwards,36.0,55270.0,2.0,No,USA
+1364,Riley Moore,42.0,,15.0,No,USA
+1365,Mason Allen,21.0,,14.0,Yes,USA
+1366,Alexander Roberts,46.0,89817.0,19.0,Yes,Germany
+1367,Liam Harris,36.0,90184.0,11.0,Yes,USA
+1368,Victoria Rodriguez,60.0,104693.0,15.0,Yes,Canada
+1369,Scarlett Allen,19.0,62879.0,6.0,Yes,Canada
+1370,Charlotte Moore,27.0,74597.0,20.0,No,USA
+1371,Zoe Clark,60.0,,9.0,Yes,United Kingdom
+1372,Victoria Nelson,42.0,28626.0,5.0,Yes,Canada
+1373,Emma Roberts,37.0,110936.0,20.0,No,United Kingdom
+1374,Ethan Wilson,65.0,127179.0,2.0,,Germany
+1375,James Blue,36.0,,6.0,Yes,Canada
+1376,Elijah Taylor,40.0,106515.0,26.0,Yes,United Kingdom
+1377,Noah Nguyen,41.0,,18.0,Yes,USA
+1378,Ethan Peterson,28.0,80390.0,28.0,No,Germany
+1379,Madison Jackson,63.0,41645.0,29.0,No,
+1380,Camila White,51.0,,23.0,Yes,Australia
+1381,Alexander Wilson,45.0,79144.0,19.0,No,USA
+1382,Oliver Nguyen,22.0,38382.0,9.0,,Germany
+1383,Zoe Lewis,22.0,29025.0,27.0,No,Germany
+1384,Jackson Murphy,68.0,68226.0,21.0,No,Germany
+1385,Mason Jackson,38.0,104380.0,24.0,No,
+1386,Lillian Campbell,,94711.0,27.0,,Australia
+1387,Sofia Murphy,67.0,,6.0,No,United Kingdom
+1388,Emily Peterson,21.0,99710.0,14.0,No,Germany
+1389,Carter Taylor,66.0,,28.0,No,United Kingdom
+1390,Noah Peterson,59.0,46395.0,,No,
+1391,Michael Adams,37.0,35725.0,24.0,No,Canada
+1392,Mason Scott,55.0,,29.0,No,Canada
+1393,Elizabeth Miller,,,13.0,No,Canada
+1394,Isabella Parker,31.0,121887.0,11.0,Yes,Germany
+1395,Emma Gold,28.0,108732.0,12.0,No,United Kingdom
+1396,Laura Peterson,49.0,104790.0,19.0,Yes,Australia
+1397,Avery Harris,,104557.0,19.0,No,USA
+1398,Gabriel Blue,35.0,96260.0,21.0,Yes,Australia
+1399,Ella Moore,44.0,53690.0,27.0,Yes,Germany
+1400,Leo Carter,35.0,26407.0,26.0,Yes,Canada
+1401,James Stewart,40.0,98568.0,19.0,No,Canada
+1402,Evelyn Peterson,28.0,,,No,United Kingdom
+1403,Jane White,38.0,72340.0,26.0,No,Germany
+1404,Ava Baker,61.0,42794.0,13.0,No,Australia
+1405,Gabriel Clark,22.0,,28.0,,Germany
+1406,Anna Collins,40.0,,14.0,No,Germany
+1407,Sofia Smith,58.0,119952.0,24.0,No,Canada
+1408,Charlotte Nguyen,42.0,74703.0,18.0,No,Australia
+1409,Matthew Blue,58.0,,12.0,No,USA
+1410,Oliver Turner,,116288.0,4.0,,Canada
+1411,Emily Nelson,39.0,,10.0,No,Australia
+1412,Sarah Reed,36.0,124301.0,29.0,No,United Kingdom
+1413,Noah Clark,18.0,39390.0,17.0,No,Canada
+1414,Avery Rivera,24.0,129403.0,4.0,Yes,
+1415,Carter King,21.0,,12.0,Yes,Canada
+1416,Laura Young,18.0,52307.0,13.0,No,Germany
+1417,Ethan Campbell,32.0,,,No,Australia
+1418,Alex Turner,57.0,119049.0,27.0,No,United Kingdom
+1419,William Stewart,29.0,49502.0,29.0,No,Canada
+1420,Elijah Peterson,39.0,120599.0,4.0,Yes,United Kingdom
+1421,Mia Wright,,47486.0,10.0,Yes,Canada
+1422,Anna Roberts,67.0,63258.0,25.0,No,Canada
+1423,Carter Smith,64.0,82716.0,3.0,Yes,USA
+1424,Alex Moore,34.0,122228.0,15.0,,USA
+1425,Elijah Morgan,46.0,128920.0,2.0,No,USA
+1426,Mila Edwards,63.0,106494.0,,No,
+1427,Oliver Rogers,31.0,125552.0,25.0,No,Germany
+1428,Lucas Ramirez,67.0,107768.0,17.0,Yes,Canada
+1429,Camila Black,37.0,35748.0,6.0,,Australia
+1430,Nora Evans,67.0,87785.0,26.0,No,
+1431,Sofia Hill,65.0,101050.0,8.0,,United Kingdom
+1432,Sofia Parker,50.0,,3.0,Yes,United Kingdom
+1433,Lucas Jackson,60.0,99231.0,27.0,Yes,United Kingdom
+1434,Penelope Lewis,32.0,98606.0,25.0,,Australia
+1435,Robert Reed,29.0,118301.0,18.0,Yes,Australia
+1436,Owen Nelson,57.0,66662.0,22.0,No,USA
+1437,Alexander Clark,,,1.0,No,Australia
+1438,Mia Morgan,47.0,107234.0,29.0,Yes,USA
+1439,Isabella Parker,55.0,40123.0,16.0,Yes,Australia
+1440,Abigail Edwards,20.0,125680.0,7.0,Yes,Australia
+1441,Olivia Thomas,,50616.0,3.0,No,Australia
+1442,Noah Smith,43.0,127682.0,23.0,No,USA
+1443,Camila Rivera,47.0,36182.0,4.0,No,Canada
+1444,Penelope Brown,,115369.0,9.0,No,USA
+1445,Sophia Walker,30.0,123878.0,5.0,No,Canada
+1446,Lillian Miller,19.0,87013.0,19.0,No,United Kingdom
+1447,Emma Davis,54.0,56331.0,15.0,Yes,United Kingdom
+1448,Benjamin Jackson,66.0,71098.0,8.0,No,USA
+1449,Anna Ramirez,55.0,51128.0,6.0,No,Canada
+1450,Emma Hall,19.0,,18.0,No,Canada
+1451,Elijah Murphy,53.0,112505.0,,No,Canada
+1452,Anna Peterson,43.0,46876.0,24.0,Yes,United Kingdom
+1453,Elijah Nelson,28.0,33949.0,15.0,No,USA
+1454,Harper Pink,25.0,,26.0,Yes,Germany
+1455,Nora Reed,61.0,115054.0,7.0,Yes,Canada
+1456,Aria Wright,,96206.0,10.0,No,Canada
+1457,Elijah Baker,60.0,49099.0,6.0,No,Germany
+1458,Abigail Nelson,39.0,129871.0,14.0,Yes,USA
+1459,Evelyn Rivera,37.0,37716.0,17.0,Yes,Canada
+1460,Matthew Gold,25.0,77611.0,9.0,No,USA
+1461,Lucas Murphy,46.0,63885.0,19.0,,Canada
+1462,Mia Moore,57.0,78144.0,5.0,No,Australia
+1463,Elijah Collins,43.0,90220.0,23.0,No,Canada
+1464,Ava Moore,47.0,32837.0,7.0,Yes,Australia
+1465,Ella Adams,34.0,74355.0,19.0,No,USA
+1466,Sarah Martin,37.0,,20.0,No,Canada
+1467,Grace White,69.0,44159.0,26.0,No,United Kingdom
+1468,Madison Allen,33.0,127413.0,,Yes,United Kingdom
+1469,Jane Davis,63.0,76012.0,24.0,Yes,Germany
+1470,Layla Torres,60.0,84305.0,2.0,Yes,United Kingdom
+1471,Aria Cooper,24.0,112096.0,25.0,,Australia
+1472,Sofia White,33.0,42106.0,23.0,Yes,United Kingdom
+1473,Riley Rogers,,83123.0,16.0,Yes,United Kingdom
+1474,Lucas Rivera,64.0,33720.0,13.0,Yes,United Kingdom
+1475,John Martin,65.0,62661.0,,,Canada
+1476,Benjamin Parker,44.0,118898.0,6.0,No,Germany
+1477,Victoria Miller,40.0,118794.0,6.0,Yes,USA
+1478,Lucas Young,41.0,,9.0,Yes,Germany
+1479,Oliver Lee,26.0,46120.0,4.0,Yes,Australia
+1480,Zoe King,52.0,,27.0,No,Canada
+1481,Victoria Moore,68.0,83655.0,11.0,Yes,Canada
+1482,Lucas Green,37.0,84643.0,5.0,No,United Kingdom
+1483,Abigail Adams,54.0,,25.0,No,United Kingdom
+1484,John Lewis,59.0,72374.0,17.0,No,Australia
+1485,Scarlett Cook,34.0,67907.0,,Yes,
+1486,Sarah Wright,64.0,75071.0,7.0,Yes,
+1487,Matthew White,48.0,59812.0,27.0,No,Germany
+1488,Noah White,25.0,74570.0,15.0,No,Canada
+1489,Gabriel Brown,32.0,75901.0,25.0,No,USA
+1490,Camila Walker,48.0,85186.0,15.0,No,USA
+1491,Owen Murphy,47.0,,14.0,Yes,Germany
+1492,Owen Davis,63.0,90171.0,13.0,Yes,USA
+1493,Laura Clark,37.0,61160.0,11.0,No,Australia
+1494,Matthew Lewis,56.0,44156.0,28.0,No,USA
+1495,Olivia Gold,29.0,101208.0,,No,Australia
+1496,Ella Smith,66.0,104980.0,26.0,Yes,USA
+1497,Grace Turner,34.0,97320.0,22.0,No,United Kingdom
+1498,William Green,59.0,42929.0,28.0,Yes,USA
+1499,John Edwards,47.0,,24.0,,Australia
+1500,Leo Hill,46.0,113442.0,29.0,Yes,USA
+1501,Henry Wright,36.0,125154.0,9.0,Yes,USA
+1502,Noah Pink,63.0,87559.0,10.0,No,USA
+1503,Carter Young,28.0,79205.0,4.0,Yes,Australia
+1504,Nora Green,51.0,,17.0,Yes,USA
+1505,Penelope Rivera,67.0,89341.0,14.0,Yes,Germany
+1506,Alex Cooper,24.0,120377.0,24.0,Yes,Germany
+1507,Aria Wilson,61.0,67863.0,18.0,No,Australia
+1508,John Rivera,51.0,106837.0,11.0,No,United Kingdom
+1509,Avery White,37.0,90439.0,,No,
+1510,Liam Torres,67.0,32194.0,1.0,No,Canada
+1511,Zoe Morgan,55.0,96387.0,29.0,No,Germany
+1512,Matthew Collins,41.0,106914.0,7.0,Yes,Canada
+1513,Madison Walker,27.0,,28.0,Yes,Australia
+1514,Daniel Baker,49.0,121176.0,,Yes,United Kingdom
+1515,Lucas Taylor,69.0,,9.0,Yes,Canada
+1516,Jane Miller,32.0,54777.0,27.0,No,Canada
+1517,Grace Campbell,54.0,51183.0,28.0,No,Germany
+1518,Gabriel Reed,37.0,52445.0,28.0,Yes,Canada
+1519,Henry Ramirez,20.0,92038.0,,No,Australia
+1520,Aria Green,54.0,112201.0,3.0,Yes,Australia
+1521,Isabella Torres,57.0,41198.0,22.0,Yes,Australia
+1522,Daniel King,25.0,46411.0,23.0,No,Germany
+1523,Grace Green,57.0,75577.0,,No,United Kingdom
+1524,Chloe Morgan,61.0,40867.0,26.0,No,Germany
+1525,Gabriel Flores,40.0,87501.0,25.0,No,Australia
+1526,Amelia Thomas,,39266.0,15.0,No,Germany
+1527,Mila Torres,28.0,64422.0,2.0,,Australia
+1528,Riley Carter,63.0,60208.0,24.0,No,USA
+1529,Grace Harris,25.0,56213.0,14.0,Yes,USA
+1530,Michael Scott,46.0,32367.0,16.0,No,Canada
+1531,Emily Davis,47.0,,7.0,Yes,United Kingdom
+1532,Layla Harris,27.0,60362.0,4.0,Yes,USA
+1533,Laura Harris,56.0,76588.0,18.0,No,
+1534,Mila Rodriguez,45.0,63285.0,24.0,,Germany
+1535,Amelia White,66.0,99755.0,27.0,No,Germany
+1536,Henry Black,53.0,96846.0,5.0,,Canada
+1537,Camila Jones,30.0,61307.0,6.0,Yes,
+1538,William Phillips,49.0,120167.0,27.0,Yes,USA
+1539,Elizabeth Collins,53.0,105280.0,7.0,No,Germany
+1540,Robert Morris,54.0,,15.0,,USA
+1541,Madison Morgan,43.0,,26.0,Yes,USA
+1542,Mason Cook,39.0,109161.0,1.0,,United Kingdom
+1543,Sophia Nguyen,21.0,31378.0,24.0,No,Canada
+1544,Robert Rivera,48.0,109685.0,4.0,Yes,
+1545,Sophia Pink,35.0,,29.0,No,USA
+1546,Emily Mitchell,,52926.0,25.0,Yes,Canada
+1547,Emily Rogers,41.0,128215.0,1.0,Yes,Australia
+1548,Oliver Brown,40.0,123707.0,11.0,Yes,Germany
+1549,Benjamin Brown,39.0,38180.0,18.0,No,Canada
+1550,Evelyn Scott,19.0,117837.0,,Yes,Canada
+1551,Benjamin Stewart,48.0,61931.0,22.0,Yes,Canada
+1552,Nora Morris,28.0,49014.0,11.0,Yes,Germany
+1553,Ethan Lewis,45.0,121472.0,10.0,Yes,Germany
+1554,Michael Martin,63.0,104872.0,27.0,No,Canada
+1555,Elijah Carter,49.0,83502.0,17.0,Yes,United Kingdom
+1556,Charlotte Lewis,22.0,112736.0,4.0,Yes,USA
+1557,Sarah Smith,55.0,30470.0,24.0,Yes,Germany
+1558,Michael Roberts,,121395.0,15.0,Yes,United Kingdom
+1559,Emma Young,57.0,39953.0,26.0,No,
+1560,Ella Green,63.0,129580.0,16.0,Yes,Canada
+1561,Victoria Taylor,41.0,,21.0,Yes,United Kingdom
+1562,Harper Turner,52.0,117969.0,13.0,No,Australia
+1563,Evelyn Gold,61.0,116493.0,9.0,Yes,USA
+1564,Harper Morgan,65.0,31523.0,11.0,Yes,USA
+1565,Madison Morgan,40.0,111923.0,11.0,Yes,Germany
+1566,Charlotte Parker,,82190.0,6.0,No,USA
+1567,Layla Torres,18.0,72761.0,1.0,Yes,Australia
+1568,Elizabeth Collins,48.0,56169.0,22.0,No,United Kingdom
+1569,Matthew Young,,70641.0,6.0,No,United Kingdom
+1570,Jackson Smith,,47990.0,13.0,No,Canada
+1571,Anna Edwards,59.0,,22.0,No,United Kingdom
+1572,Alexander Nguyen,,38419.0,24.0,No,Germany
+1573,Daniel Parker,26.0,39457.0,22.0,No,Australia
+1574,Layla Lee,39.0,92600.0,5.0,No,Canada
+1575,Olivia Young,30.0,128619.0,15.0,Yes,Germany
+1576,Elijah Walker,42.0,101102.0,27.0,Yes,Germany
+1577,Olivia Hall,65.0,58085.0,18.0,No,Germany
+1578,Jane Turner,35.0,122064.0,,No,USA
+1579,Harper Taylor,68.0,75654.0,,No,Germany
+1580,Zoe Rogers,29.0,31130.0,15.0,No,USA
+1581,Grace Blue,57.0,,26.0,No,United Kingdom
+1582,Alex Parker,34.0,95134.0,5.0,No,USA
+1583,Mason Torres,32.0,67982.0,26.0,,Germany
+1584,Elizabeth Parker,59.0,123422.0,4.0,Yes,Australia
+1585,Mila Turner,32.0,90185.0,2.0,No,Australia
+1586,Isabella Peterson,32.0,58477.0,7.0,No,United Kingdom
+1587,Gabriel Adams,56.0,77709.0,10.0,No,Germany
+1588,Grace Thomas,30.0,53716.0,16.0,Yes,USA
+1589,Oliver Cook,34.0,103137.0,10.0,No,Australia
+1590,Owen Wright,49.0,61018.0,18.0,Yes,Canada
+1591,Laura Campbell,26.0,33061.0,17.0,Yes,Germany
+1592,Lillian Harris,,33609.0,21.0,Yes,
+1593,Carter Lee,37.0,60371.0,28.0,No,Canada
+1594,Harper Evans,43.0,,13.0,No,Australia
+1595,Oliver Harris,44.0,45805.0,1.0,Yes,Canada
+1596,William Rodriguez,38.0,32857.0,1.0,Yes,United Kingdom
+1597,Oliver Green,35.0,,15.0,Yes,
+1598,Laura Brown,30.0,33177.0,1.0,,USA
+1599,Abigail Turner,33.0,55111.0,6.0,No,Australia
+1600,Isabella Parker,26.0,113578.0,25.0,Yes,Canada
+1601,Jackson Parker,29.0,109181.0,26.0,No,Germany
+1602,Charlotte Green,61.0,114941.0,13.0,Yes,Germany
+1603,Madison Pink,55.0,,,No,Germany
+1604,Leo Edwards,36.0,,28.0,Yes,United Kingdom
+1605,Avery Clark,24.0,107428.0,1.0,No,United Kingdom
+1606,Emily Roberts,52.0,83031.0,5.0,,Germany
+1607,Owen Black,65.0,100020.0,9.0,No,
+1608,Chloe Young,35.0,30495.0,25.0,Yes,United Kingdom
+1609,Henry Cooper,33.0,53481.0,17.0,No,United Kingdom
+1610,Layla Cooper,56.0,36267.0,16.0,Yes,USA
+1611,Sofia Black,21.0,31743.0,8.0,No,USA
+1612,Owen Morgan,42.0,79800.0,17.0,No,
+1613,Lucas Murphy,,128475.0,15.0,Yes,United Kingdom
+1614,Charlotte Lewis,57.0,73773.0,24.0,No,United Kingdom
+1615,Sarah Black,30.0,82042.0,1.0,No,Canada
+1616,Riley Collins,62.0,,12.0,,Australia
+1617,Emily Torres,34.0,117105.0,,No,Australia
+1618,Robert Torres,66.0,53552.0,24.0,,Canada
+1619,Noah Hall,54.0,90242.0,6.0,No,Canada
+1620,Riley Gold,23.0,70772.0,,No,USA
+1621,Riley Brown,36.0,68730.0,1.0,Yes,Australia
+1622,Grace Nguyen,30.0,53948.0,25.0,,Australia
+1623,Leo Baker,43.0,,1.0,No,Canada
+1624,Jackson Hall,31.0,94093.0,10.0,No,Germany
+1625,Noah Black,48.0,94123.0,10.0,No,Germany
+1626,Jane Rodriguez,21.0,41535.0,3.0,No,USA
+1627,Elijah Miller,,91490.0,17.0,No,Germany
+1628,Emily Thomas,25.0,71562.0,19.0,No,
+1629,Sarah Rivera,42.0,114080.0,,No,Germany
+1630,Victoria Torres,30.0,83535.0,11.0,Yes,United Kingdom
+1631,Layla Ramirez,49.0,123991.0,29.0,,USA
+1632,Grace Morgan,55.0,66269.0,18.0,Yes,Canada
+1633,Jane Thomas,55.0,105674.0,2.0,Yes,Germany
+1634,Robert Pink,45.0,67462.0,9.0,No,United Kingdom
+1635,Harper Morris,47.0,28127.0,24.0,No,Germany
+1636,Sofia Evans,20.0,48147.0,17.0,Yes,United Kingdom
+1637,Michael Black,45.0,70528.0,28.0,Yes,USA
+1638,Harper Rivera,20.0,102095.0,14.0,Yes,Germany
+1639,Emily Clark,62.0,93931.0,4.0,No,United Kingdom
+1640,Mia Flores,51.0,115925.0,29.0,No,Australia
+1641,Mia Edwards,33.0,,17.0,Yes,Australia
+1642,Emma Parker,39.0,124468.0,17.0,Yes,United Kingdom
+1643,John Young,49.0,88749.0,12.0,Yes,Germany
+1644,Olivia Ramirez,55.0,63672.0,28.0,Yes,Germany
+1645,Owen Miller,,38731.0,20.0,Yes,USA
+1646,Jackson Moore,25.0,,,No,USA
+1647,Elizabeth Brown,23.0,123658.0,3.0,,Canada
+1648,Lucas Black,31.0,76024.0,11.0,No,USA
+1649,Aria Rogers,49.0,126121.0,25.0,Yes,Germany
+1650,Laura White,52.0,,18.0,Yes,Canada
+1651,Mason Davis,27.0,57332.0,4.0,,USA
+1652,Avery Jones,20.0,37467.0,17.0,Yes,United Kingdom
+1653,William Mitchell,29.0,66025.0,18.0,No,Australia
+1654,Jane Rodriguez,,38107.0,5.0,No,USA
+1655,John Baker,48.0,102994.0,14.0,Yes,USA
+1656,James Harris,46.0,119202.0,10.0,Yes,United Kingdom
+1657,James Miller,22.0,,15.0,No,Germany
+1658,Daniel Hall,69.0,27581.0,1.0,No,United Kingdom
+1659,Gabriel Cook,42.0,100118.0,16.0,Yes,USA
+1660,Alexander Torres,58.0,76638.0,11.0,No,Germany
+1661,Noah Edwards,,33418.0,,,Canada
+1662,Michael Reed,38.0,,20.0,No,USA
+1663,Avery Stewart,37.0,54113.0,6.0,Yes,
+1664,Olivia Murphy,56.0,109363.0,24.0,,Canada
+1665,Layla Miller,39.0,88044.0,,No,Australia
+1666,James Green,21.0,104955.0,22.0,Yes,Canada
+1667,Emma Adams,30.0,86030.0,,No,United Kingdom
+1668,Alexander Smith,62.0,36814.0,2.0,No,Canada
+1669,Leo Lee,,124340.0,1.0,No,United Kingdom
+1670,Mila Scott,67.0,35024.0,24.0,No,USA
+1671,Anna Miller,66.0,88288.0,24.0,No,
+1672,Abigail Baker,37.0,82836.0,9.0,No,Australia
+1673,Olivia Reed,,,22.0,No,Germany
+1674,Liam Adams,30.0,,12.0,Yes,Germany
+1675,Lucas Baker,34.0,95601.0,17.0,No,Germany
+1676,Michael Clark,53.0,,25.0,,United Kingdom
+1677,Zoe Taylor,50.0,28407.0,28.0,Yes,United Kingdom
+1678,Harper Green,18.0,123943.0,29.0,No,Australia
+1679,Oliver Turner,32.0,57940.0,15.0,No,United Kingdom
+1680,Emily Allen,30.0,30666.0,,Yes,United Kingdom
+1681,Isabella Mitchell,34.0,62122.0,27.0,No,United Kingdom
+1682,Anna Campbell,41.0,50092.0,22.0,No,United Kingdom
+1683,Leo Taylor,,100645.0,10.0,Yes,USA
+1684,Benjamin Morris,67.0,126190.0,29.0,Yes,Australia
+1685,Gabriel Flores,44.0,125468.0,26.0,,United Kingdom
+1686,Mason Thomas,62.0,51505.0,27.0,No,Australia
+1687,Lucas Allen,40.0,61713.0,12.0,Yes,Canada
+1688,Matthew Flores,63.0,79387.0,14.0,No,USA
+1689,Madison Cook,25.0,68169.0,9.0,Yes,United Kingdom
+1690,Jane Taylor,25.0,98282.0,27.0,Yes,USA
+1691,Camila Mitchell,43.0,102511.0,13.0,,USA
+1692,Leo Morris,64.0,76742.0,3.0,No,Canada
+1693,Carter Morris,30.0,65522.0,,Yes,Australia
+1694,Sarah Black,56.0,106132.0,29.0,Yes,USA
+1695,Alex Blue,54.0,128489.0,14.0,Yes,Germany
+1696,Grace Pink,66.0,124397.0,21.0,No,Canada
+1697,Emily Nguyen,45.0,28880.0,10.0,No,Germany
+1698,Daniel Parker,42.0,68454.0,16.0,No,
+1699,Ava Flores,33.0,80711.0,7.0,Yes,Germany
+1700,Chloe Torres,19.0,68539.0,4.0,No,Germany
+1701,Carter King,,,27.0,No,USA
+1702,Jackson Scott,34.0,112985.0,,Yes,USA
+1703,Gabriel Morgan,47.0,39799.0,23.0,Yes,Canada
+1704,Lucas Baker,56.0,129843.0,25.0,No,Australia
+1705,Evelyn Cook,30.0,85102.0,11.0,No,USA
+1706,Lucas Green,49.0,75726.0,16.0,Yes,USA
+1707,Charlotte Jones,67.0,73784.0,20.0,No,United Kingdom
+1708,Laura White,46.0,68333.0,4.0,Yes,USA
+1709,Zoe Davis,63.0,65828.0,22.0,Yes,Australia
+1710,Lucas Rivera,47.0,94526.0,22.0,No,United Kingdom
+1711,Gabriel Moore,35.0,79362.0,23.0,No,Germany
+1712,Noah Parker,30.0,78997.0,17.0,No,Germany
+1713,Jackson Turner,60.0,75341.0,13.0,No,United Kingdom
+1714,Amelia Nguyen,38.0,44073.0,11.0,,United Kingdom
+1715,Layla Thomas,47.0,,3.0,No,United Kingdom
+1716,Ava Pink,,39549.0,9.0,,Canada
+1717,Michael Scott,65.0,108795.0,,No,Australia
+1718,Madison Green,34.0,81920.0,22.0,Yes,Australia
+1719,Emma Turner,,110326.0,21.0,No,Germany
+1720,Jane King,36.0,100515.0,11.0,No,Germany
+1721,Noah Morris,69.0,45316.0,16.0,Yes,Germany
+1722,Grace Nelson,32.0,51183.0,19.0,,USA
+1723,Jackson Young,26.0,118860.0,27.0,Yes,Germany
+1724,Elizabeth King,69.0,49624.0,,Yes,United Kingdom
+1725,Michael Rodriguez,27.0,87515.0,14.0,Yes,Germany
+1726,Robert Davis,61.0,128712.0,17.0,No,United Kingdom
+1727,Leo Ramirez,48.0,,3.0,Yes,Canada
+1728,Sarah Pink,40.0,71705.0,4.0,Yes,USA
+1729,Mason Parker,69.0,114326.0,16.0,Yes,USA
+1730,Harper Torres,47.0,51756.0,16.0,Yes,Australia
+1731,Elizabeth Wilson,50.0,85390.0,21.0,Yes,Canada
+1732,Harper Moore,69.0,93369.0,26.0,Yes,United Kingdom
+1733,Leo Martin,26.0,95821.0,25.0,Yes,Canada
+1734,Oliver Flores,64.0,34589.0,4.0,Yes,USA
+1735,Madison Mitchell,18.0,,19.0,No,United Kingdom
+1736,Mila Phillips,61.0,98181.0,26.0,No,Canada
+1737,Emma Evans,52.0,69786.0,17.0,No,USA
+1738,Jackson Collins,28.0,119686.0,13.0,Yes,United Kingdom
+1739,Emily White,51.0,101425.0,26.0,Yes,United Kingdom
+1740,Layla Baker,33.0,55286.0,22.0,Yes,USA
+1741,Anna Carter,26.0,128081.0,23.0,No,United Kingdom
+1742,Victoria Wright,49.0,40994.0,26.0,Yes,USA
+1743,Noah Peterson,32.0,126039.0,24.0,Yes,Germany
+1744,James Rivera,29.0,115198.0,28.0,Yes,Germany
+1745,Grace Scott,50.0,129672.0,1.0,No,United Kingdom
+1746,Olivia Mitchell,,51639.0,12.0,No,United Kingdom
+1747,Abigail Lee,31.0,42205.0,4.0,Yes,USA
+1748,Robert Walker,25.0,81677.0,11.0,No,United Kingdom
+1749,John Torres,25.0,,5.0,Yes,Australia
+1750,Owen Lewis,44.0,98313.0,2.0,,
+1751,Harper Torres,29.0,118851.0,17.0,No,United Kingdom
+1752,Jackson Rivera,18.0,117509.0,8.0,No,United Kingdom
+1753,Mason Morgan,,43316.0,6.0,No,Canada
+1754,John Rivera,57.0,52304.0,21.0,No,United Kingdom
+1755,Riley Morris,59.0,,29.0,Yes,Australia
+1756,Leo Thomas,68.0,121058.0,9.0,Yes,Germany
+1757,Lucas Parker,28.0,112876.0,13.0,No,Canada
+1758,James Murphy,56.0,110366.0,11.0,No,USA
+1759,James Davis,60.0,38403.0,29.0,Yes,USA
+1760,Chloe Morgan,48.0,105052.0,16.0,Yes,Germany
+1761,Camila Young,34.0,109627.0,16.0,Yes,USA
+1762,Abigail Adams,50.0,,27.0,Yes,
+1763,Chloe Allen,49.0,56932.0,2.0,,United Kingdom
+1764,Harper Miller,46.0,121090.0,10.0,No,Germany
+1765,Gabriel Jones,38.0,61701.0,12.0,No,Canada
+1766,David Martin,38.0,,8.0,Yes,United Kingdom
+1767,Evelyn Green,57.0,124226.0,11.0,Yes,USA
+1768,Evelyn Harris,,82241.0,10.0,No,USA
+1769,Elizabeth Cooper,23.0,35367.0,,No,Canada
+1770,Avery Cooper,39.0,90030.0,25.0,No,Australia
+1771,Grace Rivera,67.0,71505.0,17.0,Yes,Canada
+1772,Amelia Allen,55.0,58332.0,7.0,No,Germany
+1773,David Nguyen,54.0,110178.0,24.0,Yes,Canada
+1774,Sarah Murphy,,101325.0,3.0,,USA
+1775,Amelia Flores,68.0,60268.0,,No,Australia
+1776,Victoria Scott,25.0,,13.0,No,Australia
+1777,Elizabeth Lee,58.0,50563.0,19.0,Yes,Canada
+1778,Harper Wright,66.0,,,Yes,Germany
+1779,Aria Lewis,52.0,80182.0,9.0,Yes,USA
+1780,Victoria Blue,68.0,57991.0,19.0,,United Kingdom
+1781,Matthew Rodriguez,28.0,129601.0,13.0,Yes,Australia
+1782,Abigail Edwards,41.0,72663.0,22.0,Yes,Canada
+1783,Mia Rivera,66.0,90886.0,8.0,No,Germany
+1784,Charlotte Wright,38.0,108848.0,22.0,,Germany
+1785,Leo Edwards,68.0,49127.0,18.0,,USA
+1786,David Smith,19.0,82692.0,29.0,Yes,Australia
+1787,Benjamin Moore,57.0,119389.0,23.0,No,
+1788,Liam Walker,36.0,62500.0,2.0,No,United Kingdom
+1789,Grace Cooper,56.0,,,,United Kingdom
+1790,Layla Clark,45.0,109146.0,18.0,No,United Kingdom
+1791,Benjamin Torres,34.0,114126.0,11.0,Yes,Germany
+1792,Ava Edwards,,119979.0,1.0,Yes,Australia
+1793,Sofia Scott,36.0,,14.0,Yes,USA
+1794,Liam Jackson,55.0,32170.0,16.0,Yes,USA
+1795,Leo Clark,45.0,38303.0,11.0,No,United Kingdom
+1796,Isabella Smith,19.0,96743.0,1.0,Yes,Australia
+1797,Olivia Morris,55.0,102852.0,7.0,No,Australia
+1798,Madison Stewart,54.0,60187.0,29.0,,Canada
+1799,Jane Rivera,68.0,90034.0,16.0,No,Australia
+1800,Elijah Edwards,69.0,,,Yes,Australia
+1801,Aria Torres,,26893.0,15.0,No,USA
+1802,Gabriel Morris,39.0,38753.0,14.0,Yes,Australia
+1803,Emily Smith,43.0,63090.0,28.0,No,Australia
+1804,Anna Scott,66.0,89922.0,21.0,Yes,USA
+1805,Riley Campbell,60.0,101768.0,11.0,,Australia
+1806,Alex Hill,53.0,84412.0,16.0,Yes,USA
+1807,Laura Davis,30.0,81030.0,19.0,Yes,Canada
+1808,Ethan Torres,69.0,,17.0,No,Germany
+1809,Henry Reed,49.0,93653.0,27.0,No,USA
+1810,Lucas Walker,34.0,61929.0,26.0,Yes,USA
+1811,Riley Wright,58.0,73291.0,6.0,,Australia
+1812,Benjamin Stewart,53.0,29042.0,11.0,Yes,USA
+1813,David Scott,63.0,87574.0,17.0,Yes,United Kingdom
+1814,Anna Smith,36.0,62201.0,9.0,No,United Kingdom
+1815,Lillian Cook,52.0,117282.0,18.0,,Canada
+1816,Alex Hall,63.0,39016.0,17.0,Yes,USA
+1817,Mason Cooper,57.0,50022.0,12.0,Yes,Australia
+1818,Anna Rivera,45.0,,23.0,Yes,Australia
+1819,Lillian Parker,18.0,52938.0,,Yes,Germany
+1820,Owen Brown,59.0,68678.0,22.0,No,Canada
+1821,Grace Flores,35.0,,5.0,No,Australia
+1822,Elijah Parker,65.0,86720.0,11.0,No,Germany
+1823,Anna Green,,81805.0,4.0,Yes,Australia
+1824,Alexander Hill,50.0,99323.0,27.0,Yes,Germany
+1825,Amelia Taylor,29.0,26986.0,4.0,,United Kingdom
+1826,Benjamin Rogers,25.0,101478.0,,Yes,United Kingdom
+1827,Ella Phillips,,107994.0,26.0,Yes,Australia
+1828,Sophia Green,33.0,37161.0,24.0,Yes,Canada
+1829,Chloe Baker,67.0,,23.0,No,USA
+1830,Penelope Lewis,21.0,119699.0,25.0,Yes,Canada
+1831,Olivia Nguyen,55.0,85924.0,17.0,No,Canada
+1832,Riley Collins,61.0,126311.0,7.0,Yes,USA
+1833,Isabella Blue,44.0,124273.0,26.0,No,United Kingdom
+1834,Laura Blue,26.0,99308.0,4.0,Yes,United Kingdom
+1835,Lucas Walker,64.0,,23.0,No,USA
+1836,Lucas Clark,33.0,88745.0,13.0,No,Germany
+1837,Scarlett Clark,29.0,26211.0,12.0,Yes,Canada
+1838,Jackson Scott,48.0,25229.0,1.0,Yes,Australia
+1839,Mila Martin,41.0,73542.0,21.0,,United Kingdom
+1840,Jane Smith,31.0,,19.0,Yes,
+1841,Madison White,62.0,126489.0,21.0,,USA
+1842,Mia Miller,,,,Yes,Australia
+1843,Emily Jones,51.0,72779.0,18.0,No,Australia
+1844,Alex Walker,20.0,107421.0,,Yes,Canada
+1845,Riley Wilson,41.0,117244.0,20.0,No,USA
+1846,Mia White,59.0,90584.0,3.0,No,Australia
+1847,Owen Ramirez,26.0,44950.0,29.0,Yes,United Kingdom
+1848,Liam Gold,43.0,40173.0,17.0,No,USA
+1849,Henry Murphy,37.0,83032.0,12.0,Yes,United Kingdom
+1850,Avery Adams,57.0,,10.0,Yes,Germany
+1851,Chloe Peterson,27.0,53036.0,8.0,No,Australia
+1852,Charlotte Evans,36.0,96356.0,15.0,No,USA
+1853,Amelia Harris,20.0,39292.0,5.0,No,United Kingdom
+1854,Laura Torres,41.0,,4.0,No,Australia
+1855,Layla Cooper,22.0,69377.0,,No,Canada
+1856,Ella Walker,20.0,114317.0,28.0,,United Kingdom
+1857,Benjamin Harris,44.0,92838.0,21.0,No,United Kingdom
+1858,Aria Morris,33.0,92819.0,20.0,Yes,Germany
+1859,Matthew Taylor,66.0,40620.0,19.0,Yes,Canada
+1860,James Mitchell,32.0,55461.0,21.0,No,Germany
+1861,Jane Turner,52.0,,4.0,No,Canada
+1862,Oliver Campbell,29.0,123426.0,15.0,No,United Kingdom
+1863,James Rivera,58.0,113719.0,17.0,No,Germany
+1864,Charlotte Phillips,61.0,34472.0,12.0,No,Australia
+1865,Ella Green,43.0,94263.0,3.0,Yes,Canada
+1866,Harper Peterson,64.0,82602.0,10.0,Yes,United Kingdom
+1867,Ava Turner,51.0,50523.0,15.0,Yes,
+1868,Henry Walker,40.0,55766.0,10.0,No,Canada
+1869,Owen Miller,48.0,128262.0,24.0,,Canada
+1870,Sarah Martin,67.0,91060.0,23.0,Yes,Australia
+1871,Lucas Carter,37.0,34079.0,,No,Canada
+1872,Jackson Roberts,29.0,33399.0,1.0,No,Canada
+1873,Gabriel Green,40.0,85726.0,3.0,No,Australia
+1874,Matthew Baker,,117906.0,,Yes,Australia
+1875,Oliver Ramirez,40.0,41532.0,26.0,No,Germany
+1876,Nora Wilson,65.0,107357.0,27.0,Yes,United Kingdom
+1877,Mason Murphy,65.0,68162.0,12.0,No,United Kingdom
+1878,Emily Lee,18.0,28749.0,1.0,,Germany
+1879,Lucas King,42.0,36353.0,3.0,Yes,United Kingdom
+1880,Lillian Nguyen,19.0,53477.0,3.0,No,Canada
+1881,Sarah King,47.0,49570.0,5.0,No,Germany
+1882,Leo Green,20.0,111373.0,19.0,No,Germany
+1883,Emma Turner,38.0,,29.0,Yes,United Kingdom
+1884,Lillian Murphy,42.0,63104.0,25.0,No,USA
+1885,David Davis,37.0,88370.0,1.0,No,United Kingdom
+1886,Sofia Harris,66.0,,4.0,No,USA
+1887,Harper Lewis,69.0,93359.0,29.0,No,Germany
+1888,Elijah Peterson,39.0,79880.0,29.0,No,USA
+1889,Ella Jones,38.0,37916.0,26.0,Yes,Canada
+1890,Mila Rivera,50.0,105703.0,26.0,Yes,Australia
+1891,Elizabeth Smith,69.0,66445.0,4.0,No,
+1892,Grace Murphy,55.0,72636.0,17.0,No,Australia
+1893,Jackson Morris,32.0,98927.0,14.0,Yes,Canada
+1894,Harper Scott,63.0,103194.0,18.0,No,Australia
+1895,Lucas Miller,69.0,54685.0,27.0,No,Canada
+1896,Leo Miller,32.0,76134.0,1.0,No,Australia
+1897,Jackson Edwards,63.0,113916.0,22.0,No,Australia
+1898,Zoe Campbell,42.0,119455.0,16.0,No,United Kingdom
+1899,Leo Adams,38.0,92847.0,3.0,No,
+1900,Penelope Green,41.0,,23.0,No,Australia
+1901,Riley Parker,22.0,69333.0,21.0,No,Germany
+1902,Amelia Rivera,23.0,83865.0,9.0,Yes,United Kingdom
+1903,Charlotte White,,104096.0,23.0,Yes,USA
+1904,Layla Flores,60.0,,4.0,,United Kingdom
+1905,Nora Nelson,65.0,,21.0,No,USA
+1906,Madison Rodriguez,61.0,85686.0,5.0,No,Canada
+1907,Ethan Adams,64.0,73733.0,11.0,No,Australia
+1908,Chloe Phillips,40.0,129089.0,21.0,Yes,Germany
+1909,Matthew Cooper,21.0,50993.0,26.0,Yes,United Kingdom
+1910,Sofia Phillips,,55492.0,9.0,Yes,United Kingdom
+1911,Henry Gold,35.0,45981.0,26.0,Yes,United Kingdom
+1912,Harper Jones,38.0,49143.0,,No,United Kingdom
+1913,Camila Gold,45.0,102603.0,6.0,No,Australia
+1914,James Mitchell,,114452.0,24.0,No,USA
+1915,Matthew Smith,39.0,85277.0,11.0,Yes,
+1916,Oliver Phillips,57.0,74990.0,9.0,,Canada
+1917,Leo Carter,40.0,87888.0,29.0,,Australia
+1918,Oliver Campbell,20.0,,,Yes,Australia
+1919,Alexander Brown,57.0,,23.0,Yes,Canada
+1920,Aria Baker,,74999.0,28.0,Yes,Australia
+1921,Avery Evans,,128013.0,3.0,Yes,USA
+1922,Grace Torres,42.0,127811.0,1.0,Yes,Germany
+1923,Gabriel Green,69.0,129879.0,20.0,,Canada
+1924,Emma Clark,66.0,95309.0,29.0,No,United Kingdom
+1925,Owen Evans,25.0,37446.0,22.0,Yes,USA
+1926,Zoe Cooper,28.0,55733.0,19.0,No,Germany
+1927,Victoria Harris,,101000.0,14.0,No,USA
+1928,Laura Morgan,62.0,73632.0,17.0,,USA
+1929,Riley Edwards,54.0,46576.0,22.0,No,United Kingdom
+1930,Madison Wilson,62.0,28320.0,14.0,Yes,Germany
+1931,Sophia Hall,55.0,,17.0,No,USA
+1932,Ethan Pink,46.0,128002.0,,No,United Kingdom
+1933,Noah Lewis,22.0,78463.0,27.0,No,Canada
+1934,Matthew Walker,26.0,,14.0,Yes,United Kingdom
+1935,Owen Rivera,65.0,42948.0,12.0,No,Australia
+1936,Sophia Black,19.0,63826.0,16.0,Yes,United Kingdom
+1937,Anna Allen,18.0,114051.0,1.0,Yes,United Kingdom
+1938,Isabella Allen,57.0,52867.0,13.0,Yes,United Kingdom
+1939,Emma Thomas,68.0,85231.0,6.0,,USA
+1940,Zoe Young,,91262.0,17.0,No,Germany
+1941,Abigail Turner,28.0,116356.0,12.0,Yes,United Kingdom
+1942,Harper Parker,45.0,97233.0,23.0,Yes,United Kingdom
+1943,Benjamin Davis,61.0,,19.0,Yes,Australia
+1944,Sophia Blue,29.0,37963.0,6.0,Yes,Australia
+1945,Matthew Walker,56.0,89360.0,7.0,Yes,Canada
+1946,Harper Lewis,43.0,74434.0,1.0,No,Canada
+1947,Charlotte Peterson,30.0,91617.0,1.0,Yes,Australia
+1948,David Taylor,25.0,45269.0,29.0,No,Germany
+1949,Daniel Murphy,45.0,,5.0,No,Canada
+1950,David Gold,47.0,122352.0,6.0,Yes,Germany
+1951,Grace Collins,26.0,104732.0,16.0,No,Australia
+1952,Anna Stewart,56.0,106494.0,25.0,No,Canada
+1953,Zoe Walker,48.0,113905.0,16.0,No,United Kingdom
+1954,Ava Martin,,102225.0,14.0,Yes,
+1955,Noah Torres,64.0,107867.0,1.0,Yes,Canada
+1956,Chloe Campbell,51.0,62528.0,13.0,Yes,Germany
+1957,Alexander Martin,48.0,103972.0,20.0,Yes,Germany
+1958,Zoe Carter,69.0,90602.0,10.0,,Canada
+1959,Carter Harris,42.0,121261.0,24.0,Yes,Germany
+1960,Olivia Nguyen,29.0,115748.0,10.0,Yes,Canada
+1961,Amelia Adams,18.0,58332.0,9.0,No,Canada
+1962,Avery Reed,,115937.0,13.0,No,Germany
+1963,Sofia Green,57.0,,3.0,Yes,USA
+1964,Alex Baker,54.0,94206.0,27.0,No,United Kingdom
+1965,Elizabeth Mitchell,64.0,116137.0,18.0,Yes,Australia
+1966,Harper Cook,18.0,27251.0,20.0,Yes,United Kingdom
+1967,Mason Evans,18.0,70717.0,2.0,Yes,Australia
+1968,Carter Thomas,59.0,,17.0,No,Australia
+1969,Layla Edwards,59.0,52027.0,28.0,Yes,United Kingdom
+1970,Emily Scott,38.0,122382.0,19.0,Yes,Canada
+1971,Charlotte Allen,32.0,111551.0,23.0,Yes,Germany
+1972,William Martin,34.0,34583.0,13.0,Yes,USA
+1973,Lucas Jackson,39.0,75387.0,13.0,No,USA
+1974,Sofia Carter,55.0,48104.0,,Yes,USA
+1975,Avery Jones,52.0,37224.0,2.0,No,United Kingdom
+1976,Riley Adams,62.0,85624.0,1.0,No,United Kingdom
+1977,Emily Green,33.0,81058.0,24.0,Yes,Canada
+1978,Liam Cooper,25.0,129320.0,5.0,Yes,USA
+1979,Riley Moore,,,24.0,No,Canada
+1980,William Martin,34.0,,,No,USA
+1981,Benjamin Hill,34.0,103572.0,29.0,No,United Kingdom
+1982,Alexander Cooper,43.0,110469.0,28.0,No,
+1983,Carter Torres,30.0,102928.0,7.0,,
+1984,Chloe Scott,34.0,98474.0,,No,Germany
+1985,Victoria Scott,55.0,29141.0,22.0,No,Germany
+1986,Camila Evans,34.0,48350.0,13.0,No,Australia
+1987,Lillian Jackson,,100082.0,29.0,,USA
+1988,Layla Evans,31.0,95871.0,23.0,Yes,Germany
+1989,Madison Morgan,62.0,30077.0,28.0,Yes,Australia
+1990,Laura Torres,23.0,,,Yes,Australia
+1991,Oliver Campbell,52.0,96147.0,,No,Australia
+1992,Mia White,63.0,84180.0,21.0,No,Canada
+1993,John Torres,31.0,65857.0,7.0,Yes,
+1994,Victoria Brown,64.0,126196.0,1.0,Yes,Australia
+1995,Sofia Taylor,25.0,,5.0,No,Germany
+1996,Layla Torres,32.0,84902.0,,Yes,USA
+1997,Aria Green,44.0,30577.0,28.0,No,
+1998,Isabella Baker,30.0,45002.0,29.0,No,Canada
+1999,Oliver Collins,,75711.0,8.0,No,Germany
+2000,John Murphy,48.0,64451.0,15.0,No,Germany
+2001,Ella Thomas,,124811.0,20.0,No,United Kingdom
+2002,James Thomas,23.0,74103.0,,No,
+2003,Victoria Morgan,22.0,53647.0,2.0,Yes,Germany
+2004,Amelia Green,39.0,59831.0,5.0,Yes,United Kingdom
+2005,Emma Cooper,66.0,125304.0,,Yes,Germany
+2006,Nora Baker,40.0,121498.0,25.0,No,United Kingdom
+2007,Owen Phillips,42.0,120119.0,5.0,Yes,United Kingdom
+2008,Mila Black,51.0,91830.0,6.0,No,Germany
+2009,Carter Rogers,43.0,105632.0,2.0,No,Australia
+2010,Ella Hall,64.0,,26.0,No,Germany
+2011,Robert Moore,22.0,,26.0,No,USA
+2012,Henry Allen,43.0,49398.0,1.0,Yes,United Kingdom
+2013,David Nguyen,37.0,86554.0,4.0,Yes,Canada
+2014,Emily Cooper,,75755.0,,Yes,United Kingdom
+2015,Anna Rodriguez,23.0,,22.0,No,USA
+2016,Ava Rivera,67.0,47340.0,26.0,Yes,Canada
+2017,Camila Morris,35.0,,1.0,Yes,Canada
+2018,Sofia Torres,,88884.0,1.0,Yes,Germany
+2019,Laura Phillips,34.0,109361.0,8.0,No,Australia
+2020,Henry Morgan,31.0,42482.0,20.0,Yes,Germany
+2021,Harper Roberts,31.0,,16.0,No,Canada
+2022,Victoria Peterson,30.0,,21.0,,Canada
+2023,Alex Rogers,24.0,99854.0,13.0,,Australia
+2024,Sarah White,61.0,66256.0,23.0,Yes,United Kingdom
+2025,Michael Rivera,32.0,106110.0,24.0,Yes,Australia
+2026,Madison Walker,36.0,39650.0,26.0,Yes,Germany
+2027,Victoria Gold,60.0,,23.0,No,United Kingdom
+2028,Alexander Rodriguez,64.0,53930.0,18.0,Yes,Germany
+2029,Nora Edwards,61.0,110707.0,20.0,Yes,Australia
+2030,Zoe Carter,52.0,125400.0,10.0,No,United Kingdom
+2031,Alexander Stewart,34.0,36801.0,12.0,No,Australia
+2032,Isabella Harris,52.0,76360.0,1.0,No,USA
+2033,Amelia Brown,36.0,112908.0,10.0,No,Canada
+2034,Benjamin Adams,37.0,41559.0,9.0,Yes,United Kingdom
+2035,Gabriel Moore,53.0,57334.0,3.0,Yes,Canada
+2036,Layla Parker,,38288.0,28.0,No,USA
+2037,Oliver Gold,49.0,47398.0,19.0,Yes,United Kingdom
+2038,Emily Taylor,65.0,101230.0,,No,Canada
+2039,Owen Green,61.0,37191.0,9.0,Yes,Canada
+2040,Robert Roberts,57.0,43051.0,,No,United Kingdom
+2041,Layla Brown,41.0,,19.0,Yes,Canada
+2042,Zoe Wright,34.0,35737.0,16.0,No,Canada
+2043,Ava Gold,24.0,90140.0,24.0,No,United Kingdom
+2044,Alex Allen,60.0,,18.0,Yes,Canada
+2045,Henry Wilson,67.0,75975.0,14.0,Yes,
+2046,Emily Gold,18.0,30147.0,29.0,Yes,Germany
+2047,Daniel Mitchell,52.0,75508.0,3.0,,Germany
+2048,Oliver White,,77224.0,2.0,,USA
+2049,Robert Cooper,53.0,44643.0,1.0,No,Germany
+2050,Henry Hall,30.0,63967.0,18.0,Yes,Germany
+2051,Mila Thomas,23.0,123850.0,24.0,Yes,USA
+2052,Gabriel Pink,,128535.0,9.0,No,Canada
+2053,Zoe White,54.0,65733.0,13.0,No,Canada
+2054,Scarlett Young,65.0,109003.0,2.0,Yes,Germany
+2055,Isabella Black,32.0,59808.0,7.0,No,
+2056,Owen Reed,64.0,92288.0,16.0,,Canada
+2057,Scarlett Moore,21.0,83959.0,21.0,Yes,Australia
+2058,Elijah White,,26849.0,19.0,No,United Kingdom
+2059,William Harris,33.0,,25.0,Yes,
+2060,Aria Mitchell,45.0,,15.0,Yes,United Kingdom
+2061,Sofia Hill,33.0,85740.0,22.0,No,Germany
+2062,Ava Morris,21.0,111322.0,11.0,Yes,United Kingdom
+2063,Nora Brown,62.0,69565.0,1.0,,United Kingdom
+2064,Layla Mitchell,43.0,45183.0,21.0,Yes,Australia
+2065,Henry Mitchell,45.0,26132.0,7.0,No,Canada
+2066,Evelyn Moore,49.0,63259.0,20.0,No,Australia
+2067,Sofia Flores,62.0,121612.0,8.0,,Germany
+2068,Sarah Hall,19.0,88668.0,10.0,,United Kingdom
+2069,Ethan Jackson,48.0,63563.0,5.0,No,Canada
+2070,Leo Wright,20.0,117227.0,9.0,Yes,United Kingdom
+2071,Lucas Cooper,25.0,35931.0,25.0,Yes,United Kingdom
+2072,Zoe Collins,41.0,98169.0,25.0,No,
+2073,Abigail Moore,32.0,75639.0,1.0,Yes,United Kingdom
+2074,Elizabeth Turner,60.0,128313.0,2.0,No,USA
+2075,Oliver Murphy,48.0,83901.0,19.0,No,Canada
+2076,Emily Nelson,26.0,125417.0,14.0,Yes,Canada
+2077,Evelyn Ramirez,56.0,26044.0,20.0,Yes,USA
+2078,Mila Blue,62.0,71691.0,10.0,No,Germany
+2079,Michael Phillips,19.0,125735.0,9.0,No,United Kingdom
+2080,Sofia Peterson,25.0,49363.0,10.0,No,United Kingdom
+2081,Lillian Morris,24.0,71694.0,29.0,,Canada
+2082,Noah Walker,61.0,26582.0,6.0,,Germany
+2083,Emily Davis,68.0,104910.0,17.0,No,Germany
+2084,Benjamin Phillips,56.0,91844.0,28.0,,Germany
+2085,Camila Torres,59.0,,25.0,No,
+2086,Carter Nguyen,33.0,99329.0,6.0,No,Germany
+2087,Isabella Nelson,,26620.0,4.0,Yes,USA
+2088,Jane Taylor,47.0,87224.0,20.0,No,Australia
+2089,William Scott,27.0,81655.0,3.0,,Germany
+2090,Emma Campbell,55.0,120419.0,23.0,Yes,Australia
+2091,Jane Hill,,62534.0,19.0,No,United Kingdom
+2092,William Torres,67.0,,18.0,Yes,Germany
+2093,Evelyn Edwards,22.0,64390.0,26.0,No,Canada
+2094,Abigail Harris,46.0,96629.0,24.0,,United Kingdom
+2095,Leo Nguyen,56.0,80856.0,4.0,Yes,USA
+2096,Henry Reed,51.0,,8.0,Yes,USA
+2097,Amelia Turner,60.0,80809.0,17.0,,Australia
+2098,Alexander Collins,62.0,47259.0,5.0,No,Australia
+2099,Sarah Clark,40.0,45655.0,13.0,Yes,Canada
+2100,Liam Blue,22.0,58005.0,25.0,Yes,Canada
+2101,Laura Roberts,47.0,56629.0,1.0,No,USA
+2102,Benjamin Green,23.0,48610.0,27.0,No,Germany
+2103,Elijah Reed,63.0,82184.0,13.0,No,USA
+2104,Daniel Torres,61.0,46602.0,4.0,No,USA
+2105,Owen Scott,21.0,110945.0,22.0,No,
+2106,Charlotte Green,46.0,36110.0,26.0,Yes,Australia
+2107,Mia Hill,40.0,31073.0,24.0,No,Canada
+2108,Jackson Stewart,23.0,125846.0,14.0,Yes,Canada
+2109,Emily King,49.0,105818.0,3.0,No,Canada
+2110,Matthew Wilson,59.0,35195.0,5.0,Yes,USA
+2111,Charlotte Harris,35.0,26537.0,7.0,Yes,Germany
+2112,Laura Rivera,32.0,42138.0,1.0,No,USA
+2113,John Lee,57.0,69328.0,23.0,Yes,United Kingdom
+2114,Harper Rogers,49.0,71202.0,29.0,Yes,Canada
+2115,Zoe Martin,26.0,65164.0,12.0,Yes,Canada
+2116,Aria Taylor,54.0,114743.0,,Yes,
+2117,Madison Scott,27.0,79659.0,24.0,No,Canada
+2118,Emma Nelson,37.0,111155.0,8.0,Yes,Canada
+2119,Zoe Adams,23.0,,25.0,No,Canada
+2120,Chloe Wilson,65.0,49845.0,6.0,Yes,United Kingdom
+2121,David Scott,20.0,114846.0,28.0,No,USA
+2122,Robert Flores,,128435.0,22.0,,Canada
+2123,Sarah Parker,28.0,55562.0,2.0,No,Germany
+2124,Daniel Hill,60.0,53036.0,19.0,Yes,United Kingdom
+2125,Grace Miller,34.0,85752.0,20.0,No,Australia
+2126,Nora Walker,49.0,99233.0,20.0,No,United Kingdom
+2127,Harper Green,,108049.0,24.0,Yes,USA
+2128,Ella Green,21.0,93681.0,,No,United Kingdom
+2129,Ava Green,34.0,52818.0,1.0,,Australia
+2130,Matthew Adams,58.0,55544.0,10.0,Yes,Germany
+2131,William Roberts,36.0,87532.0,16.0,No,Australia
+2132,Carter Thomas,22.0,103636.0,4.0,Yes,United Kingdom
+2133,Riley Scott,49.0,82705.0,27.0,,Australia
+2134,Ava Miller,39.0,45104.0,28.0,Yes,United Kingdom
+2135,Chloe Hill,23.0,94603.0,,No,Germany
+2136,Jane Parker,52.0,127499.0,,Yes,Germany
+2137,Olivia Rodriguez,,84025.0,16.0,Yes,USA
+2138,Charlotte Miller,18.0,121264.0,27.0,Yes,Germany
+2139,Evelyn Brown,37.0,57317.0,20.0,No,Canada
+2140,Matthew Evans,39.0,56416.0,1.0,Yes,Australia
+2141,Layla Wright,,67012.0,16.0,No,Australia
+2142,Ava Lewis,28.0,93045.0,19.0,Yes,United Kingdom
+2143,Madison Jackson,30.0,,21.0,No,
+2144,Owen Cooper,59.0,73270.0,22.0,No,USA
+2145,Mia Black,20.0,97069.0,,No,
+2146,Ethan Morgan,,74833.0,9.0,Yes,USA
+2147,Michael Brown,29.0,88644.0,9.0,Yes,Canada
+2148,Zoe Smith,40.0,105206.0,27.0,Yes,Germany
+2149,Nora Reed,31.0,94468.0,17.0,No,USA
+2150,Gabriel Thomas,50.0,84473.0,12.0,Yes,Canada
+2151,Henry Adams,35.0,,25.0,Yes,Australia
+2152,Victoria Allen,66.0,63328.0,13.0,,United Kingdom
+2153,Amelia Wilson,58.0,61784.0,8.0,Yes,Germany
+2154,Isabella Thomas,26.0,48723.0,16.0,Yes,Germany
+2155,Avery Jackson,40.0,85646.0,18.0,No,Australia
+2156,Evelyn Pink,27.0,,,,Germany
+2157,Mila Torres,36.0,25074.0,27.0,Yes,Germany
+2158,Oliver Harris,64.0,51498.0,1.0,No,Germany
+2159,Ava Murphy,22.0,90522.0,1.0,Yes,
+2160,Anna Thomas,,121881.0,12.0,Yes,Canada
+2161,Evelyn Torres,69.0,45541.0,6.0,Yes,Canada
+2162,Aria Nguyen,40.0,70929.0,9.0,Yes,United Kingdom
+2163,David Brown,47.0,125453.0,23.0,Yes,Germany
+2164,Ava Evans,42.0,51028.0,5.0,No,
+2165,Camila Hall,45.0,54545.0,27.0,No,USA
+2166,Mila Peterson,51.0,104569.0,16.0,Yes,United Kingdom
+2167,Alex Rodriguez,62.0,56673.0,18.0,,USA
+2168,Ella Thomas,65.0,55974.0,17.0,No,USA
+2169,Oliver Torres,64.0,83899.0,18.0,Yes,Germany
+2170,Olivia Blue,,48097.0,1.0,No,Australia
+2171,Matthew Evans,27.0,127511.0,19.0,No,USA
+2172,Mia Nelson,31.0,118144.0,22.0,Yes,USA
+2173,James Ramirez,59.0,89824.0,29.0,,United Kingdom
+2174,Scarlett Morgan,63.0,48525.0,8.0,Yes,Australia
+2175,Mila Lee,47.0,82804.0,3.0,,Australia
+2176,Penelope Murphy,58.0,40043.0,26.0,Yes,USA
+2177,Camila Jones,42.0,66846.0,25.0,Yes,Australia
+2178,Amelia Pink,31.0,102261.0,26.0,Yes,United Kingdom
+2179,Robert Moore,52.0,127240.0,5.0,,United Kingdom
+2180,Matthew Pink,69.0,75227.0,23.0,Yes,United Kingdom
+2181,Lucas Martin,65.0,78028.0,8.0,No,
+2182,Liam Martin,51.0,62383.0,19.0,No,USA
+2183,Ella Parker,27.0,54483.0,18.0,Yes,
+2184,Noah Ramirez,52.0,32265.0,18.0,,United Kingdom
+2185,Benjamin Miller,28.0,47763.0,21.0,No,USA
+2186,Sofia Allen,28.0,100652.0,1.0,No,
+2187,Lucas Reed,38.0,40733.0,15.0,Yes,Germany
+2188,Gabriel Roberts,38.0,116038.0,18.0,,Australia
+2189,Anna Miller,,62420.0,29.0,No,Australia
+2190,Charlotte Morris,62.0,34247.0,25.0,Yes,United Kingdom
+2191,Amelia Roberts,24.0,48840.0,7.0,No,United Kingdom
+2192,Matthew Wilson,34.0,90149.0,16.0,No,USA
+2193,Lillian Torres,19.0,46058.0,16.0,,Australia
+2194,Benjamin Thomas,29.0,59929.0,15.0,No,Australia
+2195,Sophia Rivera,59.0,109171.0,6.0,No,United Kingdom
+2196,Charlotte Wright,35.0,116164.0,9.0,Yes,
+2197,Mia Flores,28.0,56362.0,7.0,No,USA
+2198,Laura Mitchell,33.0,111489.0,14.0,Yes,Australia
+2199,Benjamin Stewart,66.0,109664.0,11.0,No,Germany
+2200,Mila Flores,68.0,72356.0,21.0,Yes,Germany
+2201,Jane Flores,35.0,102597.0,16.0,Yes,
+2202,Lucas Roberts,52.0,,25.0,Yes,United Kingdom
+2203,William Torres,43.0,,6.0,No,United Kingdom
+2204,Lucas Moore,33.0,86954.0,22.0,,United Kingdom
+2205,Chloe Young,23.0,86869.0,27.0,No,Germany
+2206,Charlotte Campbell,61.0,,16.0,No,United Kingdom
+2207,Jane Ramirez,60.0,124864.0,20.0,No,Germany
+2208,Carter Young,64.0,69722.0,29.0,Yes,
+2209,Ella Peterson,64.0,42548.0,16.0,Yes,USA
+2210,Aria Thomas,65.0,40078.0,12.0,Yes,
+2211,Henry Carter,59.0,30419.0,17.0,No,Canada
+2212,Riley Evans,29.0,60490.0,5.0,No,Germany
+2213,Victoria Mitchell,30.0,101086.0,27.0,Yes,Canada
+2214,Robert Brown,21.0,83760.0,25.0,No,Australia
+2215,Zoe Black,56.0,55337.0,13.0,No,USA
+2216,James Black,,26468.0,8.0,Yes,Australia
+2217,James Campbell,,49309.0,24.0,Yes,Germany
+2218,Noah Hill,44.0,91344.0,5.0,No,Australia
+2219,Abigail Stewart,44.0,115283.0,12.0,No,Canada
+2220,Emma Pink,32.0,97255.0,9.0,,United Kingdom
+2221,Anna Stewart,25.0,106899.0,3.0,No,Canada
+2222,Elijah Rodriguez,24.0,53718.0,3.0,Yes,Germany
+2223,Madison Cooper,64.0,119337.0,1.0,Yes,
+2224,David Miller,63.0,62841.0,25.0,Yes,Australia
+2225,Mia Jackson,57.0,98548.0,,No,USA
+2226,Emily Black,29.0,108565.0,18.0,Yes,Germany
+2227,Nora Lee,,71660.0,24.0,Yes,Australia
+2228,Harper Brown,60.0,75281.0,,No,Canada
+2229,Abigail Reed,34.0,25767.0,9.0,Yes,Canada
+2230,Emily Taylor,34.0,28895.0,9.0,No,Germany
+2231,Robert Martin,53.0,83026.0,18.0,,Australia
+2232,Penelope Wilson,38.0,,18.0,,Canada
+2233,Mason Wilson,25.0,65097.0,29.0,Yes,Germany
+2234,William Allen,22.0,40332.0,7.0,Yes,Germany
+2235,Sofia Morris,43.0,,27.0,No,
+2236,Nora Clark,33.0,,4.0,No,Canada
+2237,Riley Torres,53.0,43174.0,13.0,No,Australia
+2238,Jackson Turner,45.0,124189.0,17.0,Yes,Canada
+2239,Anna Scott,46.0,65502.0,24.0,No,Canada
+2240,Riley Murphy,64.0,61674.0,2.0,No,Canada
+2241,Riley Hill,29.0,62260.0,14.0,No,Germany
+2242,Grace Evans,54.0,67498.0,3.0,Yes,United Kingdom
+2243,Isabella Black,47.0,92609.0,5.0,No,United Kingdom
+2244,Isabella Clark,40.0,74464.0,14.0,Yes,USA
+2245,Charlotte Baker,33.0,96805.0,3.0,Yes,Canada
+2246,Benjamin Rogers,31.0,89919.0,23.0,No,United Kingdom
+2247,Abigail Cooper,27.0,79469.0,7.0,No,USA
+2248,Alex Wright,24.0,42194.0,18.0,No,Germany
+2249,Laura Morris,,51811.0,13.0,Yes,Canada
+2250,Alexander Scott,69.0,97377.0,29.0,Yes,Australia
+2251,Penelope Thomas,54.0,,23.0,Yes,Germany
+2252,Lucas Blue,46.0,125336.0,27.0,No,USA
+2253,Emma Edwards,20.0,,22.0,Yes,Germany
+2254,Liam Lewis,32.0,101298.0,10.0,No,Australia
+2255,Noah Peterson,53.0,84238.0,25.0,No,Germany
+2256,Amelia Rodriguez,64.0,27147.0,13.0,No,USA
+2257,Owen Green,63.0,,16.0,Yes,Australia
+2258,Elijah Evans,69.0,124251.0,9.0,,Australia
+2259,Mia Reed,36.0,63445.0,2.0,,Germany
+2260,Amelia Stewart,30.0,78803.0,,No,Australia
+2261,Victoria Morris,,,5.0,Yes,Germany
+2262,Benjamin Roberts,,27013.0,29.0,Yes,Canada
+2263,Jackson Peterson,54.0,110617.0,22.0,No,Australia
+2264,Camila Green,44.0,107410.0,17.0,No,Germany
+2265,Jackson Jones,69.0,78502.0,23.0,Yes,Canada
+2266,Daniel Green,46.0,62755.0,22.0,No,Australia
+2267,Jackson Black,37.0,33733.0,4.0,Yes,Canada
+2268,Carter Carter,42.0,34479.0,,,Australia
+2269,Grace Morris,23.0,100361.0,9.0,No,USA
+2270,Nora Rivera,53.0,46304.0,,Yes,USA
+2271,Emma Brown,19.0,60694.0,2.0,No,Germany
+2272,Sofia Martin,39.0,106171.0,24.0,No,
+2273,Leo Lewis,49.0,111296.0,18.0,No,USA
+2274,Daniel Flores,33.0,34490.0,21.0,Yes,United Kingdom
+2275,Alexander Young,35.0,46252.0,27.0,No,Canada
+2276,Anna Nelson,22.0,31862.0,22.0,No,
+2277,Scarlett Torres,53.0,94959.0,11.0,,United Kingdom
+2278,Mason Carter,47.0,35450.0,13.0,Yes,Germany
+2279,Avery Taylor,62.0,81022.0,8.0,No,Australia
+2280,Olivia Jones,36.0,,,,
+2281,Riley Baker,40.0,65927.0,1.0,No,United Kingdom
+2282,Michael Ramirez,51.0,125377.0,17.0,Yes,
+2283,Sofia Roberts,30.0,113090.0,12.0,No,United Kingdom
+2284,Penelope Reed,,74853.0,4.0,Yes,United Kingdom
+2285,Madison Taylor,46.0,,21.0,Yes,Germany
+2286,Layla Campbell,53.0,,13.0,,USA
+2287,Oliver Rodriguez,39.0,82265.0,29.0,No,Australia
+2288,Jane Campbell,69.0,,9.0,Yes,USA
+2289,Sarah Harris,,102990.0,27.0,,United Kingdom
+2290,Zoe Allen,64.0,114787.0,7.0,No,USA
+2291,Lillian Wright,53.0,111184.0,23.0,Yes,Germany
+2292,Jane Adams,26.0,65736.0,24.0,,Canada
+2293,Owen White,56.0,49530.0,5.0,Yes,
+2294,John Mitchell,68.0,103052.0,5.0,No,Australia
+2295,Emma Rogers,36.0,72058.0,,,Germany
+2296,Jackson Turner,55.0,,9.0,Yes,Canada
+2297,Mason Parker,23.0,99255.0,6.0,No,Germany
+2298,Noah Miller,69.0,29886.0,25.0,Yes,United Kingdom
+2299,Laura Brown,,118721.0,19.0,Yes,Canada
+2300,Penelope Taylor,32.0,,16.0,No,Australia
+2301,Sophia Davis,37.0,46575.0,21.0,No,Canada
+2302,Ava Davis,26.0,,2.0,,Australia
+2303,Emma Torres,,35100.0,10.0,Yes,United Kingdom
+2304,Abigail Smith,21.0,,16.0,Yes,Australia
+2305,Michael Rodriguez,67.0,32856.0,5.0,Yes,Germany
+2306,Anna Phillips,35.0,,15.0,No,USA
+2307,Emma Smith,22.0,53804.0,13.0,,Germany
+2308,Lillian Rivera,37.0,60790.0,13.0,Yes,Germany
+2309,Mia Wright,40.0,55988.0,13.0,No,Canada
+2310,Lillian Phillips,28.0,101448.0,15.0,,United Kingdom
+2311,Owen Parker,54.0,63506.0,,No,USA
+2312,Owen Wilson,39.0,112904.0,8.0,No,Australia
+2313,Owen Edwards,21.0,92306.0,11.0,No,Canada
+2314,Victoria Rogers,46.0,37305.0,18.0,Yes,United Kingdom
+2315,Avery Rogers,61.0,34969.0,24.0,,USA
+2316,Elijah Parker,51.0,,4.0,Yes,Germany
+2317,Daniel Black,30.0,33989.0,26.0,No,United Kingdom
+2318,Avery Cooper,59.0,90305.0,10.0,,United Kingdom
+2319,Mia Stewart,26.0,,1.0,No,United Kingdom
+2320,Olivia Jones,59.0,64462.0,29.0,Yes,Germany
+2321,James Baker,48.0,44360.0,5.0,Yes,Australia
+2322,Mia Young,24.0,110657.0,13.0,Yes,Canada
+2323,Ava Smith,21.0,51287.0,1.0,,Australia
+2324,Riley Adams,36.0,90472.0,23.0,Yes,USA
+2325,Sarah Baker,59.0,86313.0,8.0,No,Canada
+2326,Camila Cooper,,59160.0,3.0,Yes,USA
+2327,Michael Flores,48.0,,3.0,No,Germany
+2328,Victoria Morris,,52181.0,7.0,No,Australia
+2329,Olivia Wilson,38.0,,4.0,Yes,United Kingdom
+2330,Emily Rodriguez,48.0,107597.0,3.0,No,Canada
+2331,Camila Stewart,36.0,90641.0,15.0,Yes,
+2332,Amelia Cooper,48.0,69247.0,8.0,Yes,USA
+2333,Elizabeth Green,49.0,111673.0,3.0,No,United Kingdom
+2334,Oliver Stewart,19.0,125250.0,29.0,Yes,
+2335,Ava Morgan,69.0,30544.0,,Yes,Germany
+2336,Carter Nguyen,27.0,38275.0,18.0,,Germany
+2337,Layla Parker,19.0,88248.0,11.0,No,Australia
+2338,Elizabeth Stewart,19.0,59550.0,11.0,No,USA
+2339,Mason Evans,41.0,78693.0,17.0,No,Germany
+2340,Gabriel Rodriguez,34.0,44641.0,28.0,No,Germany
+2341,Mason Turner,49.0,96749.0,6.0,No,Australia
+2342,Chloe Jackson,33.0,105021.0,8.0,Yes,Canada
+2343,Aria Carter,33.0,40605.0,1.0,Yes,Australia
+2344,Mila Cook,63.0,128173.0,29.0,Yes,United Kingdom
+2345,Anna Stewart,56.0,75713.0,10.0,No,United Kingdom
+2346,Lucas Smith,48.0,45390.0,28.0,,Germany
+2347,Riley Pink,,100403.0,25.0,No,Germany
+2348,Ava Hill,,83466.0,19.0,,Australia
+2349,Gabriel White,18.0,28981.0,,No,Australia
+2350,Madison Lee,28.0,34493.0,4.0,Yes,USA
+2351,Madison Green,38.0,96218.0,,No,United Kingdom
+2352,John Cook,21.0,96318.0,15.0,No,Australia
+2353,Riley Young,24.0,120335.0,1.0,No,Canada
+2354,Elizabeth Davis,43.0,41984.0,9.0,No,
+2355,Liam Stewart,,47760.0,11.0,Yes,Australia
+2356,Isabella Harris,67.0,116529.0,19.0,,Germany
+2357,Harper Pink,29.0,26524.0,13.0,No,Australia
+2358,Madison Mitchell,48.0,74402.0,26.0,No,Germany
+2359,Victoria Wilson,34.0,116656.0,16.0,No,Germany
+2360,Evelyn Pink,,90614.0,4.0,Yes,United Kingdom
+2361,Oliver Torres,28.0,60891.0,1.0,No,United Kingdom
+2362,Emily Flores,45.0,116009.0,20.0,No,Australia
+2363,John Clark,49.0,64832.0,13.0,Yes,Australia
+2364,Noah Jackson,18.0,70836.0,1.0,No,
+2365,Olivia Murphy,64.0,98953.0,5.0,No,USA
+2366,Scarlett White,45.0,38362.0,5.0,Yes,USA
+2367,Abigail Young,59.0,,14.0,No,Australia
+2368,Elijah Jones,,62921.0,27.0,No,United Kingdom
+2369,Aria Black,19.0,95434.0,23.0,Yes,Canada
+2370,James Flores,59.0,,14.0,No,USA
+2371,Abigail Allen,41.0,89510.0,8.0,Yes,Australia
+2372,Scarlett Moore,,,4.0,No,United Kingdom
+2373,James Murphy,61.0,32610.0,7.0,No,United Kingdom
+2374,William Nguyen,36.0,,20.0,No,United Kingdom
+2375,Abigail Miller,43.0,,19.0,No,Germany
+2376,Emily Green,28.0,83047.0,15.0,No,
+2377,Gabriel Torres,57.0,125848.0,22.0,Yes,Australia
+2378,Emily Ramirez,67.0,128826.0,4.0,No,Canada
+2379,Ethan Black,60.0,92906.0,19.0,No,Australia
+2380,Henry Martin,28.0,44665.0,9.0,Yes,United Kingdom
+2381,William Roberts,62.0,95246.0,21.0,Yes,Canada
+2382,Mason Clark,20.0,90864.0,,,USA
+2383,Sofia Miller,29.0,71451.0,14.0,,USA
+2384,John Hall,20.0,128883.0,23.0,No,Australia
+2385,Penelope Blue,59.0,111148.0,28.0,Yes,Canada
+2386,Oliver Lewis,44.0,70890.0,14.0,Yes,Australia
+2387,Daniel Smith,,31794.0,22.0,No,Canada
+2388,Emma Peterson,19.0,57888.0,10.0,Yes,Canada
+2389,David Thomas,,31749.0,16.0,No,Australia
+2390,Lucas Clark,33.0,71531.0,5.0,Yes,Canada
+2391,Mila Scott,19.0,45608.0,23.0,Yes,United Kingdom
+2392,Oliver Flores,47.0,105986.0,27.0,Yes,
+2393,Victoria Hill,37.0,94211.0,6.0,No,Canada
+2394,Victoria Adams,55.0,108996.0,26.0,No,Australia
+2395,Avery Ramirez,45.0,81017.0,2.0,Yes,USA
+2396,Harper Miller,42.0,128947.0,13.0,No,Germany
+2397,Alexander Pink,49.0,82676.0,29.0,No,Canada
+2398,Ella Taylor,27.0,36560.0,13.0,No,Germany
+2399,Laura Jones,59.0,,19.0,Yes,Canada
+2400,Ella Gold,57.0,75468.0,18.0,No,Australia
+2401,Alex Lewis,50.0,57463.0,28.0,Yes,Australia
+2402,Harper Pink,30.0,56663.0,19.0,Yes,Canada
+2403,Scarlett Jones,58.0,,1.0,Yes,Australia
+2404,Sarah Wright,59.0,83773.0,8.0,Yes,Australia
+2405,Camila Scott,,58123.0,22.0,Yes,Canada
+2406,Harper Allen,54.0,119346.0,16.0,No,USA
+2407,Emma White,33.0,34718.0,29.0,No,Canada
+2408,Henry Collins,62.0,87637.0,2.0,Yes,USA
+2409,Owen Thomas,39.0,25028.0,8.0,No,Australia
+2410,Avery Nelson,37.0,87370.0,6.0,No,USA
+2411,Daniel Phillips,,72599.0,16.0,No,Australia
+2412,Scarlett Walker,60.0,42397.0,23.0,No,USA
+2413,Sarah Torres,44.0,70406.0,11.0,No,USA
+2414,Aria Evans,,72657.0,17.0,No,Canada
+2415,Zoe Phillips,33.0,92560.0,23.0,No,USA
+2416,Sofia Lewis,51.0,129143.0,19.0,Yes,Australia
+2417,Mason Phillips,49.0,38503.0,11.0,Yes,Canada
+2418,Riley Jackson,43.0,,28.0,,USA
+2419,Madison Murphy,42.0,100839.0,8.0,No,
+2420,Mila Thomas,19.0,107674.0,22.0,No,Germany
+2421,Oliver Nelson,29.0,50345.0,4.0,Yes,
+2422,Robert Morris,57.0,75390.0,,,Germany
+2423,Daniel Green,26.0,120041.0,8.0,No,Germany
+2424,Lucas Moore,29.0,84557.0,9.0,Yes,Canada
+2425,Charlotte Clark,43.0,90054.0,26.0,Yes,Australia
+2426,Henry Taylor,26.0,26906.0,2.0,Yes,Australia
+2427,Emily Collins,27.0,65167.0,16.0,No,
+2428,Camila Nguyen,49.0,32961.0,6.0,No,United Kingdom
+2429,Ella King,,51140.0,21.0,No,Germany
+2430,Ava Parker,65.0,,21.0,,Canada
+2431,Elijah Adams,37.0,,26.0,Yes,Australia
+2432,Anna Jackson,56.0,105664.0,27.0,No,Australia
+2433,Emily Nelson,19.0,106199.0,19.0,Yes,Canada
+2434,Liam Martin,18.0,,28.0,Yes,Germany
+2435,Jane Edwards,68.0,106218.0,8.0,No,Canada
+2436,William Green,53.0,105729.0,14.0,Yes,
+2437,Harper Allen,,53561.0,,Yes,United Kingdom
+2438,Liam Miller,44.0,75568.0,16.0,Yes,Canada
+2439,David Nguyen,,98302.0,12.0,No,
+2440,Avery Davis,48.0,120380.0,5.0,No,Australia
+2441,Carter Moore,31.0,119968.0,24.0,Yes,United Kingdom
+2442,Noah Blue,19.0,54504.0,26.0,No,
+2443,Layla Edwards,46.0,62146.0,24.0,No,Germany
+2444,Emily Carter,32.0,65297.0,19.0,No,United Kingdom
+2445,Layla Nelson,29.0,111394.0,18.0,,United Kingdom
+2446,Mia Green,54.0,93607.0,9.0,No,Germany
+2447,Penelope Blue,45.0,41939.0,2.0,Yes,Canada
+2448,Penelope Smith,37.0,115467.0,25.0,,Australia
+2449,Avery Rogers,56.0,75715.0,20.0,No,Australia
+2450,Sofia Carter,,69460.0,12.0,Yes,United Kingdom
+2451,Madison Cooper,38.0,,29.0,,Australia
+2452,William Cook,27.0,,2.0,No,Canada
+2453,Charlotte Rivera,,,,Yes,United Kingdom
+2454,Lucas Lee,31.0,87119.0,,Yes,Australia
+2455,Elijah Gold,,60321.0,4.0,No,USA
+2456,Harper Gold,35.0,26779.0,25.0,No,USA
+2457,Daniel Davis,41.0,38186.0,12.0,No,USA
+2458,Amelia Peterson,31.0,41459.0,,,USA
+2459,Lillian Carter,51.0,111246.0,4.0,Yes,USA
+2460,Anna Hall,29.0,112755.0,9.0,Yes,United Kingdom
+2461,Sophia Edwards,39.0,30057.0,28.0,Yes,Germany
+2462,Harper King,23.0,85663.0,6.0,No,Germany
+2463,Owen Green,53.0,,1.0,Yes,United Kingdom
+2464,Aria Hall,,,10.0,Yes,United Kingdom
+2465,Ethan Nelson,,60030.0,29.0,Yes,Canada
+2466,Mila Campbell,39.0,44613.0,14.0,Yes,Germany
+2467,Laura Allen,31.0,108028.0,22.0,No,USA
+2468,Isabella Clark,33.0,111282.0,25.0,Yes,United Kingdom
+2469,Jackson Davis,53.0,30188.0,29.0,Yes,
+2470,Lucas Cook,42.0,54680.0,18.0,Yes,Germany
+2471,Aria White,49.0,,6.0,Yes,Australia
+2472,Madison Edwards,50.0,85119.0,,No,Australia
+2473,Alexander Evans,62.0,127302.0,20.0,No,United Kingdom
+2474,Henry Flores,53.0,99400.0,16.0,Yes,Canada
+2475,Riley Lewis,37.0,80718.0,15.0,No,USA
+2476,Matthew Lee,35.0,61445.0,16.0,No,United Kingdom
+2477,Scarlett Baker,55.0,30796.0,8.0,No,Canada
+2478,Daniel Adams,20.0,72218.0,,,USA
+2479,Elijah Blue,40.0,64131.0,23.0,Yes,Germany
+2480,Benjamin Miller,49.0,33123.0,11.0,No,Australia
+2481,Laura Gold,62.0,33222.0,28.0,No,Canada
+2482,Olivia Moore,33.0,49074.0,29.0,Yes,USA
+2483,Lillian Allen,22.0,54825.0,25.0,Yes,United Kingdom
+2484,Jane Adams,21.0,,7.0,Yes,USA
+2485,David Lewis,38.0,93322.0,17.0,Yes,United Kingdom
+2486,Isabella Brown,57.0,81321.0,,No,Australia
+2487,Emily Rivera,68.0,124174.0,22.0,Yes,Australia
+2488,Carter Roberts,31.0,127500.0,23.0,No,USA
+2489,Victoria Miller,56.0,50988.0,19.0,No,USA
+2490,Carter Hall,48.0,60507.0,25.0,Yes,United Kingdom
+2491,Mila Torres,,124244.0,13.0,Yes,United Kingdom
+2492,Ethan Green,23.0,123644.0,15.0,No,Canada
+2493,Harper Ramirez,29.0,120251.0,23.0,,Canada
+2494,Emily Hill,33.0,,22.0,Yes,Canada
+2495,Carter Turner,34.0,61901.0,29.0,Yes,USA
+2496,Ella Nelson,62.0,42043.0,22.0,Yes,Canada
+2497,Leo Baker,40.0,100761.0,1.0,No,USA
+2498,Lucas Nelson,,34752.0,29.0,No,Australia
+2499,Alex Gold,24.0,93993.0,,Yes,Germany
+2500,Anna Flores,63.0,67616.0,5.0,,Australia
+2501,Zoe Black,49.0,77127.0,26.0,Yes,USA
+2502,Abigail Campbell,32.0,99777.0,3.0,No,USA
+2503,Emily Moore,61.0,25453.0,23.0,No,Germany
+2504,Victoria Reed,34.0,100432.0,10.0,,United Kingdom
+2505,Jane Reed,58.0,112362.0,19.0,Yes,United Kingdom
+2506,Michael Evans,64.0,,5.0,Yes,United Kingdom
+2507,Evelyn Hill,61.0,124122.0,7.0,No,Canada
+2508,Lucas Pink,51.0,95404.0,14.0,No,United Kingdom
+2509,Gabriel Pink,22.0,106932.0,3.0,Yes,Canada
+2510,Aria Brown,62.0,122170.0,13.0,,Canada
+2511,Penelope Evans,44.0,102707.0,13.0,Yes,United Kingdom
+2512,Nora Brown,69.0,114647.0,10.0,No,United Kingdom
+2513,Charlotte Black,40.0,58688.0,2.0,Yes,Germany
+2514,Jane Walker,,111840.0,6.0,No,Germany
+2515,Avery Jones,31.0,129779.0,8.0,No,Canada
+2516,Gabriel Harris,32.0,,4.0,No,Germany
+2517,Alexander Green,60.0,121516.0,25.0,No,Canada
+2518,Mason Torres,50.0,27017.0,12.0,Yes,USA
+2519,Chloe Pink,48.0,,28.0,No,Canada
+2520,Charlotte Evans,52.0,29792.0,15.0,Yes,
+2521,Nora Nelson,34.0,80982.0,,Yes,
+2522,Michael Moore,45.0,,7.0,Yes,USA
+2523,Ava Nguyen,36.0,76586.0,14.0,,Australia
+2524,Madison Morgan,63.0,,23.0,No,Australia
+2525,Riley Jackson,40.0,44252.0,19.0,Yes,Australia
+2526,Emily Torres,49.0,35707.0,14.0,No,USA
+2527,Lillian Cook,57.0,59206.0,22.0,No,United Kingdom
+2528,Sophia Wilson,30.0,119276.0,13.0,,USA
+2529,Matthew Jackson,37.0,,29.0,No,Germany
+2530,Emma Pink,52.0,,21.0,Yes,Canada
+2531,Mia Brown,22.0,,1.0,No,Canada
+2532,Sophia Torres,26.0,60031.0,,Yes,Germany
+2533,Sofia Walker,,67929.0,19.0,No,Germany
+2534,Elijah Morris,23.0,90747.0,29.0,No,Canada
+2535,Leo Rivera,42.0,82851.0,,Yes,United Kingdom
+2536,Michael Rodriguez,48.0,80311.0,1.0,No,United Kingdom
+2537,Leo Rogers,39.0,90867.0,4.0,No,United Kingdom
+2538,Avery Smith,19.0,113780.0,10.0,,Germany
+2539,Lillian Torres,62.0,82196.0,3.0,No,Canada
+2540,Lucas Rodriguez,22.0,,27.0,No,Canada
+2541,Sarah Lee,44.0,82894.0,20.0,Yes,Canada
+2542,Isabella Pink,42.0,112640.0,9.0,,USA
+2543,Carter Hill,25.0,39591.0,3.0,No,USA
+2544,Lucas Murphy,18.0,122247.0,28.0,Yes,Australia
+2545,Sophia Wilson,37.0,73893.0,6.0,No,USA
+2546,Gabriel Nguyen,61.0,,,Yes,United Kingdom
+2547,Henry Taylor,40.0,46359.0,23.0,No,United Kingdom
+2548,Jackson Flores,49.0,68822.0,25.0,,United Kingdom
+2549,Mason Stewart,,,12.0,Yes,United Kingdom
+2550,Sofia Jones,56.0,128399.0,23.0,No,Australia
+2551,Abigail Lewis,64.0,113534.0,1.0,,United Kingdom
+2552,Jane King,41.0,35929.0,,Yes,Germany
+2553,Lillian Gold,28.0,85091.0,24.0,Yes,Germany
+2554,John Miller,46.0,105378.0,,No,Germany
+2555,Alex Nguyen,43.0,48519.0,9.0,,USA
+2556,Mason Young,33.0,42393.0,10.0,No,Canada
+2557,Emily Martin,52.0,59318.0,13.0,Yes,Australia
+2558,Riley Black,37.0,99531.0,15.0,No,Germany
+2559,Alexander Lee,63.0,,,Yes,Germany
+2560,Elizabeth Thomas,20.0,,5.0,Yes,United Kingdom
+2561,Charlotte Reed,18.0,,5.0,Yes,Germany
+2562,Owen Nguyen,64.0,53840.0,28.0,Yes,United Kingdom
+2563,Emily Wilson,18.0,114367.0,28.0,Yes,United Kingdom
+2564,Madison Edwards,34.0,38265.0,18.0,,Canada
+2565,Emily Ramirez,,30424.0,12.0,Yes,USA
+2566,Isabella Turner,46.0,,27.0,,United Kingdom
+2567,Alexander Torres,37.0,,3.0,,United Kingdom
+2568,Amelia Carter,23.0,,26.0,No,Canada
+2569,Liam Taylor,25.0,60929.0,25.0,Yes,United Kingdom
+2570,Sarah Brown,46.0,,7.0,No,Australia
+2571,Sophia Blue,65.0,45539.0,17.0,,USA
+2572,Chloe Taylor,68.0,81630.0,19.0,No,Australia
+2573,James Thomas,50.0,115639.0,28.0,No,Germany
+2574,Lucas Adams,,118410.0,18.0,Yes,
+2575,Jane King,52.0,34215.0,1.0,Yes,Germany
+2576,Jane Adams,,64385.0,,No,United Kingdom
+2577,Isabella Taylor,44.0,112580.0,24.0,No,Canada
+2578,Mia Martin,61.0,,5.0,Yes,Australia
+2579,Laura Allen,29.0,,27.0,Yes,Germany
+2580,Jane Allen,37.0,120310.0,28.0,Yes,United Kingdom
+2581,Penelope Flores,62.0,50008.0,2.0,No,Australia
+2582,Jackson Nguyen,37.0,73928.0,1.0,,Australia
+2583,Olivia Smith,26.0,108096.0,7.0,Yes,Germany
+2584,Ella Jackson,56.0,114876.0,29.0,Yes,United Kingdom
+2585,Penelope Torres,21.0,49976.0,11.0,Yes,Canada
+2586,Chloe Brown,68.0,52626.0,11.0,,Germany
+2587,Alexander Roberts,36.0,123256.0,18.0,No,Australia
+2588,Sarah Allen,55.0,125537.0,17.0,No,Australia
+2589,William Murphy,44.0,84789.0,2.0,Yes,USA
+2590,Henry Pink,62.0,29700.0,7.0,,
+2591,Lucas Green,60.0,,7.0,No,USA
+2592,Emily Allen,30.0,98396.0,10.0,Yes,Canada
+2593,Daniel Green,30.0,32526.0,22.0,No,Germany
+2594,Sofia Reed,39.0,128863.0,21.0,Yes,Australia
+2595,Emma Hill,45.0,64500.0,3.0,No,United Kingdom
+2596,Benjamin Wright,69.0,,12.0,No,Australia
+2597,William Nguyen,64.0,98366.0,3.0,Yes,USA
+2598,Olivia Rodriguez,62.0,,11.0,No,USA
+2599,Isabella Scott,39.0,84117.0,29.0,Yes,Germany
+2600,Mila Black,60.0,81096.0,12.0,No,United Kingdom
+2601,Benjamin Scott,36.0,,25.0,,United Kingdom
+2602,Elizabeth Jones,25.0,106383.0,4.0,Yes,Germany
+2603,Mila Walker,69.0,96185.0,25.0,,USA
+2604,Ethan Nguyen,25.0,,16.0,No,USA
+2605,Grace White,59.0,99656.0,20.0,Yes,USA
+2606,Ethan Green,,26951.0,18.0,,Australia
+2607,Laura Allen,65.0,,4.0,Yes,Canada
+2608,Jane Miller,68.0,,22.0,No,USA
+2609,Aria Nguyen,43.0,104888.0,6.0,Yes,Canada
+2610,Layla Thomas,,100282.0,21.0,,Canada
+2611,James Walker,60.0,119533.0,15.0,No,United Kingdom
+2612,Ethan Gold,30.0,66954.0,1.0,No,Germany
+2613,Alexander Lewis,45.0,114719.0,3.0,Yes,Australia
+2614,James Wright,26.0,33804.0,,Yes,Canada
+2615,Ella Morris,37.0,117705.0,22.0,No,Australia
+2616,David Jackson,36.0,,17.0,,United Kingdom
+2617,Sophia Reed,65.0,54592.0,14.0,Yes,USA
+2618,Lucas Green,56.0,65643.0,9.0,No,Canada
+2619,Emily Campbell,68.0,,3.0,No,Germany
+2620,Leo Harris,29.0,45823.0,26.0,Yes,United Kingdom
+2621,Owen Campbell,32.0,,13.0,No,Australia
+2622,Mila Nguyen,48.0,40882.0,3.0,,USA
+2623,Ava Nguyen,31.0,91394.0,11.0,No,Australia
+2624,Jackson Reed,28.0,96055.0,2.0,Yes,
+2625,Gabriel Campbell,43.0,48769.0,24.0,Yes,Canada
+2626,Aria Baker,,50020.0,15.0,No,Germany
+2627,Chloe Adams,44.0,67748.0,13.0,Yes,Australia
+2628,David King,28.0,127621.0,19.0,Yes,Australia
+2629,Elijah Lee,55.0,110374.0,22.0,,
+2630,Olivia Blue,51.0,69912.0,16.0,Yes,Germany
+2631,Owen Lee,60.0,37879.0,18.0,Yes,Germany
+2632,Michael Cook,36.0,58798.0,7.0,Yes,USA
+2633,Jane King,23.0,114826.0,,No,Australia
+2634,Lucas Rivera,63.0,71073.0,4.0,No,United Kingdom
+2635,Gabriel Thomas,69.0,100791.0,9.0,No,USA
+2636,Lucas Davis,55.0,91983.0,,No,USA
+2637,Mason Peterson,66.0,68005.0,9.0,No,USA
+2638,Layla Campbell,,119731.0,7.0,Yes,United Kingdom
+2639,Michael Smith,45.0,27850.0,15.0,Yes,Germany
+2640,William Lewis,18.0,53400.0,28.0,Yes,Australia
+2641,Harper Stewart,52.0,36953.0,8.0,No,Canada
+2642,Sofia Lewis,57.0,48535.0,19.0,Yes,Canada
+2643,Camila Martin,25.0,,11.0,No,Australia
+2644,Owen Turner,69.0,100039.0,5.0,Yes,United Kingdom
+2645,Benjamin Nelson,64.0,106029.0,2.0,No,Canada
+2646,Matthew Adams,24.0,29055.0,10.0,Yes,USA
+2647,Victoria Reed,28.0,63170.0,16.0,Yes,Canada
+2648,Robert Lewis,56.0,122944.0,23.0,No,Australia
+2649,Chloe Cook,,124976.0,13.0,Yes,USA
+2650,Camila Young,42.0,,8.0,,Canada
+2651,Emily Green,29.0,,,No,Australia
+2652,Chloe Collins,43.0,29924.0,11.0,Yes,United Kingdom
+2653,Mila Martin,55.0,73037.0,11.0,Yes,Australia
+2654,Leo Adams,,,23.0,No,United Kingdom
+2655,Abigail Scott,29.0,117115.0,26.0,No,USA
+2656,Chloe Scott,60.0,96621.0,16.0,No,Australia
+2657,Gabriel Carter,68.0,,10.0,No,Germany
+2658,Lucas Carter,54.0,103816.0,29.0,,Germany
+2659,William Edwards,63.0,114654.0,24.0,,Germany
+2660,Abigail Harris,41.0,95400.0,12.0,No,Germany
+2661,Layla Gold,33.0,124525.0,25.0,,Germany
+2662,Abigail Smith,30.0,126164.0,6.0,,United Kingdom
+2663,Jane Reed,42.0,117385.0,28.0,Yes,Australia
+2664,Scarlett Scott,69.0,118102.0,12.0,,USA
+2665,Lucas Davis,21.0,35702.0,10.0,Yes,Germany
+2666,Aria Peterson,28.0,40385.0,18.0,Yes,Germany
+2667,Mila Mitchell,49.0,34336.0,18.0,No,USA
+2668,Lucas Wright,66.0,90421.0,4.0,Yes,USA
+2669,Robert Cook,,,9.0,,Germany
+2670,Henry Pink,63.0,61021.0,7.0,Yes,United Kingdom
+2671,Zoe Lee,,,18.0,,USA
+2672,Anna Edwards,45.0,,8.0,Yes,Australia
+2673,Daniel Harris,58.0,114630.0,11.0,No,Australia
+2674,Mila Walker,40.0,74111.0,7.0,No,United Kingdom
+2675,Amelia Turner,62.0,,9.0,No,Canada
+2676,Ethan White,40.0,109585.0,8.0,No,United Kingdom
+2677,Benjamin Evans,67.0,67719.0,3.0,No,Germany
+2678,John Walker,45.0,121528.0,17.0,No,Canada
+2679,Owen Pink,60.0,74037.0,2.0,No,Germany
+2680,William Pink,64.0,105103.0,,No,Australia
+2681,Lillian Walker,43.0,28513.0,14.0,No,USA
+2682,Elizabeth Smith,42.0,38335.0,,No,Germany
+2683,Sofia Morris,46.0,69140.0,18.0,Yes,Australia
+2684,Amelia Adams,36.0,129126.0,16.0,No,United Kingdom
+2685,Amelia Harris,50.0,,20.0,,Germany
+2686,Michael Rodriguez,53.0,102658.0,22.0,Yes,Australia
+2687,Lucas Mitchell,31.0,59840.0,4.0,No,USA
+2688,Nora Nguyen,31.0,56007.0,25.0,No,Germany
+2689,Ella Nelson,52.0,81947.0,20.0,Yes,Australia
+2690,Robert Nguyen,47.0,118220.0,6.0,Yes,Germany
+2691,Daniel Clark,45.0,51393.0,6.0,No,USA
+2692,David Morris,34.0,82480.0,26.0,Yes,Germany
+2693,Elijah Morris,20.0,,11.0,No,Germany
+2694,Elizabeth Peterson,33.0,,26.0,No,Australia
+2695,Michael White,63.0,129263.0,17.0,No,
+2696,Liam Rivera,47.0,,24.0,Yes,Germany
+2697,Benjamin Pink,69.0,30993.0,28.0,No,Canada
+2698,Laura Ramirez,46.0,121341.0,3.0,No,United Kingdom
+2699,Madison Hill,62.0,118650.0,13.0,,Germany
+2700,Scarlett Wright,32.0,128325.0,22.0,No,Canada
+2701,Matthew Nguyen,63.0,77066.0,3.0,No,United Kingdom
+2702,Anna Mitchell,42.0,67942.0,16.0,,Australia
+2703,Oliver Gold,68.0,41138.0,15.0,No,Germany
+2704,Jane Thomas,,69527.0,11.0,No,Australia
+2705,Aria Brown,59.0,34190.0,18.0,,United Kingdom
+2706,Victoria Nelson,64.0,117259.0,15.0,Yes,Australia
+2707,Emily Taylor,69.0,103422.0,5.0,No,Australia
+2708,Abigail Roberts,55.0,80698.0,,No,
+2709,Oliver Peterson,40.0,107315.0,16.0,Yes,United Kingdom
+2710,Riley Stewart,42.0,118710.0,17.0,No,Australia
+2711,Laura Lewis,59.0,,9.0,No,Canada
+2712,Jackson Wilson,24.0,42322.0,27.0,Yes,United Kingdom
+2713,Evelyn Mitchell,39.0,125814.0,23.0,Yes,USA
+2714,Jane Rivera,34.0,108569.0,3.0,Yes,Germany
+2715,William Murphy,35.0,110610.0,20.0,Yes,Australia
+2716,Benjamin Nguyen,66.0,28435.0,13.0,Yes,Canada
+2717,Sophia Hill,58.0,126505.0,22.0,Yes,USA
+2718,Benjamin Reed,27.0,78331.0,3.0,Yes,United Kingdom
+2719,Henry Miller,,53942.0,28.0,No,Australia
+2720,Laura Thomas,24.0,84635.0,7.0,No,USA
+2721,Matthew Mitchell,65.0,54059.0,29.0,No,USA
+2722,Isabella Cook,67.0,82557.0,6.0,Yes,Canada
+2723,James Allen,55.0,77389.0,9.0,No,Germany
+2724,Leo Cooper,44.0,78014.0,12.0,Yes,Germany
+2725,Olivia Reed,69.0,57826.0,15.0,No,Germany
+2726,Nora Allen,50.0,,21.0,No,United Kingdom
+2727,Aria Lee,18.0,68890.0,20.0,No,USA
+2728,Chloe Torres,61.0,46322.0,3.0,No,United Kingdom
+2729,Mia Lewis,,60739.0,10.0,Yes,USA
+2730,Avery Hill,21.0,34719.0,1.0,Yes,Canada
+2731,Grace Torres,34.0,104553.0,19.0,No,Canada
+2732,Victoria Rogers,21.0,33314.0,19.0,Yes,United Kingdom
+2733,Lucas Adams,60.0,118831.0,23.0,Yes,United Kingdom
+2734,Nora Hill,43.0,,23.0,No,Canada
+2735,Liam Cook,21.0,102028.0,13.0,Yes,Australia
+2736,Carter Edwards,18.0,61113.0,12.0,Yes,Germany
+2737,Emma Roberts,24.0,40357.0,1.0,Yes,Germany
+2738,Madison Martin,47.0,123865.0,19.0,Yes,Canada
+2739,Lucas Moore,67.0,45365.0,29.0,No,Germany
+2740,Lucas Pink,26.0,64029.0,24.0,No,Australia
+2741,Ella Mitchell,,,16.0,Yes,Australia
+2742,Ella Blue,25.0,99632.0,25.0,No,USA
+2743,Mason Evans,41.0,110474.0,23.0,No,United Kingdom
+2744,Benjamin Miller,36.0,103218.0,23.0,No,Germany
+2745,Charlotte Lee,53.0,52499.0,28.0,Yes,Australia
+2746,Elizabeth Allen,67.0,71157.0,15.0,Yes,United Kingdom
+2747,Charlotte Wright,69.0,81247.0,16.0,No,United Kingdom
+2748,Ava Moore,60.0,66034.0,11.0,No,USA
+2749,Isabella Jones,44.0,25294.0,24.0,Yes,United Kingdom
+2750,Ava Lewis,,123072.0,6.0,,United Kingdom
+2751,Daniel Nguyen,31.0,49596.0,11.0,Yes,
+2752,Evelyn Stewart,35.0,123185.0,3.0,,USA
+2753,Noah Thomas,45.0,36434.0,15.0,,USA
+2754,Grace Walker,,83382.0,1.0,Yes,Germany
+2755,Amelia Evans,33.0,63098.0,7.0,Yes,United Kingdom
+2756,William Lee,52.0,,1.0,Yes,Germany
+2757,Elizabeth Baker,64.0,108029.0,17.0,No,Australia
+2758,Lucas Rogers,48.0,,9.0,,United Kingdom
+2759,Alex Rivera,,28771.0,,No,Australia
+2760,Ethan Walker,54.0,99099.0,26.0,Yes,
+2761,Ava Torres,34.0,81799.0,23.0,Yes,United Kingdom
+2762,Carter Evans,56.0,87257.0,13.0,No,Germany
+2763,Madison Allen,65.0,42558.0,11.0,No,Germany
+2764,Owen Parker,63.0,124468.0,29.0,No,United Kingdom
+2765,Anna Carter,43.0,,20.0,Yes,Germany
+2766,Nora Jackson,65.0,117103.0,6.0,Yes,United Kingdom
+2767,Anna Smith,56.0,57376.0,1.0,No,USA
+2768,Avery White,58.0,112458.0,7.0,Yes,Germany
+2769,Alex Smith,21.0,102924.0,12.0,No,United Kingdom
+2770,Emily Mitchell,47.0,54332.0,22.0,Yes,United Kingdom
+2771,Alexander Hill,47.0,71737.0,20.0,Yes,Germany
+2772,Emily Green,39.0,114031.0,23.0,Yes,USA
+2773,Elizabeth Allen,28.0,98970.0,19.0,No,Germany
+2774,Laura Lewis,,76952.0,17.0,Yes,United Kingdom
+2775,Ella Campbell,61.0,45991.0,4.0,,USA
+2776,Evelyn King,29.0,52472.0,3.0,No,Australia
+2777,Jane Roberts,47.0,,1.0,,Canada
+2778,Scarlett Moore,,51849.0,18.0,,Germany
+2779,James Nguyen,35.0,,27.0,No,United Kingdom
+2780,Jackson Lee,43.0,,21.0,Yes,USA
+2781,Emily Young,24.0,68074.0,15.0,No,USA
+2782,Nora Rivera,18.0,,8.0,No,Australia
+2783,Emma Harris,43.0,54283.0,1.0,Yes,Germany
+2784,Olivia Taylor,40.0,126387.0,20.0,Yes,USA
+2785,Lillian Green,43.0,125161.0,14.0,Yes,Australia
+2786,Camila Morgan,62.0,25769.0,4.0,No,United Kingdom
+2787,Mia Miller,23.0,42806.0,5.0,No,Australia
+2788,Sophia Morris,23.0,115518.0,23.0,,Germany
+2789,Noah Cook,61.0,27972.0,13.0,No,Australia
+2790,Sarah Rogers,25.0,43256.0,28.0,Yes,USA
+2791,Ethan Baker,41.0,128903.0,24.0,Yes,USA
+2792,Nora Green,39.0,43653.0,15.0,,Canada
+2793,Madison Green,36.0,128579.0,6.0,No,Australia
+2794,Mia Davis,54.0,111669.0,,No,United Kingdom
+2795,Amelia Rivera,35.0,64339.0,23.0,Yes,Germany
+2796,Alexander Young,48.0,50757.0,19.0,,Canada
+2797,Owen Ramirez,,128376.0,13.0,No,Australia
+2798,Lucas Rivera,47.0,,29.0,Yes,
+2799,Leo Campbell,59.0,69013.0,29.0,No,Canada
+2800,Lucas Davis,50.0,122605.0,6.0,Yes,USA
+2801,Gabriel Torres,27.0,39706.0,15.0,Yes,Germany
+2802,Emily Reed,54.0,63231.0,16.0,No,Australia
+2803,Lillian Turner,29.0,52909.0,24.0,No,United Kingdom
+2804,Mia Harris,47.0,101631.0,,No,USA
+2805,Riley Blue,44.0,82572.0,16.0,No,Canada
+2806,Emily Scott,56.0,110879.0,10.0,No,Germany
+2807,Olivia Brown,26.0,88767.0,22.0,,Canada
+2808,Amelia Baker,38.0,51469.0,,Yes,Canada
+2809,Sophia Peterson,29.0,26313.0,9.0,No,United Kingdom
+2810,Riley Nguyen,46.0,32847.0,17.0,No,USA
+2811,Emily Rogers,50.0,75222.0,,Yes,Australia
+2812,Amelia Green,,99702.0,17.0,Yes,United Kingdom
+2813,Liam Martin,,34930.0,24.0,,Germany
+2814,Ethan Nguyen,19.0,28285.0,12.0,No,Canada
+2815,Mila Reed,69.0,60863.0,13.0,Yes,Germany
+2816,Ethan Edwards,56.0,41704.0,12.0,No,United Kingdom
+2817,Ella Clark,61.0,43705.0,14.0,Yes,United Kingdom
+2818,Charlotte Hall,,25555.0,10.0,Yes,Australia
+2819,Sofia Wilson,,,23.0,No,Canada
+2820,Liam Peterson,24.0,95968.0,19.0,Yes,United Kingdom
+2821,Gabriel Murphy,60.0,91922.0,29.0,Yes,Germany
+2822,Noah Nelson,35.0,78915.0,2.0,Yes,Australia
+2823,Ethan Collins,61.0,,4.0,No,Germany
+2824,Sofia Nelson,55.0,,19.0,Yes,Canada
+2825,Liam Cook,54.0,,7.0,No,Australia
+2826,Victoria Cook,50.0,98173.0,26.0,Yes,Australia
+2827,Lucas Martin,61.0,,15.0,Yes,Australia
+2828,Chloe Edwards,48.0,51739.0,15.0,Yes,USA
+2829,Zoe Wright,28.0,72708.0,24.0,,Australia
+2830,Zoe Parker,21.0,78019.0,6.0,Yes,Germany
+2831,Robert Morgan,,101154.0,3.0,No,Germany
+2832,Mila Rivera,21.0,,,No,Canada
+2833,Sofia Flores,66.0,32373.0,16.0,Yes,United Kingdom
+2834,Matthew Black,51.0,60281.0,2.0,No,United Kingdom
+2835,Emily Rodriguez,,45187.0,28.0,No,USA
+2836,Scarlett Parker,41.0,,7.0,Yes,Australia
+2837,Evelyn Thomas,39.0,,,,USA
+2838,Sarah Parker,19.0,109085.0,26.0,No,Canada
+2839,Olivia Reed,61.0,,7.0,No,Canada
+2840,Robert Campbell,23.0,32642.0,4.0,No,United Kingdom
+2841,James Young,59.0,,29.0,Yes,Canada
+2842,Sophia White,42.0,80556.0,24.0,No,Australia
+2843,Lillian Nguyen,38.0,,,Yes,Germany
+2844,Laura Stewart,33.0,63192.0,7.0,,Canada
+2845,Alex Moore,48.0,29381.0,4.0,No,USA
+2846,Elizabeth Edwards,31.0,121583.0,29.0,Yes,Australia
+2847,Liam Rivera,56.0,44558.0,12.0,No,Canada
+2848,Sofia Black,45.0,55782.0,5.0,Yes,Canada
+2849,Matthew Cooper,49.0,29782.0,23.0,No,Australia
+2850,Sofia Morris,45.0,116417.0,29.0,No,
+2851,Camila Clark,68.0,,29.0,Yes,Germany
+2852,Emily Adams,,119945.0,,No,United Kingdom
+2853,Ella Young,26.0,,19.0,No,Australia
+2854,Grace White,62.0,85030.0,26.0,No,USA
+2855,Ava Baker,39.0,,5.0,No,Canada
+2856,Mia Edwards,49.0,81411.0,27.0,Yes,United Kingdom
+2857,Lucas Davis,22.0,,19.0,Yes,USA
+2858,Michael Nelson,40.0,122469.0,21.0,Yes,USA
+2859,Sarah Young,22.0,71950.0,3.0,No,Germany
+2860,Emily Campbell,59.0,27523.0,27.0,Yes,United Kingdom
+2861,Carter Stewart,49.0,85926.0,26.0,No,Australia
+2862,Alexander Smith,27.0,34677.0,11.0,No,
+2863,Amelia Morgan,56.0,100828.0,7.0,No,United Kingdom
+2864,Jackson Black,32.0,40089.0,29.0,,USA
+2865,Abigail Rivera,24.0,,17.0,Yes,Germany
+2866,Ella Reed,46.0,,25.0,Yes,Germany
+2867,Avery Reed,,30609.0,9.0,Yes,
+2868,Lillian Nguyen,20.0,76153.0,21.0,No,United Kingdom
+2869,Mia Hall,36.0,75539.0,9.0,Yes,Canada
+2870,Oliver Nelson,27.0,69143.0,10.0,Yes,USA
+2871,Lucas Torres,45.0,47936.0,13.0,Yes,Australia
+2872,Amelia Evans,46.0,75182.0,15.0,,Australia
+2873,Emily Torres,32.0,124524.0,22.0,No,Germany
+2874,Charlotte Wright,,,5.0,Yes,USA
+2875,David Adams,23.0,38163.0,29.0,Yes,Germany
+2876,Riley Wright,,84758.0,3.0,Yes,Australia
+2877,Olivia Rogers,64.0,71057.0,27.0,No,United Kingdom
+2878,Laura Jackson,55.0,37537.0,27.0,Yes,USA
+2879,Sophia Rivera,30.0,47419.0,8.0,Yes,USA
+2880,Noah Carter,46.0,,20.0,Yes,Canada
+2881,Oliver Moore,36.0,,10.0,,United Kingdom
+2882,Sarah Evans,20.0,99599.0,13.0,No,United Kingdom
+2883,James Turner,25.0,25834.0,29.0,Yes,Germany
+2884,Jackson Rogers,25.0,57214.0,3.0,Yes,USA
+2885,Elizabeth Rodriguez,,117934.0,29.0,No,Germany
+2886,Isabella Peterson,64.0,,22.0,No,United Kingdom
+2887,Elizabeth Morgan,21.0,27413.0,8.0,No,Canada
+2888,Lucas Green,68.0,,29.0,No,USA
+2889,Aria Flores,38.0,127802.0,9.0,No,United Kingdom
+2890,Evelyn Blue,20.0,27105.0,22.0,Yes,Canada
+2891,Sarah Thomas,62.0,93104.0,21.0,Yes,Australia
+2892,Isabella Hill,25.0,83408.0,12.0,Yes,United Kingdom
+2893,Layla Miller,40.0,62679.0,11.0,Yes,Australia
+2894,Mia Hall,,124096.0,2.0,No,Germany
+2895,Daniel Collins,30.0,104731.0,18.0,No,Australia
+2896,David Lewis,20.0,90131.0,9.0,No,United Kingdom
+2897,Emily Young,65.0,89280.0,2.0,No,Australia
+2898,Avery Rogers,26.0,40762.0,2.0,No,USA
+2899,Olivia Morgan,31.0,83703.0,3.0,,United Kingdom
+2900,Owen Peterson,30.0,106434.0,16.0,Yes,Canada
+2901,Lucas Martin,24.0,88079.0,19.0,Yes,Australia
+2902,Michael Brown,32.0,46577.0,4.0,Yes,USA
+2903,Mason Young,24.0,26214.0,23.0,Yes,Germany
+2904,Owen Hall,55.0,111339.0,25.0,,Germany
+2905,Victoria Clark,51.0,73114.0,18.0,No,Australia
+2906,Grace Allen,58.0,114234.0,20.0,No,Germany
+2907,Lucas Wilson,39.0,88230.0,25.0,No,Canada
+2908,Lillian Roberts,41.0,57980.0,18.0,,United Kingdom
+2909,Lucas Stewart,66.0,,,Yes,USA
+2910,Camila Green,54.0,,11.0,Yes,Australia
+2911,Emily Morgan,61.0,62792.0,,Yes,Germany
+2912,David Lee,18.0,70807.0,17.0,No,United Kingdom
+2913,Riley Flores,27.0,47301.0,26.0,No,Canada
+2914,Matthew Hall,60.0,30141.0,24.0,No,
+2915,Henry Wright,33.0,129292.0,25.0,No,Germany
+2916,Nora Phillips,63.0,38777.0,23.0,Yes,USA
+2917,Abigail Campbell,25.0,63346.0,24.0,No,Canada
+2918,Charlotte Edwards,,79703.0,20.0,Yes,Canada
+2919,Matthew Green,42.0,119977.0,16.0,No,Australia
+2920,Sarah Torres,67.0,72819.0,20.0,Yes,USA
+2921,Sarah Green,,53469.0,13.0,No,Australia
+2922,John Davis,42.0,,2.0,,USA
+2923,Lucas White,34.0,,24.0,Yes,Canada
+2924,Jane Lee,43.0,55699.0,27.0,Yes,USA
+2925,Scarlett Morgan,63.0,69252.0,2.0,No,USA
+2926,Jane Davis,65.0,123682.0,,Yes,USA
+2927,Henry Jackson,31.0,28293.0,14.0,,United Kingdom
+2928,Scarlett Morris,,82089.0,4.0,,United Kingdom
+2929,Carter Lee,53.0,41608.0,,Yes,Canada
+2930,Emma Hall,40.0,,13.0,No,USA
+2931,Madison Mitchell,,41619.0,4.0,No,Canada
+2932,Gabriel Reed,23.0,103006.0,3.0,Yes,United Kingdom
+2933,Zoe Davis,64.0,112908.0,12.0,No,USA
+2934,Alexander Morris,22.0,,22.0,No,
+2935,Victoria Hill,,39779.0,23.0,No,United Kingdom
+2936,David Lewis,42.0,76040.0,8.0,No,United Kingdom
+2937,Mia Young,35.0,119830.0,2.0,Yes,United Kingdom
+2938,Emily Torres,30.0,81325.0,6.0,Yes,USA
+2939,Chloe Lee,60.0,46630.0,22.0,Yes,Germany
+2940,Daniel Rogers,31.0,37178.0,10.0,No,Australia
+2941,Leo Lewis,45.0,44935.0,12.0,Yes,Australia
+2942,Daniel Lee,,72258.0,21.0,Yes,Canada
+2943,Chloe Wright,45.0,47784.0,10.0,Yes,USA
+2944,Olivia King,68.0,88722.0,10.0,No,United Kingdom
+2945,Abigail Mitchell,44.0,48027.0,23.0,Yes,Germany
+2946,Nora Wright,49.0,121544.0,3.0,Yes,USA
+2947,Harper Edwards,64.0,82853.0,20.0,No,
+2948,Jane Allen,26.0,,10.0,No,Germany
+2949,Layla Brown,57.0,97388.0,29.0,No,United Kingdom
+2950,Anna Evans,49.0,,9.0,No,USA
+2951,Lucas Carter,37.0,,20.0,,Australia
+2952,Chloe Adams,45.0,,,No,Australia
+2953,Sarah Campbell,50.0,,14.0,,Germany
+2954,Chloe Walker,21.0,49161.0,2.0,Yes,United Kingdom
+2955,Oliver Cooper,63.0,129823.0,5.0,No,Germany
+2956,Aria Phillips,51.0,92313.0,20.0,No,USA
+2957,Ethan White,65.0,75374.0,29.0,Yes,Australia
+2958,Grace Miller,20.0,49014.0,29.0,No,Canada
+2959,Layla Wilson,43.0,105308.0,8.0,,Germany
+2960,Laura Pink,25.0,71389.0,7.0,Yes,Canada
+2961,Amelia Reed,,43161.0,6.0,No,Canada
+2962,Elijah Roberts,,32490.0,,No,Australia
+2963,Jackson Baker,41.0,49502.0,12.0,Yes,Germany
+2964,Lucas Pink,65.0,60757.0,18.0,Yes,Canada
+2965,Riley Gold,56.0,66111.0,19.0,Yes,USA
+2966,Madison Thomas,47.0,123273.0,10.0,Yes,United Kingdom
+2967,Scarlett Torres,,108245.0,25.0,Yes,United Kingdom
+2968,Leo Martin,30.0,,29.0,No,Australia
+2969,Emily Reed,22.0,,,,Germany
+2970,Mia Black,42.0,33998.0,21.0,No,Germany
+2971,Emma Jones,37.0,53906.0,14.0,No,United Kingdom
+2972,David Jackson,,126026.0,3.0,No,USA
+2973,Alex Turner,64.0,95192.0,18.0,Yes,United Kingdom
+2974,Alex King,35.0,75477.0,24.0,No,United Kingdom
+2975,Aria Phillips,19.0,61901.0,15.0,No,Germany
+2976,Leo Ramirez,27.0,116271.0,6.0,No,Canada
+2977,Lucas Wright,62.0,,10.0,No,USA
+2978,John Cook,67.0,,27.0,No,Germany
+2979,Anna Baker,,26242.0,12.0,Yes,United Kingdom
+2980,Benjamin Reed,29.0,26831.0,7.0,No,Canada
+2981,Scarlett Phillips,64.0,,17.0,No,USA
+2982,Owen Green,30.0,53511.0,1.0,No,Australia
+2983,Liam Black,67.0,97782.0,26.0,No,
+2984,Ella Rivera,64.0,122003.0,18.0,No,USA
+2985,Ethan Hill,28.0,43302.0,26.0,No,United Kingdom
+2986,James Wilson,36.0,80568.0,15.0,Yes,United Kingdom
+2987,Robert Torres,52.0,28232.0,19.0,No,Australia
+2988,Riley Jackson,56.0,127062.0,28.0,Yes,Australia
+2989,John Turner,43.0,129301.0,1.0,Yes,Australia
+2990,Riley Murphy,63.0,76507.0,5.0,No,Germany
+2991,Lucas Torres,31.0,101508.0,15.0,No,
+2992,William Green,62.0,125128.0,3.0,No,United Kingdom
+2993,Emily Wright,61.0,35683.0,1.0,,United Kingdom
+2994,Gabriel Peterson,41.0,48664.0,8.0,No,Australia
+2995,Noah Cooper,58.0,127364.0,12.0,No,Germany
+2996,Riley King,18.0,58172.0,27.0,No,Canada
+2997,Michael Allen,68.0,108641.0,22.0,Yes,Germany
+2998,Alex Flores,60.0,89340.0,25.0,Yes,United Kingdom
+2999,Emily Allen,39.0,112236.0,19.0,No,Germany
+3000,Mia Green,40.0,36017.0,25.0,Yes,United Kingdom
+3001,Harper White,36.0,,25.0,No,Australia
+3002,Alexander Wright,35.0,111130.0,12.0,Yes,Australia
+3003,Ava Gold,29.0,,,No,Australia
+3004,Chloe Ramirez,45.0,55348.0,28.0,Yes,Canada
+3005,Aria Black,45.0,41448.0,1.0,No,Canada
+3006,Ethan Reed,50.0,,,No,United Kingdom
+3007,Avery Morgan,36.0,103648.0,,Yes,USA
+3008,Robert Jones,45.0,121557.0,8.0,Yes,Canada
+3009,Madison Evans,69.0,83759.0,4.0,,United Kingdom
+3010,Avery Gold,66.0,69553.0,5.0,Yes,
+3011,Lucas Hall,54.0,25968.0,25.0,Yes,Australia
+3012,Henry Lee,43.0,25368.0,22.0,,Australia
+3013,Alex Wilson,52.0,98960.0,28.0,No,Australia
+3014,Elijah Torres,51.0,,7.0,Yes,United Kingdom
+3015,Harper Collins,52.0,79154.0,23.0,No,Australia
+3016,Lucas Wright,57.0,,4.0,No,Canada
+3017,Layla Young,33.0,50496.0,20.0,Yes,Germany
+3018,Lucas Lewis,55.0,55936.0,4.0,No,Australia
+3019,Alexander Nguyen,30.0,103858.0,15.0,,United Kingdom
+3020,Henry Roberts,40.0,92005.0,27.0,Yes,Germany
+3021,Grace Parker,39.0,62493.0,21.0,Yes,Australia
+3022,Isabella Peterson,33.0,94795.0,5.0,No,USA
+3023,Robert Morgan,45.0,61390.0,24.0,Yes,Australia
+3024,Mason Collins,65.0,35292.0,9.0,No,Canada
+3025,Charlotte Harris,52.0,117377.0,2.0,Yes,Germany
+3026,Michael Evans,62.0,,27.0,Yes,Canada
+3027,Robert Torres,63.0,42207.0,7.0,Yes,USA
+3028,Daniel King,25.0,126735.0,17.0,Yes,USA
+3029,Alexander Flores,61.0,47912.0,16.0,No,Canada
+3030,Mia Jackson,39.0,127455.0,,Yes,Germany
+3031,Henry Jones,38.0,,20.0,Yes,
+3032,Alexander Mitchell,43.0,105771.0,26.0,No,USA
+3033,Layla Wright,57.0,,23.0,No,Australia
+3034,Madison Campbell,38.0,,2.0,No,United Kingdom
+3035,Sarah Gold,42.0,44276.0,,No,USA
+3036,Mia Reed,58.0,,2.0,Yes,Germany
+3037,John Pink,18.0,30534.0,1.0,No,Germany
+3038,Riley Walker,23.0,117005.0,26.0,,Australia
+3039,Alex Green,40.0,126610.0,2.0,No,Germany
+3040,Nora Allen,68.0,60670.0,29.0,Yes,Australia
+3041,Madison Ramirez,40.0,87147.0,23.0,No,USA
+3042,Daniel Lewis,60.0,123099.0,9.0,,USA
+3043,Alexander Morgan,60.0,61486.0,22.0,Yes,USA
+3044,Camila Murphy,40.0,90557.0,26.0,No,USA
+3045,Ella Nguyen,,59268.0,2.0,Yes,United Kingdom
+3046,Olivia Nelson,47.0,106335.0,28.0,Yes,United Kingdom
+3047,Emma Harris,30.0,51336.0,,Yes,USA
+3048,Carter Gold,60.0,28641.0,10.0,Yes,Germany
+3049,Alexander Reed,35.0,112132.0,15.0,No,Australia
+3050,William Thomas,40.0,57959.0,10.0,Yes,Canada
+3051,Isabella Morris,32.0,38306.0,29.0,Yes,Australia
+3052,Lucas Black,50.0,71182.0,25.0,No,Canada
+3053,Zoe King,38.0,99123.0,23.0,No,Canada
+3054,Mason Cooper,56.0,81326.0,27.0,No,USA
+3055,Evelyn Green,40.0,,17.0,Yes,Canada
+3056,Layla Torres,44.0,46498.0,28.0,Yes,USA
+3057,Gabriel Taylor,62.0,95198.0,9.0,No,
+3058,Jackson Murphy,61.0,127630.0,18.0,Yes,Germany
+3059,Anna Adams,35.0,52197.0,4.0,No,Canada
+3060,Ethan Torres,41.0,45719.0,9.0,Yes,Germany
+3061,Olivia Cooper,68.0,115201.0,16.0,No,USA
+3062,Mia Edwards,,,4.0,,Canada
+3063,Oliver Mitchell,57.0,84624.0,16.0,No,Australia
+3064,Amelia Taylor,68.0,103177.0,19.0,Yes,United Kingdom
+3065,Harper Ramirez,59.0,66964.0,1.0,No,United Kingdom
+3066,Mason Lee,24.0,55028.0,23.0,Yes,Canada
+3067,Scarlett Morgan,67.0,79646.0,6.0,Yes,United Kingdom
+3068,Ethan Torres,65.0,106187.0,10.0,,Australia
+3069,Grace Brown,37.0,33536.0,16.0,No,Germany
+3070,Emily Clark,,81747.0,4.0,Yes,Australia
+3071,James Wright,23.0,70712.0,22.0,,United Kingdom
+3072,Mia Turner,44.0,31273.0,22.0,Yes,Germany
+3073,David Taylor,26.0,,13.0,No,Australia
+3074,James Cooper,62.0,116228.0,16.0,Yes,USA
+3075,Mila Cook,,99353.0,20.0,No,USA
+3076,Lillian Reed,38.0,119491.0,29.0,Yes,Germany
+3077,Ethan Parker,,117091.0,6.0,No,Germany
+3078,Chloe Taylor,57.0,110914.0,26.0,No,Germany
+3079,Layla Ramirez,65.0,75830.0,11.0,Yes,USA
+3080,Camila Nelson,62.0,42127.0,24.0,No,Australia
+3081,Leo Harris,30.0,108488.0,29.0,No,Germany
+3082,Liam Gold,66.0,36539.0,3.0,Yes,USA
+3083,Lucas Rogers,40.0,71761.0,20.0,No,Germany
+3084,Chloe Allen,37.0,71219.0,10.0,No,Germany
+3085,Olivia Miller,,39692.0,,No,Germany
+3086,Camila Adams,45.0,108656.0,28.0,No,USA
+3087,Abigail Cooper,,38334.0,1.0,Yes,Australia
+3088,Olivia Torres,45.0,53615.0,20.0,No,USA
+3089,Abigail Green,58.0,32903.0,11.0,,USA
+3090,Zoe Green,19.0,53527.0,26.0,Yes,Germany
+3091,Elijah Pink,42.0,40629.0,26.0,Yes,Canada
+3092,Jane Roberts,67.0,83008.0,12.0,No,Canada
+3093,Ella Lee,58.0,108276.0,14.0,Yes,Canada
+3094,Abigail Rogers,23.0,,25.0,,USA
+3095,Riley Jackson,28.0,51708.0,8.0,,Germany
+3096,Ava Edwards,55.0,,11.0,Yes,Canada
+3097,Scarlett Torres,23.0,,4.0,Yes,United Kingdom
+3098,Emma Adams,62.0,92300.0,28.0,Yes,United Kingdom
+3099,Robert Torres,28.0,96545.0,7.0,Yes,United Kingdom
+3100,Aria Lewis,,45842.0,,Yes,Australia
+3101,Lucas White,19.0,,19.0,Yes,Germany
+3102,Scarlett Rodriguez,57.0,67372.0,25.0,No,USA
+3103,Owen Brown,20.0,123971.0,26.0,No,USA
+3104,Avery Flores,52.0,,4.0,No,Germany
+3105,Camila Gold,50.0,,2.0,No,Australia
+3106,James Green,41.0,82442.0,,No,Germany
+3107,Alexander Harris,36.0,,21.0,Yes,Australia
+3108,Henry Hall,35.0,,18.0,Yes,Canada
+3109,Benjamin Smith,66.0,28650.0,14.0,No,Canada
+3110,Anna Turner,69.0,70117.0,26.0,No,Australia
+3111,Mason Parker,41.0,116244.0,16.0,Yes,Germany
+3112,Leo Wilson,62.0,,22.0,No,
+3113,Penelope Wilson,52.0,28190.0,11.0,Yes,Germany
+3114,Ella Parker,18.0,73113.0,10.0,No,Canada
+3115,Daniel Roberts,,33789.0,,,Germany
+3116,Ethan Young,,,14.0,No,Germany
+3117,Chloe Scott,62.0,123695.0,22.0,Yes,United Kingdom
+3118,Charlotte Mitchell,66.0,,4.0,No,Australia
+3119,Lucas Morris,60.0,60418.0,19.0,,USA
+3120,Gabriel Rodriguez,51.0,72085.0,2.0,Yes,Australia
+3121,Lillian Scott,42.0,,7.0,Yes,Germany
+3122,Grace Green,33.0,74961.0,9.0,No,Germany
+3123,Riley Blue,51.0,106099.0,28.0,No,Australia
+3124,Elijah Wright,46.0,52885.0,19.0,Yes,Germany
+3125,Emily Lee,36.0,112421.0,16.0,Yes,Canada
+3126,Emma Turner,40.0,86082.0,22.0,Yes,
+3127,Alex Lee,36.0,31895.0,25.0,No,
+3128,Avery Jones,42.0,75311.0,16.0,No,Australia
+3129,Amelia Green,33.0,114494.0,,Yes,Australia
+3130,Evelyn Cook,68.0,92067.0,23.0,No,United Kingdom
+3131,Abigail Smith,26.0,96017.0,21.0,No,United Kingdom
+3132,Anna Walker,18.0,48932.0,21.0,Yes,United Kingdom
+3133,Gabriel Black,,46360.0,11.0,No,
+3134,Charlotte Allen,36.0,79847.0,7.0,Yes,United Kingdom
+3135,Isabella Harris,,115365.0,,Yes,United Kingdom
+3136,Emma Black,51.0,110468.0,4.0,No,United Kingdom
+3137,Harper King,33.0,63931.0,25.0,No,Australia
+3138,Anna Clark,61.0,80823.0,13.0,Yes,USA
+3139,Mila Carter,57.0,63032.0,27.0,Yes,United Kingdom
+3140,John Morgan,,106426.0,26.0,Yes,Australia
+3141,Ava Turner,51.0,43807.0,25.0,No,USA
+3142,Victoria Adams,42.0,36767.0,29.0,Yes,United Kingdom
+3143,Leo Taylor,62.0,33071.0,4.0,Yes,USA
+3144,Alexander Collins,23.0,78413.0,19.0,Yes,USA
+3145,Sofia Rodriguez,38.0,51149.0,2.0,Yes,Canada
+3146,Layla Edwards,,40540.0,9.0,No,Germany
+3147,William Ramirez,49.0,126212.0,12.0,No,Canada
+3148,Victoria Torres,58.0,95248.0,2.0,Yes,USA
+3149,Victoria Pink,65.0,,6.0,No,Australia
+3150,Elizabeth Rodriguez,60.0,,5.0,No,United Kingdom
+3151,Mila Flores,56.0,,5.0,No,Germany
+3152,Harper Campbell,48.0,45982.0,20.0,Yes,United Kingdom
+3153,Lucas Murphy,59.0,47606.0,22.0,No,Australia
+3154,Victoria Carter,27.0,35150.0,5.0,,Germany
+3155,Elizabeth Rivera,47.0,110929.0,,Yes,Canada
+3156,Abigail Gold,69.0,127795.0,4.0,,USA
+3157,Amelia Baker,35.0,71936.0,29.0,No,Australia
+3158,Victoria Roberts,41.0,118286.0,9.0,No,USA
+3159,Matthew Hall,69.0,33593.0,29.0,Yes,USA
+3160,Lucas Morris,26.0,42358.0,22.0,Yes,United Kingdom
+3161,Zoe Campbell,48.0,107143.0,27.0,Yes,
+3162,Riley Roberts,32.0,62381.0,10.0,Yes,USA
+3163,Carter Moore,21.0,115347.0,16.0,No,Canada
+3164,Robert Torres,57.0,53074.0,10.0,Yes,Germany
+3165,Ethan Miller,26.0,45595.0,29.0,No,Australia
+3166,William Torres,62.0,69194.0,10.0,No,United Kingdom
+3167,Sofia Smith,26.0,74377.0,29.0,No,Australia
+3168,Leo Evans,43.0,51853.0,,,United Kingdom
+3169,Ethan Wilson,21.0,98719.0,10.0,Yes,Germany
+3170,Anna Pink,34.0,45661.0,6.0,No,Canada
+3171,Camila Turner,33.0,75493.0,17.0,No,USA
+3172,Emma Collins,32.0,61495.0,5.0,No,Australia
+3173,Lucas Turner,52.0,38703.0,26.0,No,United Kingdom
+3174,Harper Campbell,69.0,78080.0,6.0,No,Germany
+3175,Elijah Peterson,22.0,55815.0,27.0,Yes,USA
+3176,Michael Pink,,54565.0,24.0,Yes,Germany
+3177,Oliver King,37.0,88321.0,27.0,Yes,Canada
+3178,Ella Walker,32.0,83453.0,,No,USA
+3179,Liam Turner,35.0,,25.0,No,USA
+3180,Madison Walker,64.0,,27.0,Yes,USA
+3181,Victoria Parker,19.0,80991.0,19.0,Yes,United Kingdom
+3182,Mia Martin,46.0,34716.0,18.0,No,USA
+3183,Isabella Jones,30.0,,,,Germany
+3184,Emily Torres,21.0,72098.0,4.0,Yes,United Kingdom
+3185,Lucas Nelson,59.0,25132.0,8.0,,USA
+3186,Isabella Baker,62.0,76990.0,27.0,No,Germany
+3187,Ethan Parker,27.0,93921.0,16.0,No,Germany
+3188,Elijah Mitchell,48.0,61538.0,24.0,Yes,Australia
+3189,Mia Edwards,58.0,125572.0,19.0,,Germany
+3190,Lucas Wilson,25.0,124279.0,20.0,Yes,
+3191,Nora Morris,20.0,,3.0,Yes,USA
+3192,Daniel Roberts,65.0,69223.0,10.0,No,USA
+3193,Carter Jones,63.0,116655.0,,No,USA
+3194,Ava Roberts,26.0,93371.0,4.0,No,Germany
+3195,Laura Jones,47.0,93274.0,6.0,Yes,Germany
+3196,Grace Miller,28.0,29134.0,11.0,Yes,USA
+3197,William Davis,52.0,116428.0,14.0,Yes,United Kingdom
+3198,Olivia Martin,54.0,64601.0,16.0,No,
+3199,Grace Rivera,59.0,98889.0,,Yes,Canada
+3200,James Morgan,30.0,40690.0,21.0,Yes,Australia
+3201,Carter Wright,53.0,26909.0,19.0,Yes,Canada
+3202,Alex Rodriguez,30.0,116239.0,2.0,Yes,USA
+3203,Sarah King,29.0,,25.0,No,USA
+3204,Camila Jones,54.0,37062.0,17.0,No,USA
+3205,Ava Ramirez,27.0,100386.0,9.0,No,Australia
+3206,Alex Jackson,26.0,118237.0,17.0,Yes,Germany
+3207,Liam Mitchell,69.0,59731.0,,Yes,Australia
+3208,Jane Harris,24.0,30153.0,7.0,Yes,Canada
+3209,Abigail Wilson,19.0,35481.0,22.0,No,Germany
+3210,Alexander Phillips,40.0,124270.0,,No,Germany
+3211,John Cook,56.0,91425.0,19.0,No,Canada
+3212,Sofia Thomas,57.0,88600.0,3.0,No,Germany
+3213,Harper Baker,56.0,109981.0,29.0,,United Kingdom
+3214,Lucas Edwards,38.0,96997.0,27.0,Yes,Canada
+3215,Noah Allen,40.0,129470.0,1.0,No,Canada
+3216,Mason Hall,46.0,53205.0,4.0,No,United Kingdom
+3217,Lillian Ramirez,31.0,113887.0,,No,Australia
+3218,Elijah Lewis,43.0,,18.0,Yes,Australia
+3219,Penelope Phillips,68.0,69149.0,26.0,No,Australia
+3220,Isabella Nelson,22.0,74112.0,8.0,No,
+3221,Alexander Turner,,35940.0,19.0,,United Kingdom
+3222,Riley Gold,42.0,84010.0,23.0,Yes,Canada
+3223,Camila Ramirez,48.0,101794.0,23.0,Yes,Canada
+3224,Nora Torres,67.0,49485.0,28.0,No,Canada
+3225,Mila Evans,37.0,114299.0,25.0,No,Germany
+3226,Henry Hill,61.0,26067.0,6.0,No,Germany
+3227,Alex Brown,34.0,45607.0,1.0,,
+3228,Elijah Evans,62.0,86597.0,8.0,Yes,Germany
+3229,Daniel Roberts,19.0,99554.0,1.0,No,Australia
+3230,Mason Mitchell,42.0,,19.0,Yes,Australia
+3231,Robert Collins,30.0,40187.0,,,Canada
+3232,Benjamin Peterson,56.0,127911.0,21.0,,Germany
+3233,Zoe Morgan,45.0,28985.0,24.0,Yes,Australia
+3234,Penelope Nelson,59.0,68052.0,25.0,No,United Kingdom
+3235,Mila Flores,23.0,44563.0,15.0,Yes,United Kingdom
+3236,Amelia Campbell,20.0,72322.0,,No,Germany
+3237,Henry Rogers,52.0,127842.0,25.0,Yes,Canada
+3238,Elijah Baker,35.0,86245.0,11.0,,Canada
+3239,David Green,28.0,76514.0,19.0,No,Australia
+3240,Owen Rogers,37.0,43608.0,29.0,No,Germany
+3241,John Smith,22.0,129675.0,21.0,Yes,United Kingdom
+3242,Madison Rodriguez,36.0,92262.0,10.0,Yes,Australia
+3243,Ethan Scott,39.0,117118.0,24.0,No,Australia
+3244,Laura Reed,36.0,96327.0,12.0,No,USA
+3245,Isabella Wright,64.0,82225.0,,No,
+3246,Alexander Phillips,33.0,98994.0,24.0,Yes,Australia
+3247,Madison Nguyen,41.0,42221.0,7.0,No,United Kingdom
+3248,Evelyn Miller,58.0,73506.0,17.0,No,USA
+3249,Victoria Edwards,21.0,45968.0,29.0,Yes,United Kingdom
+3250,Gabriel White,32.0,107606.0,29.0,No,Canada
+3251,Anna Green,42.0,52937.0,26.0,No,
+3252,Scarlett Nguyen,61.0,87435.0,28.0,No,USA
+3253,Layla Wilson,52.0,,10.0,No,Australia
+3254,Gabriel Smith,31.0,66831.0,28.0,Yes,Canada
+3255,Noah Green,66.0,67933.0,6.0,No,Australia
+3256,Victoria Turner,36.0,72307.0,17.0,No,Germany
+3257,Aria White,55.0,73340.0,18.0,No,United Kingdom
+3258,Liam Rogers,53.0,127951.0,5.0,No,United Kingdom
+3259,Amelia Cooper,24.0,111338.0,18.0,No,Australia
+3260,Alex Miller,47.0,68601.0,26.0,No,United Kingdom
+3261,Sofia Green,36.0,100956.0,17.0,,United Kingdom
+3262,Harper King,66.0,,22.0,Yes,Germany
+3263,Ella Rivera,42.0,110311.0,16.0,Yes,
+3264,Elizabeth King,33.0,53754.0,8.0,No,USA
+3265,Emily Morris,,68310.0,24.0,No,Australia
+3266,Aria Black,57.0,,13.0,No,Australia
+3267,Zoe Thomas,68.0,111799.0,29.0,Yes,Germany
+3268,Camila Torres,25.0,73367.0,24.0,,Germany
+3269,Emily Baker,35.0,38201.0,16.0,Yes,USA
+3270,Nora Baker,,27739.0,11.0,No,Canada
+3271,Emily Reed,33.0,38231.0,,No,Australia
+3272,Owen Adams,,67495.0,27.0,Yes,Germany
+3273,Mason Black,36.0,46168.0,3.0,Yes,Australia
+3274,Emily Martin,59.0,57624.0,1.0,Yes,United Kingdom
+3275,Mila Gold,34.0,,18.0,Yes,Australia
+3276,Victoria Scott,62.0,34964.0,5.0,Yes,Canada
+3277,William Cooper,30.0,52785.0,13.0,,Canada
+3278,Madison Nguyen,24.0,120046.0,10.0,,Australia
+3279,Matthew Turner,44.0,107797.0,5.0,Yes,United Kingdom
+3280,Benjamin Collins,27.0,109790.0,,No,Canada
+3281,Charlotte Green,51.0,101928.0,14.0,No,Germany
+3282,Michael Baker,53.0,37336.0,17.0,No,Australia
+3283,Abigail Edwards,42.0,102475.0,1.0,No,United Kingdom
+3284,William Green,23.0,52412.0,25.0,No,Germany
+3285,Sofia Lee,41.0,107212.0,2.0,Yes,Australia
+3286,Camila Cooper,35.0,100379.0,7.0,Yes,United Kingdom
+3287,Mason Morris,40.0,70591.0,10.0,Yes,
+3288,Alex Carter,23.0,86750.0,20.0,No,Canada
+3289,Henry Hill,46.0,115648.0,7.0,Yes,Australia
+3290,Sofia Morris,42.0,121134.0,,No,Australia
+3291,Nora Edwards,34.0,60454.0,16.0,No,Canada
+3292,Lucas Torres,63.0,,5.0,No,USA
+3293,Avery Lewis,41.0,87672.0,29.0,No,Germany
+3294,Avery Miller,28.0,52228.0,28.0,Yes,Canada
+3295,Carter Green,43.0,39429.0,12.0,Yes,Australia
+3296,Grace Smith,68.0,109294.0,17.0,Yes,Germany
+3297,Elijah Hall,51.0,92808.0,16.0,Yes,Germany
+3298,Alexander Moore,45.0,107886.0,20.0,Yes,USA
+3299,Madison Green,20.0,78015.0,26.0,No,Australia
+3300,Robert Nelson,28.0,113074.0,16.0,Yes,United Kingdom
+3301,Grace Harris,55.0,93936.0,19.0,No,USA
+3302,Alexander Reed,31.0,105907.0,26.0,No,USA
+3303,Isabella Mitchell,68.0,82378.0,15.0,,United Kingdom
+3304,Charlotte Morgan,43.0,,12.0,Yes,United Kingdom
+3305,Amelia Peterson,65.0,,21.0,No,USA
+3306,Ethan Baker,38.0,108683.0,10.0,No,Germany
+3307,Carter Lewis,56.0,93827.0,29.0,Yes,Canada
+3308,Anna Wright,47.0,60256.0,26.0,No,Canada
+3309,Michael Harris,,101428.0,29.0,No,USA
+3310,Owen Nelson,68.0,124862.0,22.0,,Germany
+3311,Penelope Clark,37.0,127994.0,2.0,Yes,United Kingdom
+3312,Evelyn Murphy,65.0,63889.0,7.0,No,USA
+3313,Henry Miller,49.0,76428.0,13.0,No,Australia
+3314,Penelope Turner,39.0,62207.0,3.0,Yes,Germany
+3315,Madison Wilson,24.0,75255.0,15.0,Yes,Australia
+3316,Penelope Lewis,26.0,116531.0,1.0,,Australia
+3317,Penelope Miller,62.0,30409.0,26.0,Yes,USA
+3318,Carter Wright,18.0,,3.0,Yes,Germany
+3319,Michael Harris,46.0,120359.0,25.0,Yes,Australia
+3320,Layla Rodriguez,25.0,32869.0,10.0,Yes,Germany
+3321,Abigail Torres,21.0,126260.0,27.0,Yes,Canada
+3322,Nora Wilson,52.0,81862.0,27.0,Yes,Australia
+3323,Sarah Harris,20.0,112937.0,15.0,Yes,Australia
+3324,Grace Clark,62.0,50958.0,22.0,No,Germany
+3325,Harper Collins,57.0,101302.0,27.0,,Canada
+3326,Avery Evans,24.0,44768.0,6.0,Yes,Australia
+3327,Chloe Hill,44.0,121330.0,20.0,Yes,USA
+3328,Sarah Cook,18.0,51145.0,15.0,No,Germany
+3329,Nora Nelson,,100622.0,24.0,Yes,Germany
+3330,Gabriel Miller,33.0,51442.0,21.0,Yes,Australia
+3331,Lucas Hall,55.0,106948.0,7.0,,Canada
+3332,Mason Thomas,24.0,,25.0,Yes,Australia
+3333,Evelyn Miller,61.0,,29.0,No,United Kingdom
+3334,Lillian Morris,40.0,,29.0,,Australia
+3335,Aria Harris,58.0,65524.0,21.0,Yes,United Kingdom
+3336,Grace Murphy,28.0,48332.0,27.0,No,USA
+3337,Olivia King,,,5.0,Yes,Germany
+3338,Isabella Wright,50.0,52563.0,4.0,Yes,Germany
+3339,Grace Parker,67.0,112675.0,22.0,No,Canada
+3340,Madison Green,53.0,61370.0,18.0,,Australia
+3341,David Turner,54.0,30062.0,3.0,Yes,USA
+3342,Alexander Collins,,69645.0,17.0,,
+3343,James Pink,34.0,,,No,Canada
+3344,Chloe Turner,52.0,31372.0,18.0,Yes,USA
+3345,Matthew Harris,,110501.0,24.0,Yes,USA
+3346,Victoria Flores,22.0,89471.0,,Yes,United Kingdom
+3347,Benjamin Pink,65.0,41956.0,2.0,No,United Kingdom
+3348,Ethan Ramirez,49.0,65473.0,13.0,Yes,Germany
+3349,Alex Cooper,20.0,,22.0,Yes,Australia
+3350,Michael Moore,69.0,123918.0,,Yes,Canada
+3351,Madison Torres,,94586.0,,No,Australia
+3352,Noah Cook,52.0,41709.0,3.0,No,Canada
+3353,Sophia Stewart,69.0,106258.0,,No,USA
+3354,Benjamin Lee,31.0,40210.0,5.0,Yes,United Kingdom
+3355,Ava Lee,65.0,74510.0,,No,United Kingdom
+3356,Elizabeth Brown,48.0,127081.0,3.0,Yes,USA
+3357,Penelope Davis,48.0,63674.0,3.0,No,USA
+3358,Emily Lewis,34.0,125025.0,20.0,Yes,Canada
+3359,Sophia Wilson,41.0,42733.0,23.0,No,USA
+3360,Jane Roberts,,45080.0,28.0,Yes,Canada
+3361,Amelia Adams,40.0,127200.0,,,Australia
+3362,Layla Torres,35.0,78412.0,28.0,No,United Kingdom
+3363,Lillian Torres,67.0,,18.0,Yes,United Kingdom
+3364,Madison Adams,,64709.0,26.0,No,United Kingdom
+3365,Ethan Stewart,67.0,84846.0,20.0,No,Australia
+3366,Anna Young,32.0,90480.0,4.0,,Australia
+3367,Victoria Mitchell,32.0,77960.0,1.0,Yes,Germany
+3368,David Torres,23.0,,26.0,No,Canada
+3369,David Brown,44.0,,16.0,,Canada
+3370,John Nelson,32.0,52250.0,8.0,No,Germany
+3371,Oliver Baker,67.0,110765.0,17.0,Yes,United Kingdom
+3372,John Thomas,53.0,73137.0,8.0,No,Canada
+3373,Owen Moore,25.0,,,Yes,Canada
+3374,Leo Pink,32.0,71412.0,25.0,Yes,United Kingdom
+3375,Michael Reed,20.0,68876.0,8.0,,USA
+3376,James Smith,64.0,119547.0,21.0,No,USA
+3377,Jackson Adams,30.0,98664.0,24.0,,Germany
+3378,Jane Mitchell,58.0,75227.0,27.0,Yes,Australia
+3379,Mason Gold,51.0,,26.0,Yes,Canada
+3380,Henry Torres,41.0,,12.0,,Canada
+3381,Olivia Green,57.0,98704.0,16.0,No,Germany
+3382,Liam Nguyen,,31861.0,12.0,Yes,Germany
+3383,Gabriel Miller,49.0,86914.0,,No,Canada
+3384,Alexander Pink,47.0,88888.0,10.0,No,United Kingdom
+3385,Alex Taylor,,104286.0,7.0,No,United Kingdom
+3386,Mila Moore,66.0,86293.0,12.0,Yes,Australia
+3387,Sofia Hill,30.0,,20.0,Yes,Canada
+3388,Henry Turner,18.0,93515.0,5.0,No,Canada
+3389,Ethan Cooper,51.0,,16.0,No,Canada
+3390,Gabriel Jackson,32.0,32065.0,9.0,,Canada
+3391,Jane Mitchell,61.0,62684.0,7.0,No,Germany
+3392,Matthew Cook,31.0,113720.0,20.0,Yes,USA
+3393,Henry Carter,46.0,,22.0,,Canada
+3394,Mila Jackson,51.0,,26.0,Yes,USA
+3395,Gabriel Reed,35.0,48704.0,14.0,Yes,United Kingdom
+3396,Jane Jones,24.0,82857.0,11.0,Yes,Australia
+3397,Harper Moore,46.0,30622.0,,Yes,United Kingdom
+3398,Layla Parker,48.0,108797.0,29.0,No,Canada
+3399,Noah Reed,42.0,,10.0,,United Kingdom
+3400,Henry Campbell,55.0,125003.0,29.0,No,Germany
+3401,Alex Pink,31.0,116141.0,9.0,,USA
+3402,Mason Taylor,25.0,,4.0,No,Canada
+3403,Layla Cook,44.0,112700.0,16.0,No,Germany
+3404,Evelyn Rivera,19.0,104332.0,10.0,No,USA
+3405,Ava Campbell,34.0,127390.0,19.0,No,Germany
+3406,Camila Campbell,54.0,121856.0,24.0,No,United Kingdom
+3407,John Harris,31.0,91201.0,17.0,Yes,Canada
+3408,Abigail Torres,42.0,,9.0,,United Kingdom
+3409,Camila Moore,47.0,114766.0,13.0,Yes,Australia
+3410,Lucas Clark,,47995.0,1.0,No,Canada
+3411,Camila Clark,37.0,117320.0,,Yes,United Kingdom
+3412,Lillian Allen,38.0,105141.0,13.0,Yes,Canada
+3413,Charlotte Nguyen,39.0,107999.0,24.0,Yes,USA
+3414,Matthew Cook,52.0,33419.0,9.0,No,Canada
+3415,Mason Hill,54.0,72952.0,7.0,Yes,Canada
+3416,Laura Davis,33.0,58837.0,16.0,No,USA
+3417,Jackson Pink,67.0,,19.0,No,
+3418,Penelope Nguyen,66.0,73877.0,7.0,Yes,
+3419,Mia Hill,60.0,,6.0,Yes,Germany
+3420,Aria Taylor,34.0,124667.0,18.0,No,Canada
+3421,Aria Wright,33.0,62276.0,19.0,No,United Kingdom
+3422,Ella Nguyen,19.0,,11.0,No,USA
+3423,Camila Hall,21.0,91055.0,29.0,No,United Kingdom
+3424,Daniel Lee,38.0,79615.0,12.0,No,Australia
+3425,Liam Green,56.0,,29.0,No,Canada
+3426,William Cooper,51.0,35514.0,26.0,Yes,Canada
+3427,Mason Pink,47.0,72456.0,10.0,No,USA
+3428,Isabella Wilson,23.0,,13.0,No,Canada
+3429,Riley Nguyen,34.0,26102.0,12.0,Yes,Germany
+3430,Olivia Green,56.0,,21.0,Yes,Germany
+3431,Isabella Rogers,42.0,,,Yes,United Kingdom
+3432,Henry Miller,22.0,110193.0,20.0,No,USA
+3433,Abigail Wilson,22.0,129085.0,18.0,Yes,Australia
+3434,Victoria Thomas,37.0,31256.0,4.0,Yes,United Kingdom
+3435,Lillian Nguyen,33.0,89800.0,28.0,,USA
+3436,Victoria Peterson,68.0,119937.0,24.0,No,USA
+3437,Ava Young,58.0,66548.0,5.0,No,United Kingdom
+3438,Isabella Hill,54.0,97090.0,5.0,No,United Kingdom
+3439,Charlotte Ramirez,57.0,,29.0,Yes,Canada
+3440,Matthew Walker,26.0,,,No,Australia
+3441,Amelia Stewart,22.0,114922.0,12.0,Yes,Germany
+3442,Anna Roberts,59.0,,26.0,No,Canada
+3443,Sarah White,19.0,51205.0,,,USA
+3444,Avery Morgan,26.0,50570.0,,No,Australia
+3445,Ava Wright,60.0,55255.0,8.0,,Australia
+3446,Robert Morgan,53.0,,22.0,No,United Kingdom
+3447,John Phillips,39.0,64373.0,2.0,Yes,Australia
+3448,Ethan Gold,39.0,,18.0,Yes,
+3449,Evelyn Green,39.0,87619.0,9.0,Yes,USA
+3450,Avery Green,51.0,41043.0,13.0,No,Canada
+3451,Jackson Martin,46.0,70532.0,7.0,Yes,Australia
+3452,Daniel Morris,55.0,126290.0,10.0,No,United Kingdom
+3453,William Clark,63.0,90936.0,9.0,,Canada
+3454,Victoria Black,50.0,44239.0,22.0,,United Kingdom
+3455,Scarlett Rogers,35.0,35416.0,15.0,Yes,Australia
+3456,Emma Morris,,28412.0,5.0,No,Canada
+3457,Owen Harris,18.0,106976.0,12.0,Yes,Australia
+3458,Nora Walker,50.0,49406.0,1.0,,USA
+3459,Harper Scott,18.0,26875.0,12.0,No,Canada
+3460,Lucas Reed,41.0,62066.0,22.0,No,United Kingdom
+3461,Evelyn Allen,21.0,,6.0,Yes,USA
+3462,Layla Cook,21.0,30752.0,19.0,Yes,Germany
+3463,Laura Parker,35.0,111753.0,19.0,No,United Kingdom
+3464,Mason Lewis,44.0,103025.0,,Yes,Australia
+3465,Lucas Phillips,60.0,26353.0,19.0,Yes,United Kingdom
+3466,William Baker,49.0,51986.0,3.0,No,Germany
+3467,Lucas Hall,50.0,,23.0,No,United Kingdom
+3468,Avery Miller,45.0,129901.0,10.0,Yes,USA
+3469,Matthew Green,59.0,39691.0,27.0,No,United Kingdom
+3470,Madison Allen,58.0,94847.0,18.0,No,Canada
+3471,Liam Gold,53.0,73075.0,26.0,Yes,Germany
+3472,Lucas Rodriguez,23.0,35794.0,13.0,,United Kingdom
+3473,Ethan Clark,,,26.0,No,Germany
+3474,Emma Baker,,41406.0,18.0,Yes,USA
+3475,Emily Harris,40.0,100930.0,3.0,Yes,Canada
+3476,Owen Rivera,67.0,51872.0,26.0,No,Australia
+3477,Scarlett Campbell,59.0,66708.0,28.0,,United Kingdom
+3478,Elijah Roberts,41.0,45800.0,23.0,No,USA
+3479,Alexander Parker,66.0,68397.0,3.0,No,Germany
+3480,Scarlett Martin,30.0,,23.0,Yes,Germany
+3481,Olivia Adams,35.0,46352.0,,Yes,USA
+3482,Avery Roberts,30.0,126975.0,,No,United Kingdom
+3483,Mila Blue,66.0,118848.0,26.0,No,Australia
+3484,Abigail Moore,54.0,40438.0,12.0,No,United Kingdom
+3485,Isabella Baker,60.0,113921.0,27.0,No,Canada
+3486,William Nelson,56.0,69999.0,20.0,Yes,United Kingdom
+3487,Noah Jones,59.0,43482.0,7.0,Yes,Canada
+3488,Sophia Gold,34.0,57471.0,25.0,No,Germany
+3489,James Ramirez,32.0,72279.0,24.0,No,Canada
+3490,Robert Rivera,35.0,79213.0,8.0,Yes,Australia
+3491,Layla Lee,40.0,38026.0,9.0,Yes,USA
+3492,Lucas Nelson,68.0,110184.0,14.0,Yes,Canada
+3493,Sofia Walker,47.0,30435.0,5.0,,United Kingdom
+3494,Sofia Turner,51.0,,21.0,No,Canada
+3495,Henry Gold,21.0,97227.0,19.0,Yes,Germany
+3496,Amelia Pink,,84321.0,21.0,Yes,Canada
+3497,David Nelson,,27763.0,16.0,Yes,Australia
+3498,Isabella Brown,35.0,45389.0,24.0,No,Canada
+3499,Elijah Black,59.0,56498.0,12.0,No,Australia
+3500,Avery Evans,24.0,88755.0,21.0,Yes,United Kingdom
+3501,Lucas Wright,57.0,126545.0,,Yes,Germany
+3502,Leo Rivera,,60825.0,8.0,No,USA
+3503,Penelope Smith,39.0,41934.0,7.0,No,United Kingdom
+3504,Jackson Lewis,18.0,30574.0,15.0,,United Kingdom
+3505,Mila Phillips,,,6.0,No,USA
+3506,Alexander Moore,63.0,26587.0,5.0,Yes,Canada
+3507,Lillian Edwards,66.0,67782.0,14.0,No,Canada
+3508,Penelope Rivera,69.0,129224.0,,Yes,
+3509,Laura Murphy,67.0,79412.0,,Yes,Germany
+3510,Avery Parker,60.0,85561.0,10.0,No,United Kingdom
+3511,Camila Davis,46.0,102224.0,18.0,Yes,
+3512,Ella Moore,,,29.0,No,USA
+3513,Owen Ramirez,43.0,96319.0,4.0,No,United Kingdom
+3514,Amelia Jones,31.0,124016.0,8.0,No,Canada
+3515,Charlotte Harris,,,24.0,Yes,USA
+3516,Jackson Taylor,64.0,63174.0,11.0,Yes,Australia
+3517,Laura Adams,29.0,81572.0,17.0,Yes,United Kingdom
+3518,Oliver Brown,59.0,86416.0,18.0,No,United Kingdom
+3519,Madison Ramirez,,,21.0,Yes,Germany
+3520,Matthew Wilson,68.0,48227.0,25.0,,United Kingdom
+3521,Penelope Nguyen,23.0,60201.0,26.0,Yes,United Kingdom
+3522,Amelia Scott,37.0,61069.0,11.0,Yes,Australia
+3523,Elizabeth Allen,41.0,107190.0,,No,Australia
+3524,Jackson Peterson,44.0,51370.0,12.0,Yes,USA
+3525,Mila Young,55.0,120018.0,13.0,No,Canada
+3526,Gabriel Smith,25.0,36586.0,27.0,No,Australia
+3527,Mia Cook,18.0,75231.0,16.0,No,USA
+3528,Elijah Jackson,66.0,30322.0,23.0,,United Kingdom
+3529,Madison Harris,66.0,90294.0,26.0,,USA
+3530,Leo Wright,41.0,104468.0,,Yes,
+3531,Nora Wilson,,54299.0,1.0,Yes,USA
+3532,Evelyn Rivera,24.0,115715.0,16.0,No,USA
+3533,Camila Carter,36.0,95793.0,15.0,Yes,Australia
+3534,Zoe Parker,39.0,,6.0,No,Canada
+3535,Liam Roberts,52.0,82134.0,12.0,Yes,USA
+3536,Henry Baker,47.0,34777.0,8.0,,Germany
+3537,Sarah Blue,46.0,36249.0,7.0,Yes,United Kingdom
+3538,Benjamin Hill,39.0,46390.0,2.0,No,
+3539,Camila Allen,28.0,45369.0,12.0,,United Kingdom
+3540,Lucas Cook,37.0,37881.0,21.0,No,
+3541,Nora Blue,46.0,34587.0,14.0,No,United Kingdom
+3542,Chloe Morgan,68.0,118800.0,16.0,No,USA
+3543,Emma Jackson,58.0,,11.0,Yes,Canada
+3544,Sophia Phillips,59.0,112911.0,20.0,Yes,Germany
+3545,Camila Nelson,51.0,113147.0,9.0,,Australia
+3546,William Blue,18.0,32833.0,,No,Germany
+3547,Jackson Parker,48.0,72013.0,17.0,No,Australia
+3548,Grace Gold,47.0,88620.0,12.0,No,Australia
+3549,Benjamin Miller,65.0,40754.0,,,Germany
+3550,Anna Flores,35.0,103113.0,19.0,Yes,USA
+3551,Mason Allen,,121631.0,11.0,Yes,United Kingdom
+3552,Layla Pink,55.0,111784.0,,Yes,USA
+3553,Sofia Lee,31.0,60282.0,21.0,No,United Kingdom
+3554,Zoe Green,40.0,61737.0,29.0,No,Canada
+3555,Leo Brown,42.0,122427.0,6.0,Yes,Australia
+3556,Ava Roberts,32.0,49124.0,27.0,Yes,Germany
+3557,Ava Green,63.0,95102.0,25.0,No,Canada
+3558,Henry Wright,39.0,27196.0,25.0,No,United Kingdom
+3559,William Thomas,,86527.0,24.0,No,USA
+3560,Mila Walker,36.0,121651.0,25.0,Yes,Germany
+3561,Avery Young,61.0,110395.0,16.0,No,Australia
+3562,Emily Young,51.0,36345.0,20.0,No,Canada
+3563,Leo Gold,52.0,59077.0,16.0,No,Australia
+3564,Riley White,67.0,91400.0,6.0,Yes,United Kingdom
+3565,Layla Hill,18.0,37055.0,5.0,No,Australia
+3566,Mia Stewart,69.0,128693.0,21.0,Yes,USA
+3567,Robert Thomas,38.0,110283.0,4.0,No,Canada
+3568,Benjamin Wright,46.0,69484.0,2.0,No,Canada
+3569,Charlotte Roberts,23.0,,28.0,Yes,USA
+3570,Matthew Cooper,,115135.0,6.0,No,Australia
+3571,Harper Evans,18.0,,9.0,Yes,
+3572,David Carter,68.0,82654.0,,No,Germany
+3573,Lillian Young,18.0,71540.0,17.0,Yes,USA
+3574,Oliver Davis,44.0,108151.0,14.0,No,Australia
+3575,Zoe Turner,38.0,129885.0,7.0,Yes,USA
+3576,Ethan Miller,33.0,54377.0,22.0,Yes,United Kingdom
+3577,William Murphy,61.0,120567.0,19.0,No,USA
+3578,Anna Mitchell,57.0,74573.0,1.0,Yes,USA
+3579,Emily Parker,43.0,,,No,Australia
+3580,Noah Wright,33.0,36760.0,20.0,,Germany
+3581,Robert Phillips,45.0,124250.0,25.0,No,Germany
+3582,John Edwards,18.0,,15.0,No,Australia
+3583,Madison Nguyen,53.0,75986.0,,No,Australia
+3584,Gabriel Hall,27.0,59332.0,3.0,No,Australia
+3585,Penelope Reed,60.0,65100.0,18.0,,United Kingdom
+3586,Lillian Parker,34.0,29944.0,2.0,No,Canada
+3587,Noah Roberts,40.0,73825.0,10.0,No,USA
+3588,Ella Stewart,24.0,38877.0,11.0,No,Australia
+3589,Harper Edwards,61.0,54990.0,27.0,No,Australia
+3590,Aria White,24.0,124612.0,24.0,No,Australia
+3591,Mia Nguyen,61.0,80283.0,3.0,Yes,Germany
+3592,Abigail Miller,32.0,28258.0,7.0,,Australia
+3593,Layla Rivera,51.0,56629.0,8.0,Yes,USA
+3594,Lucas Stewart,63.0,,19.0,Yes,Australia
+3595,Gabriel King,62.0,,18.0,,USA
+3596,Henry Thomas,21.0,,13.0,No,United Kingdom
+3597,Benjamin Peterson,31.0,110853.0,13.0,Yes,Canada
+3598,Lucas Torres,31.0,40775.0,24.0,Yes,Germany
+3599,Michael Black,33.0,,19.0,,USA
+3600,Gabriel Lee,24.0,119633.0,23.0,No,United Kingdom
+3601,Isabella Taylor,49.0,,,Yes,Canada
+3602,Laura Torres,36.0,47553.0,17.0,Yes,Canada
+3603,William Nguyen,,78632.0,28.0,,Canada
+3604,Liam Brown,27.0,25055.0,22.0,Yes,USA
+3605,Liam Black,67.0,113697.0,12.0,No,United Kingdom
+3606,Ava Pink,,57873.0,28.0,Yes,Australia
+3607,Avery Turner,,126505.0,,No,United Kingdom
+3608,Elizabeth Evans,29.0,,25.0,Yes,United Kingdom
+3609,Lucas Harris,,,12.0,No,United Kingdom
+3610,Scarlett Miller,39.0,103199.0,19.0,No,
+3611,William Stewart,49.0,50318.0,,Yes,USA
+3612,Robert Nguyen,58.0,58734.0,,No,USA
+3613,Elijah Evans,37.0,107227.0,13.0,Yes,United Kingdom
+3614,Sarah Roberts,18.0,43522.0,6.0,No,USA
+3615,Sophia Green,64.0,,24.0,No,Canada
+3616,Alexander Reed,23.0,,,No,USA
+3617,Scarlett Rogers,36.0,41493.0,19.0,No,Germany
+3618,Zoe Young,35.0,28632.0,4.0,No,USA
+3619,Lillian Wilson,23.0,120872.0,19.0,No,USA
+3620,Robert Baker,62.0,113648.0,9.0,No,USA
+3621,Oliver Martin,50.0,86779.0,16.0,Yes,USA
+3622,Ethan Walker,40.0,,27.0,Yes,Germany
+3623,Riley Ramirez,40.0,38266.0,4.0,No,Australia
+3624,Penelope Martin,43.0,86607.0,6.0,,USA
+3625,Harper Black,30.0,41940.0,8.0,,Canada
+3626,Emily Evans,24.0,49003.0,27.0,,
+3627,Grace Scott,32.0,123408.0,29.0,No,Australia
+3628,Zoe Green,61.0,59815.0,24.0,Yes,USA
+3629,Matthew Phillips,44.0,,16.0,No,Australia
+3630,Elizabeth Murphy,43.0,,5.0,No,Canada
+3631,Sophia Jones,50.0,85107.0,21.0,No,Germany
+3632,Henry Cook,32.0,107793.0,22.0,No,Germany
+3633,Anna Moore,53.0,41682.0,10.0,No,Australia
+3634,Emily Pink,62.0,44622.0,23.0,Yes,USA
+3635,Liam Hill,,55408.0,13.0,No,United Kingdom
+3636,Jackson Parker,22.0,33837.0,29.0,,Germany
+3637,Liam Smith,19.0,89210.0,26.0,Yes,United Kingdom
+3638,Elizabeth Campbell,50.0,,14.0,No,Germany
+3639,Matthew Cooper,33.0,54309.0,7.0,No,
+3640,Mia Hall,40.0,96918.0,29.0,No,USA
+3641,Aria Lee,55.0,,20.0,Yes,Germany
+3642,Ava Lee,33.0,43895.0,6.0,Yes,Australia
+3643,Avery Gold,31.0,124087.0,7.0,Yes,USA
+3644,Owen Davis,46.0,111912.0,5.0,,USA
+3645,Jackson Baker,,25370.0,21.0,Yes,Canada
+3646,Elijah Wright,52.0,25486.0,18.0,Yes,USA
+3647,Emily Phillips,32.0,48762.0,23.0,,Canada
+3648,Lucas Hall,20.0,51613.0,12.0,No,
+3649,Emily Reed,,,6.0,Yes,USA
+3650,Leo Jones,46.0,119937.0,27.0,,Australia
+3651,Riley Pink,51.0,125565.0,1.0,No,Australia
+3652,Scarlett King,50.0,101349.0,4.0,No,USA
+3653,Charlotte Baker,58.0,89839.0,19.0,No,Germany
+3654,Evelyn Morgan,58.0,66916.0,12.0,Yes,Germany
+3655,Ava Brown,40.0,33572.0,15.0,Yes,USA
+3656,Avery Moore,24.0,53225.0,3.0,Yes,Germany
+3657,Sofia Davis,20.0,,23.0,No,USA
+3658,Jackson Gold,49.0,74390.0,,Yes,Australia
+3659,Penelope Rogers,,,28.0,No,United Kingdom
+3660,Riley King,,,26.0,No,Canada
+3661,Henry Morris,,26105.0,20.0,Yes,Germany
+3662,John Hill,24.0,84896.0,28.0,Yes,Germany
+3663,Oliver Scott,58.0,68209.0,8.0,Yes,Australia
+3664,David Edwards,18.0,122175.0,11.0,No,Germany
+3665,Alex Rodriguez,31.0,67487.0,,No,USA
+3666,Mia Murphy,69.0,43051.0,9.0,Yes,USA
+3667,Liam Adams,49.0,119244.0,3.0,No,United Kingdom
+3668,Alexander Edwards,23.0,125995.0,5.0,Yes,United Kingdom
+3669,Carter King,56.0,102400.0,20.0,Yes,United Kingdom
+3670,Harper Taylor,27.0,125300.0,14.0,Yes,USA
+3671,Matthew Martin,24.0,91961.0,28.0,,United Kingdom
+3672,Sofia Nguyen,43.0,85156.0,26.0,No,United Kingdom
+3673,Ava Rodriguez,51.0,82175.0,15.0,,USA
+3674,Camila King,47.0,31849.0,6.0,Yes,Australia
+3675,Isabella Green,53.0,,27.0,,Germany
+3676,John Stewart,38.0,43976.0,26.0,Yes,Canada
+3677,John Peterson,34.0,,4.0,No,USA
+3678,Harper Turner,50.0,81866.0,8.0,Yes,USA
+3679,Mia Nguyen,27.0,,19.0,No,Canada
+3680,Mason Davis,68.0,56113.0,27.0,Yes,Canada
+3681,Zoe Miller,64.0,40401.0,5.0,No,United Kingdom
+3682,Abigail Roberts,59.0,,13.0,Yes,Canada
+3683,Michael Peterson,68.0,109360.0,,No,Germany
+3684,John Harris,29.0,62563.0,1.0,No,Germany
+3685,Charlotte Green,33.0,59414.0,13.0,No,Germany
+3686,Layla Turner,58.0,41142.0,22.0,No,Germany
+3687,Abigail Scott,,,11.0,Yes,Germany
+3688,Emily White,32.0,104464.0,21.0,No,United Kingdom
+3689,Robert Rogers,44.0,100257.0,8.0,No,
+3690,Grace Lewis,45.0,101693.0,25.0,,Canada
+3691,Alexander Wilson,34.0,60135.0,,No,USA
+3692,Harper Morris,63.0,,24.0,Yes,Canada
+3693,Ethan Turner,67.0,52862.0,28.0,No,United Kingdom
+3694,Mila Blue,19.0,30190.0,14.0,No,United Kingdom
+3695,Madison Cook,53.0,,13.0,No,Australia
+3696,David Young,67.0,,3.0,No,Australia
+3697,Leo White,24.0,77186.0,4.0,No,United Kingdom
+3698,Lucas Taylor,30.0,69648.0,27.0,,United Kingdom
+3699,Emily Walker,32.0,53549.0,20.0,Yes,Canada
+3700,Emily Rodriguez,42.0,106782.0,15.0,Yes,United Kingdom
+3701,Daniel Stewart,40.0,50761.0,15.0,No,USA
+3702,Chloe Turner,39.0,28262.0,27.0,No,
+3703,Ava Pink,43.0,76259.0,21.0,Yes,United Kingdom
+3704,Abigail Collins,50.0,97572.0,13.0,Yes,Canada
+3705,Ethan Collins,,78472.0,9.0,No,Canada
+3706,Carter Torres,27.0,112858.0,28.0,No,Germany
+3707,Elijah Torres,42.0,,25.0,No,Australia
+3708,Lillian King,54.0,29677.0,10.0,No,Canada
+3709,Emily Peterson,65.0,98508.0,29.0,No,Canada
+3710,Daniel Adams,60.0,105865.0,12.0,No,Germany
+3711,Owen Smith,55.0,127568.0,14.0,Yes,United Kingdom
+3712,Alex Parker,58.0,126437.0,1.0,No,Canada
+3713,Amelia King,62.0,75617.0,14.0,No,Germany
+3714,Leo Nelson,41.0,111029.0,14.0,Yes,USA
+3715,Henry Scott,57.0,43595.0,8.0,Yes,Germany
+3716,Amelia Hall,63.0,112459.0,16.0,Yes,Australia
+3717,Emily Green,50.0,85148.0,14.0,Yes,Australia
+3718,Alex Green,34.0,71926.0,1.0,No,United Kingdom
+3719,Lillian Edwards,41.0,100271.0,16.0,Yes,United Kingdom
+3720,Mason Murphy,54.0,59457.0,18.0,,Australia
+3721,Layla Nguyen,19.0,67531.0,7.0,No,Australia
+3722,Mason Turner,49.0,98263.0,15.0,Yes,Canada
+3723,Michael Nguyen,41.0,98300.0,24.0,Yes,Australia
+3724,Camila Roberts,26.0,88171.0,17.0,,United Kingdom
+3725,Lillian Morgan,21.0,70771.0,19.0,No,Australia
+3726,Mila Rivera,,,23.0,No,United Kingdom
+3727,Sarah Baker,34.0,91354.0,13.0,No,USA
+3728,Lillian Davis,67.0,62289.0,9.0,No,Australia
+3729,Leo Blue,65.0,58892.0,24.0,No,United Kingdom
+3730,Carter Ramirez,47.0,96196.0,24.0,No,Germany
+3731,Lucas Rodriguez,57.0,120057.0,15.0,Yes,Canada
+3732,Alex Morris,28.0,63409.0,25.0,,United Kingdom
+3733,Charlotte Parker,38.0,59470.0,26.0,No,Australia
+3734,Emily Wright,38.0,,,Yes,Australia
+3735,Emma Ramirez,35.0,48296.0,24.0,No,USA
+3736,Grace Nelson,46.0,86716.0,1.0,Yes,Germany
+3737,Madison Roberts,41.0,114152.0,,No,United Kingdom
+3738,Michael Moore,27.0,51382.0,8.0,Yes,Germany
+3739,Mason Peterson,62.0,101675.0,29.0,No,USA
+3740,Aria Torres,34.0,,,,Canada
+3741,Owen Allen,35.0,47419.0,,No,Germany
+3742,Scarlett King,59.0,,8.0,Yes,USA
+3743,Grace Taylor,65.0,106238.0,17.0,Yes,United Kingdom
+3744,Lillian Collins,,,22.0,No,
+3745,Zoe Parker,54.0,64291.0,23.0,,Australia
+3746,Penelope Nelson,62.0,37397.0,14.0,,
+3747,Carter Jackson,35.0,82888.0,27.0,Yes,Australia
+3748,Layla Lee,34.0,60169.0,,Yes,Canada
+3749,Lucas Rivera,26.0,,21.0,Yes,
+3750,Lucas Pink,31.0,117476.0,7.0,No,USA
+3751,Victoria Jackson,66.0,,27.0,No,Canada
+3752,Zoe Cook,46.0,53341.0,15.0,Yes,United Kingdom
+3753,Noah Carter,48.0,100603.0,16.0,No,USA
+3754,Laura Hill,21.0,71144.0,19.0,,Canada
+3755,Zoe Green,35.0,,6.0,No,Germany
+3756,James Harris,,104360.0,23.0,Yes,Australia
+3757,Robert Hill,64.0,,1.0,Yes,USA
+3758,Laura Lee,60.0,70647.0,12.0,Yes,Germany
+3759,Lillian Harris,61.0,123843.0,18.0,Yes,USA
+3760,Emily Collins,26.0,35974.0,16.0,,United Kingdom
+3761,Chloe Parker,30.0,63383.0,12.0,No,Canada
+3762,Oliver Cooper,32.0,119826.0,20.0,,USA
+3763,Lucas Baker,44.0,106552.0,,Yes,Canada
+3764,Gabriel Edwards,32.0,,8.0,No,USA
+3765,John Allen,45.0,119049.0,27.0,No,United Kingdom
+3766,Grace Nelson,54.0,27956.0,29.0,Yes,United Kingdom
+3767,Matthew Roberts,36.0,33077.0,,Yes,Germany
+3768,Amelia Jones,43.0,61490.0,22.0,Yes,United Kingdom
+3769,Leo Thomas,69.0,128391.0,,No,Canada
+3770,Benjamin Campbell,43.0,80612.0,26.0,No,United Kingdom
+3771,Zoe Black,42.0,125474.0,21.0,Yes,USA
+3772,John Parker,43.0,,7.0,No,United Kingdom
+3773,Mason Peterson,43.0,64710.0,15.0,Yes,Canada
+3774,Carter Morgan,63.0,108536.0,29.0,No,USA
+3775,Matthew Green,45.0,38806.0,22.0,Yes,Germany
+3776,Zoe Roberts,,103345.0,13.0,No,Germany
+3777,Ava Gold,35.0,105391.0,13.0,No,Germany
+3778,William Black,49.0,119924.0,28.0,No,USA
+3779,Sarah Rodriguez,20.0,31458.0,9.0,Yes,Germany
+3780,Chloe Murphy,19.0,60524.0,24.0,Yes,United Kingdom
+3781,Alex Harris,50.0,31853.0,15.0,Yes,USA
+3782,Victoria Wilson,59.0,65477.0,4.0,No,USA
+3783,Scarlett Parker,36.0,57222.0,13.0,,USA
+3784,Sofia Cook,34.0,43320.0,27.0,,Australia
+3785,John Harris,,119154.0,12.0,,Canada
+3786,Alex Young,50.0,77243.0,5.0,Yes,Australia
+3787,Daniel Nelson,29.0,,,No,Australia
+3788,Benjamin Hill,66.0,42352.0,8.0,,Australia
+3789,Emily Martin,20.0,97833.0,5.0,Yes,Canada
+3790,Victoria Clark,60.0,118476.0,9.0,Yes,Australia
+3791,Elizabeth Nguyen,66.0,28203.0,14.0,No,Germany
+3792,Alexander Mitchell,43.0,64267.0,26.0,No,USA
+3793,Olivia Peterson,52.0,62941.0,12.0,Yes,USA
+3794,Lucas Taylor,25.0,107809.0,,No,United Kingdom
+3795,Henry Cook,69.0,50368.0,20.0,,
+3796,Emily Hall,,102186.0,29.0,Yes,Canada
+3797,Zoe Scott,24.0,55984.0,8.0,,USA
+3798,Ethan Black,63.0,,17.0,No,Australia
+3799,Lillian Flores,63.0,97918.0,8.0,,United Kingdom
+3800,Victoria Mitchell,53.0,77683.0,21.0,Yes,United Kingdom
+3801,Ethan Murphy,,25801.0,29.0,,USA
+3802,John White,41.0,72965.0,27.0,,Germany
+3803,Evelyn Jackson,18.0,110269.0,1.0,No,United Kingdom
+3804,Sarah Mitchell,66.0,,20.0,,USA
+3805,William Collins,,,2.0,No,Germany
+3806,Alexander Clark,27.0,107269.0,,No,USA
+3807,Emma Jackson,33.0,57449.0,,Yes,USA
+3808,Zoe Phillips,33.0,116679.0,21.0,Yes,Germany
+3809,Laura Allen,25.0,50705.0,1.0,Yes,Germany
+3810,Mia Nguyen,,85303.0,7.0,Yes,Germany
+3811,Emily Evans,56.0,,1.0,No,USA
+3812,Mason Jones,45.0,55720.0,9.0,Yes,United Kingdom
+3813,Layla Lee,23.0,34972.0,3.0,No,Canada
+3814,Grace Morgan,33.0,58351.0,12.0,Yes,Canada
+3815,Owen Pink,37.0,61145.0,19.0,Yes,USA
+3816,David Taylor,33.0,112948.0,15.0,No,USA
+3817,Layla Cook,24.0,,22.0,No,United Kingdom
+3818,Alex Stewart,58.0,113116.0,16.0,No,Germany
+3819,Sophia Cook,31.0,81235.0,10.0,Yes,USA
+3820,Ethan Morris,60.0,39855.0,,Yes,Australia
+3821,Isabella Nguyen,43.0,61169.0,29.0,No,Germany
+3822,Sophia Pink,43.0,71404.0,27.0,No,USA
+3823,Mila Flores,31.0,44569.0,27.0,Yes,Australia
+3824,Victoria Wilson,24.0,,6.0,,United Kingdom
+3825,Camila Miller,50.0,,29.0,No,Australia
+3826,Michael King,43.0,50738.0,17.0,Yes,USA
+3827,Emma Harris,62.0,31772.0,21.0,No,Canada
+3828,Sarah Flores,37.0,115410.0,28.0,Yes,USA
+3829,Michael Morgan,20.0,,22.0,Yes,Canada
+3830,Elijah Taylor,69.0,35131.0,24.0,Yes,United Kingdom
+3831,Michael Rivera,21.0,91324.0,29.0,No,United Kingdom
+3832,Layla Cooper,43.0,,17.0,No,Germany
+3833,Lucas Stewart,28.0,106720.0,21.0,No,Germany
+3834,Scarlett Roberts,19.0,121433.0,19.0,No,Canada
+3835,Ethan Lee,31.0,27889.0,18.0,Yes,Canada
+3836,Michael Cooper,61.0,34569.0,11.0,Yes,United Kingdom
+3837,Jane Torres,47.0,112193.0,24.0,No,Australia
+3838,Madison Campbell,66.0,100677.0,7.0,No,Canada
+3839,Emily Flores,29.0,,10.0,,Canada
+3840,William Rodriguez,43.0,112154.0,7.0,No,Australia
+3841,Penelope Blue,61.0,,5.0,Yes,Germany
+3842,Daniel Walker,50.0,113822.0,12.0,No,Germany
+3843,Olivia Walker,30.0,32612.0,16.0,Yes,Canada
+3844,Ethan Rivera,31.0,,29.0,,Germany
+3845,Ava Rogers,41.0,57069.0,25.0,No,Germany
+3846,Mia Scott,51.0,106741.0,21.0,No,
+3847,Amelia Martin,,52331.0,,Yes,United Kingdom
+3848,Laura Roberts,43.0,80897.0,3.0,No,USA
+3849,Lillian Pink,38.0,38934.0,20.0,,Canada
+3850,Harper Scott,45.0,35095.0,15.0,Yes,Canada
+3851,Laura Harris,65.0,116494.0,5.0,No,United Kingdom
+3852,Jane Black,53.0,127544.0,13.0,Yes,USA
+3853,Nora White,57.0,,19.0,,USA
+3854,Elijah Roberts,19.0,,12.0,Yes,United Kingdom
+3855,Michael Martin,59.0,128602.0,,No,Australia
+3856,Harper Rodriguez,26.0,122008.0,21.0,Yes,Australia
+3857,Abigail Edwards,40.0,59629.0,5.0,Yes,USA
+3858,Evelyn Edwards,32.0,71910.0,6.0,No,Australia
+3859,Emma Blue,30.0,113540.0,7.0,No,Australia
+3860,Zoe Brown,40.0,45431.0,26.0,,Australia
+3861,Laura Green,34.0,81733.0,10.0,Yes,USA
+3862,Oliver Adams,65.0,,16.0,Yes,Australia
+3863,Sophia Jones,19.0,69135.0,8.0,Yes,Canada
+3864,Mila Hall,37.0,63015.0,9.0,No,
+3865,Laura Ramirez,37.0,125038.0,27.0,No,United Kingdom
+3866,Charlotte Young,63.0,56385.0,4.0,Yes,Australia
+3867,Elizabeth Cook,20.0,95199.0,21.0,No,Germany
+3868,Carter King,29.0,,21.0,Yes,USA
+3869,Ava Parker,57.0,37818.0,8.0,No,United Kingdom
+3870,Gabriel Rodriguez,19.0,113222.0,25.0,No,Canada
+3871,Evelyn Roberts,,,7.0,Yes,United Kingdom
+3872,Penelope Rodriguez,31.0,48977.0,15.0,Yes,Australia
+3873,Avery Clark,,74832.0,21.0,Yes,Germany
+3874,Mia Adams,36.0,65931.0,3.0,,Australia
+3875,Madison Jones,51.0,,17.0,No,United Kingdom
+3876,Liam Murphy,,,11.0,,USA
+3877,Henry Lee,63.0,97204.0,9.0,,Germany
+3878,Alex Black,23.0,70784.0,5.0,,Germany
+3879,Daniel King,30.0,34921.0,25.0,,United Kingdom
+3880,Laura Gold,53.0,59959.0,10.0,Yes,Australia
+3881,Lucas Hill,39.0,57328.0,15.0,Yes,United Kingdom
+3882,Scarlett Black,35.0,33859.0,,No,Germany
+3883,Abigail Cooper,,114506.0,29.0,Yes,United Kingdom
+3884,Jackson Cooper,69.0,99408.0,14.0,Yes,Germany
+3885,Mila Jones,47.0,109766.0,4.0,No,Australia
+3886,Ava Green,,51708.0,21.0,No,USA
+3887,John Clark,57.0,,20.0,Yes,USA
+3888,Harper Allen,24.0,80989.0,2.0,,United Kingdom
+3889,Laura Murphy,49.0,117641.0,12.0,Yes,
+3890,Daniel Cooper,,29922.0,1.0,,USA
+3891,Charlotte Morris,36.0,94928.0,24.0,No,Germany
+3892,Scarlett Lewis,,77335.0,20.0,No,Australia
+3893,Zoe Rogers,37.0,38541.0,5.0,Yes,United Kingdom
+3894,Charlotte Nelson,44.0,,6.0,Yes,
+3895,Henry Torres,60.0,44381.0,24.0,Yes,United Kingdom
+3896,Oliver Turner,54.0,,11.0,No,Germany
+3897,Elijah Smith,65.0,126531.0,8.0,Yes,Germany
+3898,Victoria Turner,24.0,47948.0,7.0,No,Australia
+3899,Emily Blue,22.0,117264.0,4.0,Yes,United Kingdom
+3900,Victoria Gold,28.0,84072.0,6.0,No,Canada
+3901,Jackson Clark,32.0,92560.0,16.0,Yes,Germany
+3902,John Davis,20.0,107249.0,20.0,No,Germany
+3903,Jackson Gold,22.0,27486.0,15.0,Yes,USA
+3904,Sofia Torres,,91691.0,14.0,,United Kingdom
+3905,Emily Hill,54.0,35082.0,23.0,Yes,Canada
+3906,Benjamin Black,26.0,127781.0,12.0,Yes,Australia
+3907,Scarlett Ramirez,32.0,109105.0,29.0,No,Canada
+3908,Matthew Davis,,32086.0,12.0,,Australia
+3909,Aria King,46.0,,16.0,No,Canada
+3910,Penelope Stewart,23.0,,15.0,No,Canada
+3911,Alexander Nguyen,34.0,95027.0,29.0,No,United Kingdom
+3912,Zoe Lewis,43.0,40916.0,13.0,Yes,USA
+3913,Oliver Wright,38.0,40248.0,11.0,No,Canada
+3914,Madison Thomas,25.0,,17.0,No,Germany
+3915,Emily Scott,38.0,49226.0,21.0,No,Germany
+3916,Zoe Gold,28.0,50025.0,15.0,No,Germany
+3917,Evelyn Young,55.0,73380.0,14.0,Yes,USA
+3918,Ethan Rogers,25.0,32848.0,,Yes,Canada
+3919,Elijah Harris,59.0,39274.0,12.0,,Australia
+3920,Elizabeth Morgan,41.0,79545.0,16.0,Yes,Australia
+3921,Abigail Carter,52.0,121494.0,15.0,No,United Kingdom
+3922,Aria Rodriguez,31.0,60233.0,10.0,No,USA
+3923,Sofia Mitchell,31.0,41304.0,4.0,Yes,Canada
+3924,Carter Edwards,27.0,36294.0,27.0,Yes,Germany
+3925,Camila Walker,29.0,51425.0,23.0,No,USA
+3926,Madison Hill,55.0,93711.0,29.0,No,USA
+3927,Chloe Parker,61.0,118311.0,9.0,Yes,Canada
+3928,Lucas Morgan,63.0,,21.0,Yes,United Kingdom
+3929,Ella White,51.0,116549.0,20.0,Yes,United Kingdom
+3930,Elizabeth Collins,58.0,118464.0,9.0,Yes,United Kingdom
+3931,Henry Mitchell,,69990.0,21.0,No,Germany
+3932,Robert Stewart,34.0,98746.0,25.0,No,Germany
+3933,Alex Peterson,34.0,93295.0,24.0,No,Canada
+3934,Lucas Miller,20.0,41091.0,20.0,Yes,United Kingdom
+3935,Sophia Martin,48.0,25002.0,11.0,,Canada
+3936,Liam Collins,68.0,75411.0,11.0,,
+3937,Riley Davis,18.0,65958.0,,Yes,USA
+3938,Isabella Ramirez,29.0,120696.0,21.0,Yes,Australia
+3939,Ethan Nelson,56.0,45707.0,10.0,Yes,Australia
+3940,Zoe Moore,,40248.0,4.0,Yes,United Kingdom
+3941,Layla Torres,59.0,96309.0,5.0,Yes,
+3942,Alex Davis,,103322.0,5.0,Yes,Germany
+3943,Gabriel Smith,51.0,76720.0,11.0,No,United Kingdom
+3944,Riley Rogers,,,9.0,,United Kingdom
+3945,Evelyn Torres,38.0,92421.0,28.0,No,Germany
+3946,Anna Morris,39.0,106867.0,16.0,No,United Kingdom
+3947,Ella Carter,21.0,,9.0,No,USA
+3948,Matthew Gold,35.0,,22.0,No,Germany
+3949,Sarah Phillips,22.0,38450.0,4.0,Yes,USA
+3950,Oliver Campbell,36.0,34491.0,2.0,Yes,Australia
+3951,Victoria Reed,19.0,99804.0,14.0,Yes,Germany
+3952,Elijah Flores,29.0,118293.0,3.0,No,Germany
+3953,Penelope Baker,34.0,31791.0,18.0,No,Canada
+3954,James Martin,27.0,53314.0,21.0,,Canada
+3955,Layla Cooper,51.0,,6.0,Yes,Germany
+3956,Lucas Jones,23.0,119119.0,11.0,Yes,Australia
+3957,Nora Phillips,25.0,112086.0,,Yes,United Kingdom
+3958,Zoe Reed,68.0,90629.0,18.0,,Canada
+3959,Gabriel Peterson,28.0,126291.0,12.0,No,Australia
+3960,Leo Nelson,29.0,34967.0,5.0,No,Australia
+3961,Aria Reed,,106754.0,9.0,No,
+3962,Elizabeth Baker,19.0,68220.0,20.0,Yes,United Kingdom
+3963,Daniel Wright,25.0,99163.0,28.0,No,Canada
+3964,Isabella Green,28.0,29947.0,26.0,Yes,Australia
+3965,Charlotte Miller,53.0,64419.0,18.0,No,USA
+3966,Nora Morgan,27.0,81131.0,19.0,Yes,Canada
+3967,William Green,38.0,113714.0,3.0,Yes,Australia
+3968,Charlotte Blue,37.0,53876.0,9.0,No,Canada
+3969,Elizabeth Rivera,65.0,113444.0,4.0,No,Australia
+3970,Amelia Green,25.0,126448.0,17.0,No,United Kingdom
+3971,Elijah Thomas,53.0,44971.0,17.0,No,Australia
+3972,John Cook,46.0,87539.0,23.0,No,Germany
+3973,Alex Taylor,,123120.0,23.0,Yes,USA
+3974,Gabriel Stewart,29.0,74228.0,2.0,No,Australia
+3975,Lillian Smith,31.0,99495.0,9.0,No,Canada
+3976,Gabriel Ramirez,65.0,53261.0,9.0,Yes,Canada
+3977,Lucas Collins,67.0,,5.0,No,Australia
+3978,Ava White,38.0,129998.0,15.0,Yes,Germany
+3979,Victoria Davis,39.0,106371.0,15.0,No,Australia
+3980,Elijah Lewis,38.0,109793.0,3.0,,United Kingdom
+3981,Aria Blue,61.0,28346.0,19.0,Yes,Germany
+3982,Alex Turner,,121343.0,28.0,No,Australia
+3983,Madison Rodriguez,47.0,120954.0,,No,USA
+3984,Ethan Adams,56.0,81176.0,6.0,No,Germany
+3985,Emily White,37.0,77300.0,4.0,No,Australia
+3986,John Green,41.0,36340.0,24.0,Yes,USA
+3987,Emma Reed,40.0,58012.0,13.0,Yes,Australia
+3988,Evelyn Rogers,24.0,,27.0,No,United Kingdom
+3989,Emily Walker,26.0,,13.0,No,
+3990,Oliver Lewis,18.0,100133.0,27.0,Yes,Australia
+3991,Nora Nguyen,43.0,,11.0,Yes,Germany
+3992,Amelia Allen,55.0,89204.0,5.0,No,Australia
+3993,Sofia Cook,55.0,98273.0,1.0,Yes,Australia
+3994,Ella Hill,61.0,42276.0,9.0,Yes,Australia
+3995,Riley Hill,39.0,79639.0,17.0,Yes,Australia
+3996,Michael Nelson,61.0,32310.0,22.0,Yes,Germany
+3997,Ella Carter,27.0,60167.0,1.0,No,Germany
+3998,Victoria Carter,23.0,127944.0,3.0,Yes,Australia
+3999,Nora Campbell,34.0,109880.0,15.0,No,Canada
+4000,Sophia Flores,68.0,35391.0,26.0,No,Australia
